@@ -3,29 +3,110 @@
   "kind": "lesson",
   "id": "oriclabs/data-carpentry-ecology",
   "name": "data-carpentry-ecology",
-  "title": "Data Analysis and Visualization in R for Ecologists: Grouped Summaries",
-  "summary": "A source-faithful port of the species-by-sex mean-weight workflow using the exact cleaned Portal Project teaching CSV.",
+  "title": "Data Analysis and Visualization in R for Ecologists: Data Visualization",
+  "summary": "The complete ggplot2 visualization chapter translated to BioLang: 32 generated plotting stages, original Portal survey data, challenges, and preserved grouped summaries.",
   "publisher": "oriclabs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "stable",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/data-carpentry-ecology/lesson.json",
-  "manifestSha256": "6963b9e434b9534aa5e227f164f1884db67fd6ebf35a34014c11f8c7cb1c4766",
-  "publishedAt": "2026-09-03",
-  "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
-  "categories": ["ecology", "data-analysis", "teaching"],
-  "tags": ["ecology", "data wrangling", "grouped summaries", "CC BY"],
+  "manifestSha256": "b5b895b4d4b1beabbf837d7e820595a25682dd2c308feadb6e3024528402b29b",
+  "publishedAt": "2026-09-06",
+  "compatibility": {
+    "biolang": ">=1.5.0",
+    "studio": ">=0.1.0",
+    "runtimes": [
+      "browser",
+      "desktop",
+      "somer"
+    ]
+  },
+  "categories": [
+    "ecology",
+    "data-analysis",
+    "visualization",
+    "teaching"
+  ],
+  "tags": [
+    "ecology",
+    "data visualization",
+    "scatterplots",
+    "boxplots",
+    "violin plots",
+    "faceting",
+    "data wrangling",
+    "grouped summaries",
+    "CC BY"
+  ],
   "discoverability": {
-    "problems": ["summarize ecological observations by species and sex", "remove missing weights before aggregation", "rank ecological groups by mean weight"],
-    "methods": ["split-apply-combine", "grouped mean", "missing-value filtering"],
-    "plots": [],
-    "terms": ["ecological survey", "species", "sex", "mean weight", "grouped summary", "Portal Project"],
-    "aliases": ["Data Carpentry ecology", "R ecology lesson", "species weight summary"],
-    "functions": ["read_csv", "drop_null", "mutate", "group_by", "summarize", "arrange"]
+    "problems": [
+      "visualize ecological survey measurements",
+      "compare rodent size across plot treatments",
+      "expose overlapping observations",
+      "separate ecological plots by sex",
+      "summarize ecological observations by species and sex",
+      "remove missing weights before aggregation",
+      "rank ecological groups by mean weight"
+    ],
+    "methods": [
+      "aesthetic mapping",
+      "logarithmic scales",
+      "layered graphics",
+      "Gaussian kernel density",
+      "faceting",
+      "split-apply-combine",
+      "grouped mean",
+      "missing-value filtering"
+    ],
+    "plots": [
+      "scatterplot",
+      "log-scale scatterplot",
+      "boxplot",
+      "jitter plot",
+      "violin plot",
+      "faceted boxplot"
+    ],
+    "terms": [
+      "ecological survey",
+      "species",
+      "sex",
+      "mean weight",
+      "hindfoot length",
+      "plot type",
+      "grouped summary",
+      "Portal Project",
+      "ggplot2",
+      "viridis",
+      "data visualization"
+    ],
+    "aliases": [
+      "Data Carpentry ecology",
+      "R ecology lesson",
+      "species weight summary",
+      "Data Carpentry ggplot2",
+      "Portal ecology visualization"
+    ],
+    "functions": [
+      "ecology_plot",
+      "read_csv",
+      "drop_null",
+      "boxplot_data",
+      "violin_data",
+      "merge",
+      "mutate",
+      "group_by",
+      "summarize",
+      "arrange"
+    ]
   },
   "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
   "licence": "CC BY 4.0",
-  "validation": "Exact 1,223,055-byte source CSV and SHA-256; row count, group count, ordering, counts, and means checked against R 4.6.1 with dplyr",
-  "series": {"id": "data-analysis-visualization-r-ecologists", "title": "Data Analysis and Visualization in R for Ecologists", "url": "https://datacarpentry.github.io/R-ecology-lesson/", "order": 4, "chapter": "Working with Data - group_by, summarize, and arrange"}
+  "validation": "40 notebook cells and all 32 source plotting stages pass in native BioLang and Studio WASM. Original CSV unchanged; point counts, all 20 boxplots, and 2,560 density positions checked against R. See validation.json for unseeded-jitter and KDE numerical differences.",
+  "series": {
+    "id": "data-analysis-visualization-r-ecologists",
+    "title": "Data Analysis and Visualization in R for Ecologists",
+    "url": "https://datacarpentry.github.io/R-ecology-lesson/",
+    "order": 2,
+    "chapter": "Data visualization with ggplot2; grouped summaries appendix"
+  }
 }
-
