@@ -740,7 +740,7 @@
     },
     {
       "id": "oriclabs/data-carpentry-ecology",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "kind": "lesson",
       "title": "Data Analysis and Visualization in R for Ecologists: Data Visualization",
       "summary": "The complete ggplot2 visualization chapter translated to BioLang: 32 generated plotting stages, original Portal survey data, challenges, and preserved grouped summaries.",

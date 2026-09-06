@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "kind": "lesson",
+  "id": "oriclabs/data-carpentry-daily-counts",
+  "name": "data-carpentry-daily-counts",
+  "title": "Data Analysis and Visualization in R for Ecologists: Daily Counts",
+  "summary": "A one-to-one port of daily animal counts by sex using the exact Portal field-data extract and byte-for-byte published time-series figure.",
+  "publisher": "oriclabs",
+  "version": "1.0.1",
+  "status": "withdrawn",
+  "verified": false,
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/data-carpentry-daily-counts/lesson.json",
+  "manifestSha256": "a6e4e467833fc8b4c98ebc8b9542b47d9483f101374acf6d5b1564d35ac5efe8",
+  "publishedAt": "2026-09-06",
+  "compatibility": {
+    "biolang": ">=1.5.0",
+    "studio": ">=0.1.0",
+    "runtimes": [
+      "browser",
+      "desktop",
+      "somer"
+    ]
+  },
+  "categories": [
+    "ecology",
+    "data-analysis",
+    "visualization",
+    "teaching"
+  ],
+  "tags": [
+    "ecology",
+    "time series",
+    "grouped counts",
+    "CC BY"
+  ],
+  "discoverability": {
+    "problems": [
+      "count field observations by day and sex",
+      "build an ecological time series",
+      "preserve missing sex as a grouping level"
+    ],
+    "methods": [
+      "split-apply-combine",
+      "daily grouped counts",
+      "time-series preparation"
+    ],
+    "plots": [
+      "daily animal-count time series"
+    ],
+    "terms": [
+      "Portal Project",
+      "ecological survey",
+      "daily counts",
+      "sex",
+      "time series",
+      "missing values"
+    ],
+    "aliases": [
+      "Data Carpentry daily counts",
+      "R ecology time series",
+      "Portal survey Challenge 4"
+    ],
+    "functions": [
+      "read_csv",
+      "mutate",
+      "group_by",
+      "summarize",
+      "arrange"
+    ]
+  },
+  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "licence": "CC BY 4.0; code MIT",
+  "validation": "Exact 16,878-row Portal data, 927 daily-sex groups, maximum count 116, and byte-for-byte source plot Portal download verified as 1,206,176 LF bytes against the pinned upstream HTTPS response; no observation or plot changes.",
+  "series": {
+    "id": "data-analysis-visualization-r-ecologists",
+    "title": "Data Analysis and Visualization in R for Ecologists",
+    "url": "https://datacarpentry.github.io/R-ecology-lesson/",
+    "order": 5,
+    "chapter": "Working with data - Challenge 4 daily counts"
+  }
+}
