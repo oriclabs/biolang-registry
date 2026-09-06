@@ -740,10 +740,10 @@
     },
     {
       "id": "oriclabs/data-carpentry-ecology",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "kind": "lesson",
       "title": "Data Analysis and Visualization in R for Ecologists: Data Visualization",
-      "summary": "The complete ggplot2 visualization chapter translated to BioLang: 32 generated plotting stages, original Portal survey data, challenges, and preserved grouped summaries.",
+      "summary": "The complete ggplot2 visualization chapter translated to BioLang: 32 shared-library layered_plot stages, original Portal survey data, challenges, and preserved grouped summaries.",
       "categories": [
         "ecology",
         "data-analysis",
@@ -810,11 +810,10 @@
           "Portal ecology visualization"
         ],
         "functions": [
-          "ecology_plot",
+          "layered_plot",
           "read_csv",
           "drop_null",
           "boxplot_data",
-          "violin_data",
           "merge",
           "mutate",
           "group_by",
@@ -822,7 +821,7 @@
           "arrange"
         ]
       },
-      "text": "oriclabs/data-carpentry-ecology data analysis and visualization in r for ecologists: data visualization the complete ggplot2 visualization chapter translated to biolang: 32 generated plotting stages, original portal survey data, challenges, and preserved grouped summaries. oriclabs ecology data-analysis visualization teaching ecology data visualization scatterplots boxplots violin plots faceting data wrangling grouped summaries cc by visualize ecological survey measurements compare rodent size across plot treatments expose overlapping observations separate ecological plots by sex summarize ecological observations by species and sex remove missing weights before aggregation rank ecological groups by mean weight aesthetic mapping logarithmic scales layered graphics gaussian kernel density faceting split-apply-combine grouped mean missing-value filtering scatterplot log-scale scatterplot boxplot jitter plot violin plot faceted boxplot ecological survey species sex mean weight hindfoot length plot type grouped summary portal project ggplot2 viridis data visualization data carpentry ecology r ecology lesson species weight summary data carpentry ggplot2 portal ecology visualization ecology_plot read_csv drop_null boxplot_data violin_data merge mutate group_by summarize arrange    data-analysis-visualization-r-ecologists data analysis and visualization in r for ecologists data visualization with ggplot2; grouped summaries appendix"
+      "text": "oriclabs/data-carpentry-ecology data analysis and visualization in r for ecologists: data visualization the complete ggplot2 visualization chapter translated to biolang: 32 shared-library layered_plot stages, original portal survey data, challenges, and preserved grouped summaries. oriclabs ecology data-analysis visualization teaching ecology data visualization scatterplots boxplots violin plots faceting data wrangling grouped summaries cc by visualize ecological survey measurements compare rodent size across plot treatments expose overlapping observations separate ecological plots by sex summarize ecological observations by species and sex remove missing weights before aggregation rank ecological groups by mean weight aesthetic mapping logarithmic scales layered graphics gaussian kernel density faceting split-apply-combine grouped mean missing-value filtering scatterplot log-scale scatterplot boxplot jitter plot violin plot faceted boxplot ecological survey species sex mean weight hindfoot length plot type grouped summary portal project ggplot2 viridis data visualization data carpentry ecology r ecology lesson species weight summary data carpentry ggplot2 portal ecology visualization layered_plot read_csv drop_null boxplot_data merge mutate group_by summarize arrange    data-analysis-visualization-r-ecologists data analysis and visualization in r for ecologists data visualization with ggplot2; grouped summaries appendix"
     },
     {
       "id": "oriclabs/little-book-biomedical-statistics",
