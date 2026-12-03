@@ -18,12 +18,12 @@ scripts/                  index and integrity checks
 After publication, clients use:
 
 ```text
-https://registry.lang.bio/v1/index.json
+https://registry.biolang.dev/v1/index.json
 ```
 
-The complete endpoint map is `registry/v1/api.json`. Every document is static JSON, so it can be served from GitHub Pages or a CDN at `registry.lang.bio` without a registry application server. Studio may also accept custom registry URLs and direct manifests. Lesson catalogue actions link to the exact `publisher/name@version`; Studio reviews and verifies that manifest before offering an explicit **Install, prepare & run all** action. Merely opening the link never installs content, downloads data, or executes code.
+The complete endpoint map is `registry/v1/api.json`. Every document is static JSON, so it can be served from GitHub Pages or a CDN at `registry.biolang.dev` without a registry application server. Studio may also accept custom registry URLs and direct manifests. Lesson catalogue actions link to the exact `publisher/name@version`; Studio reviews and verifies that manifest before offering an explicit **Install, prepare & run all** action. Merely opening the link never installs content, downloads data, or executes code.
 
-Opening `https://registry.lang.bio/` in a browser shows the searchable human-facing catalogue. Clients and other user interfaces consume the stable `/v1/` JSON endpoints. Catalogue links reuse one named Studio browser tab; selecting other lessons returns to that Studio workspace, where each lesson opens as its own notebook tab. Studio focuses an already-open notebook for the same verified lesson revision and keeps changed revisions separate so edited work is not overwritten.
+Opening `https://registry.biolang.dev/` in a browser shows the searchable human-facing catalogue. Clients and other user interfaces consume the stable `/v1/` JSON endpoints. Catalogue links reuse one named Studio browser tab; selecting other lessons returns to that Studio workspace, where each lesson opens as its own notebook tab. Studio focuses an already-open notebook for the same verified lesson revision and keeps changed revisions separate so edited work is not overwritten.
 
 The public catalogue and Studio deliberately remain two views of one contract. The website is the detailed, shareable discovery surface; Studio adds device-local states and actions such as Available, Installed, Open, Update available, Locally modified and Prepared. Content-kind colours, checksum wording, trust labels, version identity and search text are kept aligned by tests. No account service or dynamic registry backend is required.
 
@@ -48,7 +48,7 @@ publishing source entries, scripts, schemas, or repository history.
 Repository administrators must complete the one-time GitHub configuration:
 
 1. Open **Settings → Pages** and select **GitHub Actions** as the source.
-2. Set the custom domain to `registry.lang.bio` and enable **Enforce HTTPS**
+2. Set the custom domain to `registry.biolang.dev` and enable **Enforce HTTPS**
    after its certificate is ready.
 3. At the DNS provider, create a `CNAME` record from `registry.lang.bio` to
    `oriclabs.github.io`.

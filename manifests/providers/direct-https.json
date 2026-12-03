@@ -7,7 +7,7 @@
   "summary": "Direct HTTPS files whose sizes and SHA-256 digests are pinned by a dataset manifest.",
   "description": "The built-in direct adapter streams an explicitly declared HTTPS file, rejects unsafe paths, enforces the declared size, verifies SHA-256, and only then moves it into the local cache.",
   "categories": ["general", "file-download"],
-  "homepage": "https://lang.bio",
+  "homepage": "https://biolang.dev",
   "apiDocumentation": "https://github.com/oriclabs/biolang-registry/blob/main/README.md",
   "authentication": "none",
   "capabilities": ["download", "range", "metadata"],
