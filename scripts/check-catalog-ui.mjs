@@ -18,6 +18,4 @@ if (/<script[^>]+src=/i.test(html)) throw new Error("registry catalogue must not
 const moduleScript = /<script type="module">([\s\S]*?)<\/script>/.exec(html)?.[1];
 if (!moduleScript) throw new Error("registry catalogue module script is missing");
 new Function(moduleScript);
-const cname = readFileSync(path.join(root, "registry", "CNAME"), "utf8").trim();
-if (cname !== "registry.lang.bio") throw new Error("registry CNAME does not match the published catalogue URL");
 console.log("registry catalogue structure and script checked");

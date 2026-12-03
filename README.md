@@ -41,21 +41,15 @@ collection; subject discovery comes from its categories and tags.
 ## Hosting
 
 `.github/workflows/pages.yml` validates the generated index and publishes only
-the `registry/` directory to GitHub Pages after changes reach `main`. The Pages
-artifact therefore exposes `registry/v1/index.json` as `/v1/index.json` without
+the `registry/` directory to Cloudflare Pages after changes reach `main`. The
+site therefore exposes `registry/v1/index.json` as `/v1/index.json` without
 publishing source entries, scripts, schemas, or repository history.
 
-Repository administrators must complete the one-time GitHub configuration:
-
-1. Open **Settings → Pages** and select **GitHub Actions** as the source.
-2. Set the custom domain to `registry.biolang.dev` and enable **Enforce HTTPS**
-   after its certificate is ready.
-3. At the DNS provider, create a `CNAME` record from `registry.lang.bio` to
-   `oriclabs.github.io`.
-
-The workflow may also be started manually from the Actions page. Its
-`github-pages` environment records the deployed URL and prevents overlapping
-deployments from cancelling a deployment already in progress.
+The site is the `biolang-registry` Cloudflare Pages project, with
+`registry.biolang.dev` as its custom domain. Publishing needs the
+`CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets; without them the
+publish step is skipped. The workflow may also be started manually from the
+Actions page.
 
 ## Data contract
 
