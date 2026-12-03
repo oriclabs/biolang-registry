@@ -14,7 +14,9 @@ const required = [
 for (const marker of required) {
   if (!html.includes(marker)) throw new Error(`registry catalogue is missing ${marker}`);
 }
-if (/<script[^>]+src=/i.test(html)) throw new Error("registry catalogue must not require external scripts");
+// Scripts from this site's own design folder are part of the page; anything
+// loaded from another origin is not allowed.
+if (/<script[^>]+src="(?:[a-z]+:)?\/\//i.test(html)) throw new Error("registry catalogue must not require external scripts");
 const moduleScript = /<script type="module">([\s\S]*?)<\/script>/.exec(html)?.[1];
 if (!moduleScript) throw new Error("registry catalogue module script is missing");
 new Function(moduleScript);

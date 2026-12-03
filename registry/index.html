@@ -4,31 +4,131 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Search verified BioLang datasets, providers, lessons, packages, workflows, and tools.">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#f3f5f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101623" media="(prefers-color-scheme: dark)">
   <title>BioLang Registry</title>
+  <script src="design/theme.js"></script>
+  <link rel="stylesheet" href="design/tokens.css">
+  <link rel="stylesheet" href="design/base.css">
   <style>
-    :root{color-scheme:light;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--bg:#f1f5f9;--panel:#fff;--soft:#f8fafc;--line:#e2e8f0;--text:#1e293b;--dim:#475569;--accent:#7c3aed;--accent-soft:#ede9fe;--green:#059669;--amber:#d97706}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}button,input{font:inherit}button{cursor:pointer}a{color:var(--accent)}
-    header{background:#0f172a;color:#e2e8f0;border-bottom:1px solid #1e293b}.top{max-width:1200px;margin:auto;padding:15px 22px;display:flex;align-items:center;gap:15px}.mark{width:31px;height:31px;border-radius:9px;background:linear-gradient(145deg,#7c3aed,#0891b2);display:grid;place-items:center;font-weight:900}.brand{line-height:1.15}.brand strong,.brand span{display:block}.brand span{font-size:10px;color:#94a3b8;margin-top:3px}.top nav{margin-left:auto;display:flex;gap:15px;font-size:11px}.top nav a{color:#cbd5e1;text-decoration:none}.top nav a:hover{color:#fff}
-    main{max-width:1200px;margin:auto;padding:38px 22px 70px}.hero{display:flex;justify-content:space-between;gap:32px;align-items:end;margin-bottom:22px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-weight:850;font-size:10px}.hero h1{font-size:38px;letter-spacing:-.035em;margin:5px 0 8px;color:#0f172a}.hero p{margin:0;color:var(--dim);max-width:650px;line-height:1.55;font-size:14px}.live{font-size:10px;color:var(--dim);white-space:nowrap}.live:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px #d1fae5;margin-right:7px}
-    .controls{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:0 2px 8px rgb(15 23 42/4%)}.search{width:100%;height:45px;border:1px solid #cbd5e1;border-radius:8px;padding:0 14px;outline:0;color:var(--text)}.search:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgb(124 58 237/12%)}.tabs{display:flex;gap:6px;overflow:auto;padding-top:11px}.tabs button{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 10px;color:var(--dim);font-size:11px;white-space:nowrap}.tabs button.active{background:var(--accent);border-color:var(--accent);color:#fff}.tabs span{opacity:.92;margin-left:4px}
-    .catalogue{display:grid;grid-template-columns:minmax(330px,1.05fr) minmax(350px,.95fr);gap:15px;margin-top:15px;align-items:start}.results-head{font-size:11px;color:var(--dim);padding:4px 2px 9px}.results-head strong{color:var(--text);font-size:13px}.card{display:block;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:8px;padding:14px;color:var(--text)}.card:hover,.card.selected{border-color:#a78bfa;box-shadow:0 3px 12px rgb(76 29 149/8%)}.card.selected{box-shadow:0 0 0 2px rgb(124 58 237/10%)}.card-top,.badges,.card-foot{display:flex;gap:5px;align-items:center}.card-top{justify-content:space-between}.kind{text-transform:uppercase;letter-spacing:.09em;color:#64748b;font-size:9px;font-weight:850}.badge{border-radius:999px;padding:3px 6px;font-size:8px;text-transform:uppercase;letter-spacing:.04em;font-weight:800}.verified{background:#d1fae5;color:#047857}.preview{background:#fef3c7;color:#92400e}.browser{background:#cffafe;color:#0e7490}.card h2{font-size:16px;margin:9px 0 4px}.card p{font-size:12px;color:var(--dim);line-height:1.45;margin:0}.series-line{display:block;margin:8px 0 -4px;color:#6d28d9;font-size:9px;font-weight:800}.chips{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0}.chips span{font-size:9px;padding:3px 6px;background:var(--accent-soft);color:#6d28d9;border-radius:999px}.card-foot{border-top:1px solid #f1f5f9;padding-top:8px;color:#5b6b82;font-size:9px;flex-wrap:wrap}.card-foot span+span:before{content:"·";margin-right:5px}
-    .card,.detail{--registry-kind:#475569;--registry-kind-soft:#f1f5f9}.kind-lesson{--registry-kind:#6d28d9;--registry-kind-soft:#ede9fe}.kind-dataset{--registry-kind:#0f766e;--registry-kind-soft:#ccfbf1}.kind-workflow{--registry-kind:#1d4ed8;--registry-kind-soft:#dbeafe}.kind-package{--registry-kind:#854d0e;--registry-kind-soft:#fef3c7}.kind-tool{--registry-kind:#047857;--registry-kind-soft:#d1fae5}.kind-provider{--registry-kind:#9f1239;--registry-kind-soft:#ffe4e6}.card{border-left:3px solid var(--registry-kind)}.card .kind,.detail>.kind{color:var(--registry-kind);background:var(--registry-kind-soft);border-radius:999px;padding:3px 7px}.integrity{background:#e0f2fe;color:#075985}.trust.verified{background:#dcefe7;color:#23634f}.trust.preview{background:#f5e9d2;color:#7b5b20}.chips span{background:var(--registry-kind-soft);color:var(--registry-kind)}
-    .detail{position:sticky;top:15px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:19px;max-height:calc(100vh - 30px);overflow:auto;box-shadow:0 5px 20px rgb(15 23 42/6%)}.detail h2{font-size:23px;letter-spacing:-.025em;margin:10px 0 3px;color:#0f172a}.detail>code{font-size:10px;color:var(--dim);overflow-wrap:anywhere}.detail>p{font-size:13px;line-height:1.5;color:var(--dim)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:16px 0}.fact span,.fact strong{display:block}.fact span{font-size:8px;text-transform:uppercase;letter-spacing:.08em;color:#5b6b82;font-weight:800}.fact strong{font-size:11px;margin-top:2px;overflow-wrap:anywhere}.group{margin-top:13px}.group h3{font-size:9px;text-transform:uppercase;letter-spacing:.09em;color:#64748b;margin:0 0 6px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin:17px 0 5px}.actions a{border:1px solid #cbd5e1;border-radius:7px;padding:7px 10px;text-decoration:none;font-size:11px}.actions .primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:750}.studio-note{font-size:9px!important;margin:0 0 15px!important;color:#7c879f!important}.hash{border-top:1px solid var(--line);padding-top:13px;margin-top:15px}.hash summary{font-size:10px;color:var(--dim);cursor:pointer}.hash code{display:block;margin-top:7px;background:var(--soft);padding:7px;border-radius:5px;font-size:8px;overflow-wrap:anywhere}.empty{min-height:170px;display:grid;place-content:center;text-align:center;color:var(--dim)}.empty strong,.empty span{display:block}.empty span{font-size:11px;margin-top:4px}.error{border:1px solid #fecaca;background:#fef2f2;color:#991b1b;border-radius:8px;padding:12px;margin-top:15px}
-    footer{border-top:1px solid var(--line);background:var(--soft);color:var(--dim);font-size:11px}.footer-inner{max-width:1200px;margin:auto;padding:18px 22px;display:flex;gap:15px;flex-wrap:wrap}.footer-inner span{margin-right:auto}
-    @media(max-width:850px){.hero{display:block}.live{display:block;margin-top:14px}.catalogue{grid-template-columns:1fr}.detail{position:static;max-height:none;order:1;margin-bottom:12px}.results{order:2}}
-    @media(max-width:520px){main{padding:25px 13px 50px}.top{padding:12px 13px}.top nav a:not(:last-child){display:none}.hero h1{font-size:31px}.facts{grid-template-columns:1fr}}
+    body { margin: 0; background: var(--bl-bg); color: var(--bl-text); font: 16px/1.5 var(--bl-font-text); }
+    * { box-sizing: border-box; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    a { color: var(--bl-accent); text-underline-offset: 3px; }
+    code { font-family: var(--bl-font-code); }
+
+    .top { max-width: 1200px; margin: auto; padding: 16px 22px 14px; display: flex; align-items: baseline; gap: 22px; }
+    .brand { font-weight: 700; font-size: 19px; margin-right: auto; }
+    .top nav { display: flex; gap: 20px; font-size: 15px; }
+    .top nav a { color: var(--bl-dim); text-decoration: none; }
+    .top nav a:hover { color: var(--bl-text); text-decoration: underline; }
+    .mode { font-size: 14px; background: none; color: var(--bl-dim); border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 3px 10px; }
+
+    main { max-width: 1200px; margin: auto; padding: 40px 22px 70px; }
+    .hero { margin-bottom: 24px; }
+    .hero h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 10px; }
+    .hero p { margin: 0; color: var(--bl-dim); max-width: 40em; font-size: 17px; }
+
+    .search { width: 100%; height: 46px; border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 0 14px; background: var(--bl-panel); color: var(--bl-text); }
+    .search::placeholder { color: var(--bl-muted); opacity: 1; }
+    .search:focus { outline: 2px solid var(--bl-accent); outline-offset: 1px; }
+    .tabs { display: flex; gap: 4px; overflow: auto; padding-top: 12px; border-bottom: 1px solid var(--bl-border); }
+    .tabs button { border: 0; border-bottom: 3px solid transparent; background: none; padding: 6px 12px 7px; color: var(--bl-dim); font-size: 15px; white-space: nowrap; }
+    .tabs button:hover { color: var(--bl-text); }
+    .tabs button.active { color: var(--bl-accent); border-bottom-color: var(--bl-accent); font-weight: 600; }
+    .tabs span { margin-left: 5px; font-family: var(--bl-font-code); font-size: 13px; }
+
+    .catalogue { display: grid; grid-template-columns: minmax(330px, 1.05fr) minmax(350px, .95fr); gap: 20px; margin-top: 18px; align-items: start; }
+    .results-head { font-size: 14px; color: var(--bl-dim); padding: 2px 2px 10px; }
+    .results-head strong { color: var(--bl-text); }
+
+    /* Each kind of entry has one colour, used for its left rule and its label. */
+    .card, .detail { --kind: var(--bl-dim); --kind-soft: var(--bl-panel-soft); }
+    .kind-lesson { --kind: var(--bl-accent); --kind-soft: var(--bl-accent-soft); }
+    .kind-dataset { --kind: var(--bl-green); --kind-soft: var(--bl-green-soft); }
+    .kind-workflow { --kind: var(--bl-blue); --kind-soft: var(--bl-blue-soft); }
+    .kind-package { --kind: var(--bl-amber); --kind-soft: var(--bl-amber-soft); }
+    .kind-provider { --kind: var(--bl-red); --kind-soft: var(--bl-red-soft); }
+
+    .card { display: block; width: 100%; text-align: left; background: var(--bl-panel); border: 1px solid var(--bl-border); border-left: 3px solid var(--kind); border-radius: 0 var(--bl-radius) var(--bl-radius) 0; margin-bottom: 8px; padding: 13px 15px; color: var(--bl-text); }
+    .card:hover { border-color: var(--bl-border-strong); border-left-color: var(--kind); }
+    .card.selected { background: var(--kind-soft); border-color: var(--kind); }
+    .card-top, .badges, .card-foot { display: flex; gap: 8px; align-items: center; }
+    .card-top { justify-content: space-between; }
+    .kind { color: var(--kind); font-size: 13px; font-weight: 600; text-transform: capitalize; }
+    .badge { font-size: 12px; color: var(--bl-dim); }
+    .badge.verified { color: var(--bl-green); font-weight: 600; }
+    .badge.preview { color: var(--bl-amber); font-weight: 600; }
+    .badge + .badge { border-left: 1px solid var(--bl-border-strong); padding-left: 8px; }
+    .card h2 { font-size: 18px; line-height: 1.3; margin: 6px 0 3px; }
+    .card p { font-size: 15px; color: var(--bl-dim); margin: 0; }
+    .card.selected p { color: var(--bl-text); }
+    .series-line { display: block; margin: 6px 0 -2px; color: var(--kind); font-size: 13px; font-weight: 600; }
+    .chips { display: flex; gap: 5px; flex-wrap: wrap; margin: 10px 0; }
+    .chips span { font-size: 13px; padding: 1px 7px; border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); color: var(--bl-dim); background: var(--bl-panel); }
+    .card-foot { border-top: 1px solid var(--bl-border); padding-top: 8px; color: var(--bl-muted); font-size: 13px; flex-wrap: wrap; gap: 4px 14px; }
+    .card.selected .card-foot { color: var(--bl-text); border-top-color: var(--kind); }
+
+    .detail { position: sticky; top: 15px; background: var(--bl-panel); border: 1px solid var(--bl-border); border-top: 3px solid var(--kind); border-radius: 0 0 var(--bl-radius-panel) var(--bl-radius-panel); padding: 20px; max-height: calc(100vh - 30px); overflow: auto; }
+    .detail h2 { font-size: 26px; line-height: 1.2; letter-spacing: -0.01em; margin: 8px 0 4px; }
+    .detail > code { font-size: 13px; color: var(--bl-dim); overflow-wrap: anywhere; }
+    .detail > p { font-size: 16px; color: var(--bl-dim); }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin: 16px 0; }
+    .fact span, .fact strong { display: block; }
+    .fact span { font-size: 13px; color: var(--bl-muted); }
+    .fact strong { font-size: 15px; font-weight: 600; overflow-wrap: anywhere; }
+    .group { margin-top: 14px; }
+    .group h3 { font-size: 14px; font-weight: 600; color: var(--bl-dim); margin: 0 0 6px; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 6px; }
+    .actions a { border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 7px 14px; text-decoration: none; font-size: 15px; }
+    .actions .primary { background: var(--bl-accent-solid); border-color: var(--bl-accent-solid); color: var(--bl-on-accent); font-weight: 600; }
+    .studio-note { font-size: 13px !important; margin: 0 0 15px !important; color: var(--bl-muted) !important; }
+    .hash { border-top: 1px solid var(--bl-border); padding-top: 13px; margin-top: 15px; }
+    .hash summary { font-size: 14px; color: var(--bl-dim); cursor: pointer; }
+    .hash code { display: block; margin-top: 7px; background: var(--bl-panel-soft); padding: 8px; border-radius: var(--bl-radius); font-size: 12px; overflow-wrap: anywhere; }
+    .empty { min-height: 170px; display: grid; place-content: center; text-align: center; color: var(--bl-dim); }
+    .empty strong, .empty span { display: block; }
+    .empty span { font-size: 15px; margin-top: 4px; }
+    .error { border-left: 3px solid var(--bl-red); background: var(--bl-red-soft); color: var(--bl-text); padding: 12px 14px; margin-top: 15px; }
+
+    footer { border-top: 1px solid var(--bl-border); color: var(--bl-dim); font-size: 14px; }
+    .footer-inner { max-width: 1200px; margin: auto; padding: 18px 22px; display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-inner span { margin-right: auto; }
+
+    @media (max-width: 850px) {
+      .catalogue { grid-template-columns: 1fr; }
+      .detail { position: static; max-height: none; order: 1; margin-bottom: 12px; }
+      .results { order: 2; }
+    }
+    @media (max-width: 520px) {
+      main { padding: 26px 13px 50px; }
+      .top { padding: 12px 13px; }
+      .top nav a:not(:last-child) { display: none; }
+      .hero h1 { font-size: 31px; }
+      .facts { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <header><div class="top"><div class="mark">B</div><div class="brand"><strong>BioLang Registry</strong><span>discover · verify · reproduce</span></div><nav><a href="v1/api.json">API</a><a href="v1/index.json">JSON index</a><a href="https://github.com/oriclabs/biolang-registry">GitHub</a></nav></div></header>
+  <header><div class="top"><div class="brand">BioLang Registry</div><nav><a href="v1/api.json">API</a><a href="v1/index.json">JSON index</a><a href="https://github.com/oriclabs/biolang-registry">GitHub</a></nav><button class="mode" id="mode" type="button">Dark mode</button></div><div class="bl-read" aria-hidden="true"></div></header>
   <main>
-    <section class="hero"><div><span class="eyebrow">Public BioLang catalogue</span><h1>Find trusted analysis content</h1><p>Browse lessons, datasets, providers, workflows and tools. The registry stores discovery metadata; downloads remain explicit and checksum-verified by BioLang clients.</p></div><span class="live">Static, versioned API</span></section>
+    <section class="hero"><div><h1>Find trusted analysis content</h1><p>Browse lessons, datasets, providers, workflows and tools. The registry stores discovery metadata; downloads remain explicit and checksum-verified by BioLang clients.</p></div></section>
     <section class="controls"><input id="search" class="search" type="search" aria-label="Search registry" placeholder="Search single-cell, statistics, Homo sapiens, CSV…"><div id="tabs" class="tabs" role="tablist" aria-label="Content type"></div></section>
     <div id="error" class="error" hidden></div>
     <div class="catalogue"><section class="results"><div id="count" class="results-head">Loading registry…</div><div id="cards"></div></section><aside id="detail" class="detail" aria-label="Registry entry details"><div class="empty"><strong>Select an entry</strong><span>Compatibility, provenance and links will appear here.</span></div></aside></div>
   </main>
   <footer><div class="footer-inner"><span>BioLang Registry schema 1</span><a href="v1/categories.json">Categories</a><a href="v1/datasets.json">Datasets</a><a href="v1/providers.json">Providers</a></div></footer>
+  <script src="design/read.js"></script>
+  <script>
+    (function () {
+      var button = document.getElementById("mode");
+      function label() { button.textContent = BioLangTheme.get() === "dark" ? "Light mode" : "Dark mode"; }
+      button.addEventListener("click", function () { BioLangTheme.toggle(); });
+      document.addEventListener("biolang:theme", label);
+      label();
+    })();
+  </script>
   <script type="module">
     const kinds=[['all','All'],['lesson','Lessons'],['dataset','Datasets'],['workflow','Workflows'],['package','Packages'],['tool','Tools'],['provider','Providers']];
     const state={entries:[],kind:'all',query:'',selected:''};
