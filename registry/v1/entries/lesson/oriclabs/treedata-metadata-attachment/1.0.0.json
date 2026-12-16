@@ -10,7 +10,7 @@
   "status": "withdrawn",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-metadata-attachment/lesson.json",
-  "manifestSha256": "3b68b65147560dc2036ee75bafd895ac8b63c507ef38da37d6e68c023ab681f7",
+  "manifestSha256": "65983f9e5921f4f52e20e58a2ae81151b1a5c05755fa1c894a50c5922247ca53",
   "publishedAt": "2026-09-03",
   "compatibility": {
     "biolang": ">=1.5.0",

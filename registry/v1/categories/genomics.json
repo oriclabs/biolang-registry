@@ -21,7 +21,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/genomics/computational-genomics-refseq-tss/lesson.json",
-      "manifestSha256": "c7add6e9f16d27862e7c7098e2d7273692c065d1d1b2c7cd3056e8150e64a9ad",
+      "manifestSha256": "3a41e037d390e3322ef0d8a47308be44a5b9c13bda048b0654df37186387c795",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",

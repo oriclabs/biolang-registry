@@ -10,7 +10,7 @@
   "status": "withdrawn",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-snp-traits/lesson.json",
-  "manifestSha256": "5c24b29e4d12618043c8a66dc2baf7e58932e2292f4a554cb7d6676c1ded16f7",
+  "manifestSha256": "56d71b3bcdf7b08ed702f520f5b3789d750d635f73415f7fc9163bde58e358b8",
   "publishedAt": "2026-09-03",
   "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
   "categories": ["phylogenetics", "visualization", "teaching"],

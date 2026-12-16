@@ -10,7 +10,7 @@
   "status": "stable",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-lung-survival/lesson.json",
-  "manifestSha256": "f3e03facd9e8d1dabaf393ba35ecb24aea118ebabaed835ffec6c6c39af93903",
+  "manifestSha256": "143a355a1023b52f8260c50a98c265fcbcf5cb608d7086bf6ae13eb09db4ef50",
   "publishedAt": "2026-09-03",
   "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
   "categories": ["biostatistics", "clinical-research", "data-analysis", "visualization", "teaching"],
