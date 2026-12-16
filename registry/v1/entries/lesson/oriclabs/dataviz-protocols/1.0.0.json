@@ -10,7 +10,7 @@
   "status": "withdrawn",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/visualization/dataviz-protocols/lesson.json",
-  "manifestSha256": "c59bd413fcbfcebd8734892e5cbd4eb32827385d2b770d322e194cf12620e2e5",
+  "manifestSha256": "38e2fa933442df36cd96996f5599acc53d37d219e547f801aa1b52ede58c3574",
   "publishedAt": "2026-09-03",
   "compatibility": {
     "biolang": ">=1.5.0",

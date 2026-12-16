@@ -10,7 +10,7 @@
   "status": "withdrawn",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/fish-forecast-anchovy/lesson.json",
-  "manifestSha256": "a35ccfd3e2f21a4391a66b290a59dce9965c2783760cb8dbd0de3eb63768b5ec",
+  "manifestSha256": "b60a63492c884554a348545dc7e96e2901138e226bfcddab1b165ec20ae68c12",
   "publishedAt": "2026-09-03",
   "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
   "categories": ["ecology", "fisheries", "forecasting", "data-analysis", "teaching"],

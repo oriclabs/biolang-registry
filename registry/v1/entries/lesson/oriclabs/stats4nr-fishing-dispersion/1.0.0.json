@@ -10,7 +10,7 @@
   "status": "withdrawn",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-fishing-dispersion/lesson.json",
-  "manifestSha256": "1ede647d0980e7991679fc349ff20e9eafb8e751f43bb6728a7666f23d3599c4",
+  "manifestSha256": "643c997083487fc8b5cbb70fdbf89534d0580ffd6304a6b56c06e7c73a78de6c",
   "publishedAt": "2026-09-03",
   "compatibility": {
     "biolang": ">=1.5.0",

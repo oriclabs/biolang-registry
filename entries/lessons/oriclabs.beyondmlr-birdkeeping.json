@@ -10,7 +10,7 @@
   "status": "stable",
   "verified": false,
   "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/epidemiology/beyondmlr-birdkeeping/lesson.json",
-  "manifestSha256": "8ec9884108653ae17704c2fae3ec26b7f06e3543a86e02e890a6a4d310f6d11e",
+  "manifestSha256": "1687a5c338e943a8e4f4df178e7d2449d604a9c7e2f8cfd1c45b78e485c448ce",
   "publishedAt": "2026-09-03",
   "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
   "categories": ["epidemiology", "biostatistics", "clinical-research", "data-analysis", "teaching"],

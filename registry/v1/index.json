@@ -301,7 +301,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-lung-survival/lesson.json",
-      "manifestSha256": "f3e03facd9e8d1dabaf393ba35ecb24aea118ebabaed835ffec6c6c39af93903",
+      "manifestSha256": "143a355a1023b52f8260c50a98c265fcbcf5cb608d7086bf6ae13eb09db4ef50",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -859,7 +859,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/epidemiology/beyondmlr-birdkeeping/lesson.json",
-      "manifestSha256": "8ec9884108653ae17704c2fae3ec26b7f06e3543a86e02e890a6a4d310f6d11e",
+      "manifestSha256": "1687a5c338e943a8e4f4df178e7d2449d604a9c7e2f8cfd1c45b78e485c448ce",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -1016,7 +1016,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/genomics/computational-genomics-refseq-tss/lesson.json",
-      "manifestSha256": "c7add6e9f16d27862e7c7098e2d7273692c065d1d1b2c7cd3056e8150e64a9ad",
+      "manifestSha256": "3a41e037d390e3322ef0d8a47308be44a5b9c13bda048b0654df37186387c795",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -1288,7 +1288,7 @@
       "status": "withdrawn",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/visualization/dataviz-protocols/lesson.json",
-      "manifestSha256": "c59bd413fcbfcebd8734892e5cbd4eb32827385d2b770d322e194cf12620e2e5",
+      "manifestSha256": "38e2fa933442df36cd96996f5599acc53d37d219e547f801aa1b52ede58c3574",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -1403,7 +1403,7 @@
       "status": "withdrawn",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/fish-forecast-anchovy/lesson.json",
-      "manifestSha256": "a35ccfd3e2f21a4391a66b290a59dce9965c2783760cb8dbd0de3eb63768b5ec",
+      "manifestSha256": "b60a63492c884554a348545dc7e96e2901138e226bfcddab1b165ec20ae68c12",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -2219,7 +2219,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/microbiology/mswr-bacteria-extrapolation/lesson.json",
-      "manifestSha256": "4fc86567dde2ba054c90c62e898b0369445e659749305d0037c0f3d6f54539a6",
+      "manifestSha256": "ff2dc6986e24baa95d1e4d11052d98d9f2a68d06b992eb993f2007b4782cbc05",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -2301,7 +2301,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-blood-storage-columns/lesson.json",
-      "manifestSha256": "b42f2eb46cc5781772b89c7702c50d2dec5a7276c6db5324d0ed992cdc1352bd",
+      "manifestSha256": "d3897ecd0f9d73d2b82d25e714e4ccdf593c2bbc17fb14ec5d4fd1a3d467a426",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -2456,7 +2456,7 @@
       "status": "withdrawn",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-fishing-dispersion/lesson.json",
-      "manifestSha256": "1ede647d0980e7991679fc349ff20e9eafb8e751f43bb6728a7666f23d3599c4",
+      "manifestSha256": "643c997083487fc8b5cbb70fdbf89534d0580ffd6304a6b56c06e7c73a78de6c",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -2536,7 +2536,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-redpine-ols/lesson.json",
-      "manifestSha256": "81a8f0f02181a92ea7a37352647b2f6eea31b721131aa13e2b6dd4d442561112",
+      "manifestSha256": "a89d77c8222e8bee1b96bdc1397072a49511757edde0d80752a8507cce675378",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -2616,7 +2616,7 @@
       "status": "withdrawn",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-metadata-attachment/lesson.json",
-      "manifestSha256": "3b68b65147560dc2036ee75bafd895ac8b63c507ef38da37d6e68c023ab681f7",
+      "manifestSha256": "65983f9e5921f4f52e20e58a2ae81151b1a5c05755fa1c894a50c5922247ca53",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -2695,7 +2695,7 @@
       "status": "withdrawn",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-snp-traits/lesson.json",
-      "manifestSha256": "5c24b29e4d12618043c8a66dc2baf7e58932e2292f4a554cb7d6676c1ded16f7",
+      "manifestSha256": "56d71b3bcdf7b08ed702f520f5b3789d750d635f73415f7fc9163bde58e358b8",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
