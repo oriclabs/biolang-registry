@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/deconvolution",
+  "name": "deconvolution",
+  "title": "Bulk RNA-seq deconvolution",
+  "summary": "Bulk RNA-seq cell type deconvolution: NNLS, marker scoring, purity estimation",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/deconvolution-0.1.0.json",
+  "manifestSha256": "ec0e7c4cc073d0679e0b8f0ed80fd7c96c08a1299df975c224738ea4231c0721",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "transcriptomics",
+    "single-cell"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/deconvolution",
+  "licence": "MIT",
+  "validation": "8 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Cell type fractions per sample by non-negative least squares",
+      "Marker-based scoring when there is no reference",
+      "Tumour purity from the fractions",
+      "Correlation between cell types across samples"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {
+      "rnaseq": "*"
+    },
+    "functions": [
+      "correlation",
+      "markers",
+      "nnls",
+      "purity",
+      "run"
+    ],
+    "documented": 5,
+    "tests": {
+      "files": 1,
+      "functions": 8,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

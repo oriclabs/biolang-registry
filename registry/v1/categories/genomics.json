@@ -3,9 +3,10 @@
   "category": {
     "id": "genomics",
     "title": "Genomics",
-    "count": 2,
+    "count": 9,
     "kinds": [
-      "lesson"
+      "lesson",
+      "package"
     ]
   },
   "entries": [
@@ -165,6 +166,556 @@
         "url": "https://www.huber.embl.de/msmb/",
         "order": 2,
         "chapter": "Chapter 1 - Exercise 1.8, C. elegans mitochondrial composition"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/annotation",
+      "name": "annotation",
+      "title": "Genomic annotation",
+      "summary": "Genomic annotation: GTF/GFF3 parsing, gene bodies, promoters, interval overlap, peak annotation",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/annotation-0.1.0.json",
+      "manifestSha256": "332d02fa5bb08e2c207cd3c1a409b9c335685964410fea83b262b6efdb45f442",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genomics",
+        "annotation"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/annotation",
+      "licence": "MIT",
+      "validation": "8 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read GTF and GFF3 files into gene tables and an ID map",
+          "Gene bodies and promoter regions with set upstream and downstream sizes",
+          "Interval overlap between any two region tables",
+          "Annotate peaks with their nearest genes"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "annotate",
+          "genes",
+          "id_map",
+          "load",
+          "overlap",
+          "promoters"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 8,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/chipseq",
+      "name": "chipseq",
+      "title": "ChIP-seq and ATAC-seq peaks",
+      "summary": "ChIP-seq and ATAC-seq: peak merging, consensus peaks, FRiP score, TSS enrichment, annotation",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/chipseq-0.1.0.json",
+      "manifestSha256": "fe016b7157b262ed1d361341ad1f95280eba2953ecfcd4f4dda26f60eff513c4",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "epigenomics",
+        "genomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/chipseq",
+      "licence": "MIT",
+      "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read BED and narrowPeak files",
+          "Merge peaks and build consensus peaks across samples",
+          "Remove blacklisted regions",
+          "FRiP, TSS enrichment and peak size QC in one report",
+          "Annotate peaks with nearby genes"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "annotate",
+          "consensus",
+          "filter_blacklist",
+          "frip",
+          "load_bed",
+          "load_narrowpeak",
+          "mean_peak_size",
+          "merge",
+          "n_peaks",
+          "peak_sizes",
+          "qc_report",
+          "tss_score"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 10,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/cnv",
+      "name": "cnv",
+      "title": "Copy number variation",
+      "summary": "Copy number variation analysis: log2 ratios, CBS segmentation, CN calls, allele-specific CNV",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/cnv-0.1.0.json",
+      "manifestSha256": "e99296bed0f2cf4696e03e7a39f3dadc71222bdc6365d8c46a5856964f0f28bd",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genomics",
+        "cancer"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cnv",
+      "licence": "MIT",
+      "validation": "7 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Log2 tumour/normal ratios",
+          "Circular binary segmentation",
+          "Copy number calls for a chosen ploidy",
+          "Allele-specific copy number from B-allele frequencies"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "allelic",
+          "call",
+          "ratios",
+          "segment",
+          "summary"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 7,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/hic",
+      "name": "hic",
+      "title": "Hi-C chromatin conformation",
+      "summary": "Hi-C chromatin conformation: ICE normalization, insulation score, TAD boundary calling, distance decay",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/hic-0.1.0.json",
+      "manifestSha256": "0fe0d7ba42f5d029ff715e018ee0174c5640b52a5f9462189426d18307edd354",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "epigenomics",
+        "genomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/hic",
+      "licence": "MIT",
+      "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "ICE normalisation of contact matrices",
+          "Insulation scores and TAD boundaries",
+          "Distance decay, expected contacts and observed/expected"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "boundaries",
+          "contact_table",
+          "decay",
+          "expected",
+          "insulation",
+          "normalize",
+          "obs_over_expected",
+          "ordered_table"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 10,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/motif",
+      "name": "motif",
+      "title": "Transcription factor motifs",
+      "summary": "Transcription factor motif analysis: IUPAC scanning, PWM construction, motif enrichment",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/motif-0.1.0.json",
+      "manifestSha256": "cc70dac4df982696f70e12f9ab432992128bf223837a017a3fe49c19ea8e3cad",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "sequence-analysis",
+        "genomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/motif",
+      "licence": "MIT",
+      "validation": "9 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Scan sequences with IUPAC patterns or position weight matrices",
+          "Build PWMs and consensus sequences from aligned sites",
+          "Motif enrichment against a background",
+          "GC content in windows"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
+        "functions": [
+          "consensus",
+          "enrich",
+          "gc",
+          "iupac",
+          "pwm",
+          "scan"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 9,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/oric",
+      "name": "oric",
+      "title": "Origins of replication",
+      "summary": "Origin of replication prediction for bacterial genomes",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/oric-0.1.0.json",
+      "manifestSha256": "8a0ab95b006c5cd681f6eb33da58f5b2291bbf599b35ed4c579246e201ad3667",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genomics",
+        "microbiology"
+      ],
+      "tags": [
+        "oric",
+        "replication",
+        "dnaa",
+        "gc-skew",
+        "microbiology"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/oric",
+      "licence": "MIT",
+      "validation": "2 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "GC skew and cumulative skew along a bacterial genome",
+          "Find DnaA boxes on both strands, allowing mismatches",
+          "Predict the origin and terminus of replication",
+          "Skew tables and plots"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "at_content",
+          "find_dnaa_boxes",
+          "find_skew_maximum",
+          "find_skew_minimum",
+          "gc_skew_profile",
+          "plot_skew",
+          "predict_oric",
+          "scan_oric_table"
+        ],
+        "documented": 7,
+        "tests": {
+          "files": 1,
+          "functions": 2,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/variants",
+      "name": "variants",
+      "title": "VCF variants",
+      "summary": "VCF variant analysis: parsing, filtering, annotation, Ti/Tv ratio, allele frequencies",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/variants-0.1.0.json",
+      "manifestSha256": "85e0bb34ff6063090945786aeb25254fbdd6d8f31e830e0fdbdf7ae821c8927d",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genetics",
+        "genomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/variants",
+      "licence": "MIT",
+      "validation": "11 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read VCF files, filtered by quality and PASS",
+          "SNPs, indels, regions and chromosomes",
+          "Common and rare variants by allele frequency",
+          "Ti/Tv ratio, allele frequency spectrum and QC report"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "afs",
+          "by_chrom",
+          "common",
+          "filter",
+          "in_region",
+          "indels_only",
+          "info_value",
+          "load",
+          "load_filtered",
+          "qc_report",
+          "rare",
+          "snps_only",
+          "summary",
+          "titv"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 11,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
       }
     }
   ]

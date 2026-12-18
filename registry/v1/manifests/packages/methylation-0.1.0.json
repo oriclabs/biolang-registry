@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/methylation",
+  "version": "0.1.0",
+  "title": "DNA methylation",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/methylation/biolang.toml",
+      "bytes": 517,
+      "sha256": "9699515fe47ea3f18f17f6caaaf28d56b52a3ccc87a071dc72ef9555033b09b8"
+    },
+    {
+      "path": "src/dmr.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/methylation/src/dmr.bl",
+      "bytes": 826,
+      "sha256": "bcd3be48aef202745c59302752b6b024d0466fe932bbb60d3ace3ed5f84eefb1"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/methylation/src/mod.bl",
+      "bytes": 983,
+      "sha256": "c4df577f687f7d70d2a1818eee0554581cee102c801bf79ccd63df5e0a4c562f"
+    },
+    {
+      "path": "src/values.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/methylation/src/values.bl",
+      "bytes": 854,
+      "sha256": "fff4bc1dd8b6b3f4802c473bc6db337e135ce4f0a70d5948d3db427faf2d8b1a"
+    }
+  ],
+  "package": {
+    "description": "DNA methylation: beta/M-value conversion, DMR calling, CpG density, epigenetic clocks",
+    "features": [
+      "Convert between beta and M-values",
+      "Differential CpGs and DMR calling",
+      "CpG density",
+      "Epigenetic clock ages from coefficients"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 4,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "clock_age",
+        "signature": "clock_age(beta_vec, coefs)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "density",
+        "signature": "density(positions, window=500)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "diff_cpgs",
+        "signature": "diff_cpgs(beta_matrix, group_a, group_b)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "find_dmrs",
+        "signature": "find_dmrs(beta_matrix, group_a, group_b, min_delta=0.2, min_cpgs=3)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "significant_cpgs",
+        "signature": "significant_cpgs(result, min_delta=0.2, padj=0.05)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "to_beta",
+        "signature": "to_beta(m_vec)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "to_mvalue",
+        "signature": "to_mvalue(beta_vec)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

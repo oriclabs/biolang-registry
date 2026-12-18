@@ -1,4 +1,5 @@
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -7,7 +8,9 @@ const entriesRoot = path.join(root, "entries");
 const apiRoot = path.join(root, "registry", "v1");
 const allowedKinds = new Set(["lesson", "package", "workflow", "tool", "dataset", "provider"]);
 const allowedStatuses = new Set(["preview", "stable", "deprecated", "withdrawn"]);
-const allowedRuntimes = new Set(["browser", "desktop", "somer", "cli"]);
+const allowedRuntimes = new Set(["browser", "desktop", "somer", "cli", "sdk"]);
+const sdkNames = new Set(["python", "r", "javascript", "dotnet", "go", "dart", "react-native"]);
+const siteOrigin = "https://registry.biolang.dev/";
 const allowedAccess = new Set(["public", "registration", "controlled"]);
 const allowedAuthentication = new Set(["none", "api-key", "oauth", "controlled"]);
 const movingReference = /\/(?:main|master|latest)\//i;
@@ -78,6 +81,30 @@ function validate(entry, file) {
         !uniqueStrings(data.formats) || !data.formats.length || !uniqueStrings(data.modalities) || !uniqueStrings(data.organisms) ||
         !Number.isInteger(data.fileCount) || data.fileCount < 1 || !Number.isSafeInteger(data.totalBytes) || data.totalBytes < 1) fail(file, "invalid dataset discovery fields");
   }
+  if (entry.package !== undefined) {
+    const info = entry.package;
+    const sdk = info?.sdk;
+    const sdkList = value => uniqueStrings(value) && value.every(name => sdkNames.has(name));
+    if (entry.kind !== "package" || !info || typeof info.bundled !== "boolean" ||
+        !Array.isArray(info.features) || info.features.some(text => typeof text !== "string" || !text.trim()) ||
+        !uniqueStrings(info.functions) || info.functions.some(name => !/^[A-Za-z_]\w*$/.test(name)) ||
+        !Number.isInteger(info.documented) || info.documented < 0 || info.documented > info.functions.length ||
+        !info.dependencies || typeof info.dependencies !== "object" || Array.isArray(info.dependencies) ||
+        Object.entries(info.dependencies).some(([name, range]) => !/^[a-z][a-z0-9_-]*$/.test(name) || typeof range !== "string" || !range) ||
+        (info.capabilities !== null && !uniqueStrings(info.capabilities)) ||
+        !sdk || !sdkList(sdk.typedMethods) || !sdkList(sdk.dynamicUse) || !sdkList(sdk.registerPackage) || typeof sdk.plainNames !== "boolean" ||
+        !info.tests || !Number.isInteger(info.tests.files) || !Number.isInteger(info.tests.functions) || !uniqueStrings(info.tests.passedOn)) {
+      fail(file, "invalid package fields");
+    }
+  }
+  if (entry.signature !== undefined && (!/^[a-f0-9]{16}$/.test(entry.signature?.keyId ?? "") ||
+      !/^[A-Za-z0-9+/]{86}==$/.test(entry.signature?.ed25519 ?? ""))) fail(file, "signature needs a 16-hex keyId and an Ed25519 signature in base64");
+  // A manifest this site serves must be here, with the bytes the entry pins.
+  if (entry.manifest.startsWith(siteOrigin)) {
+    const local = path.join(root, "registry", ...entry.manifest.slice(siteOrigin.length).split("/"));
+    if (!existsSync(local)) fail(file, `manifest ${path.relative(root, local)} is missing`);
+    if (createHash("sha256").update(readFileSync(local)).digest("hex") !== entry.manifestSha256) fail(file, `manifest ${path.relative(root, local)} does not match manifestSha256`);
+  }
   if (entry.kind === "provider") {
     const provider = entry.provider;
     if (!provider?.adapter || !allowedAuthentication.has(provider.authentication) || !uniqueStrings(provider.capabilities) || !provider.capabilities.length || !/^https:\/\//.test(provider.apiDocumentation ?? "")) fail(file, "invalid provider discovery fields");
@@ -115,7 +142,8 @@ const searchDocuments = activeEntries.map(entry => ({
     entry.dataset?.provider ?? "",
     ...(entry.dataset?.formats ?? []), ...(entry.dataset?.modalities ?? []), ...(entry.dataset?.organisms ?? []),
     entry.provider?.adapter ?? "", entry.provider?.authentication ?? "", ...(entry.provider?.capabilities ?? []),
-    entry.series?.id ?? "", entry.series?.title ?? "", entry.series?.chapter ?? ""].join(" ").toLowerCase()
+    entry.series?.id ?? "", entry.series?.title ?? "", entry.series?.chapter ?? "",
+    ...(entry.package?.features ?? []), ...(entry.package?.functions ?? []), ...Object.keys(entry.package?.dependencies ?? {})].join(" ").toLowerCase()
 }));
 
 const outputs = new Map([
@@ -124,6 +152,7 @@ const outputs = new Map([
   [path.join(apiRoot, "categories.json"), { schema: 1, categories }],
   [path.join(apiRoot, "datasets.json"), { schema: 1, entries: activeEntries.filter(entry => entry.kind === "dataset") }],
   [path.join(apiRoot, "providers.json"), { schema: 1, entries: activeEntries.filter(entry => entry.kind === "provider") }],
+  [path.join(apiRoot, "packages.json"), { schema: 1, entries: activeEntries.filter(entry => entry.kind === "package") }],
   [path.join(apiRoot, "api.json"), {
     schema: 1,
     endpoints: {
@@ -132,6 +161,8 @@ const outputs = new Map([
       categories: "categories.json",
       datasets: "datasets.json",
       providers: "providers.json",
+      packages: "packages.json",
+      packageManifest: "manifests/packages/{name}-{version}.json",
       entry: "entries/{kind}/{publisher}/{name}/{version}.json",
       category: "categories/{category}.json"
     }

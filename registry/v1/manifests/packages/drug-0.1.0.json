@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/drug",
+  "version": "0.1.0",
+  "title": "Drug response and synergy",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/drug/biolang.toml",
+      "bytes": 470,
+      "sha256": "ba82cdce255ab729623b35b3f9ee0c37dde2d1ae925d4d4a89d73dda46ebb68a"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/drug/src/mod.bl",
+      "bytes": 2074,
+      "sha256": "8fcdc826f73630ea14746514f8c19c0d2abe92c572463d843007cad00bd7e415"
+    },
+    {
+      "path": "src/response.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/drug/src/response.bl",
+      "bytes": 266,
+      "sha256": "80046625336475b77513e3490f21c9795eeda9128eda36d7892ee2a8619058e8"
+    },
+    {
+      "path": "src/synergy.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/drug/src/synergy.bl",
+      "bytes": 203,
+      "sha256": "4e90d1389c40b51b66384b88f0cd55140db214ffe9384a11e581c7f1ece80af3"
+    }
+  ],
+  "package": {
+    "description": "Drug response analysis: IC50 fitting (4PL), Bliss/Loewe synergy, AUC, dose-response curves",
+    "features": [
+      "Fit four-parameter dose-response curves for IC50",
+      "Area under the curve",
+      "Bliss and Loewe synergy",
+      "Rank compounds by potency"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 7,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "auc",
+        "signature": "auc(concs, viabs)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "bliss",
+        "signature": "bliss(viab_a, viab_b, viab_combo)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "curve",
+        "signature": "curve(concs, ic50, slope, top=100.0, bottom=0.0)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "fit",
+        "signature": "fit(concs, viabs)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "loewe",
+        "signature": "loewe(ic50_a, ic50_b, conc_a, conc_b, obs=50.0)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "rank",
+        "signature": "rank(ic50_table)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

@@ -2,6 +2,30 @@
   "schema": 1,
   "categories": [
     {
+      "id": "ai",
+      "title": "Ai",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "annotation",
+      "title": "Annotation",
+      "count": 2,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "api",
+      "title": "Api",
+      "count": 3,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
       "id": "bioinformatics",
       "title": "Bioinformatics",
       "count": 4,
@@ -18,11 +42,27 @@
       ]
     },
     {
+      "id": "cancer",
+      "title": "Cancer",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
       "id": "cell-biology",
       "title": "Cell Biology",
       "count": 1,
       "kinds": [
         "lesson"
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical",
+      "count": 1,
+      "kinds": [
+        "package"
       ]
     },
     {
@@ -42,6 +82,22 @@
       ]
     },
     {
+      "id": "data-quality",
+      "title": "Data Quality",
+      "count": 2,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
       "id": "datasets",
       "title": "Datasets",
       "count": 1,
@@ -52,9 +108,10 @@
     {
       "id": "ecology",
       "title": "Ecology",
-      "count": 2,
+      "count": 3,
       "kinds": [
-        "lesson"
+        "lesson",
+        "package"
       ]
     },
     {
@@ -67,11 +124,27 @@
       ]
     },
     {
+      "id": "epigenomics",
+      "title": "Epigenomics",
+      "count": 4,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
       "id": "file-download",
       "title": "File Download",
       "count": 1,
       "kinds": [
         "provider"
+      ]
+    },
+    {
+      "id": "functional-genomics",
+      "title": "Functional Genomics",
+      "count": 1,
+      "kinds": [
+        "package"
       ]
     },
     {
@@ -83,27 +156,118 @@
       ]
     },
     {
+      "id": "genetics",
+      "title": "Genetics",
+      "count": 3,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
       "id": "genomics",
       "title": "Genomics",
-      "count": 2,
+      "count": 9,
       "kinds": [
-        "lesson"
+        "lesson",
+        "package"
+      ]
+    },
+    {
+      "id": "immunology",
+      "title": "Immunology",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "integration",
+      "title": "Integration",
+      "count": 1,
+      "kinds": [
+        "package"
       ]
     },
     {
       "id": "machine-learning",
       "title": "Machine Learning",
-      "count": 3,
+      "count": 4,
       "kinds": [
-        "lesson"
+        "lesson",
+        "package"
+      ]
+    },
+    {
+      "id": "messaging",
+      "title": "Messaging",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "metabolomics",
+      "title": "Metabolomics",
+      "count": 1,
+      "kinds": [
+        "package"
       ]
     },
     {
       "id": "microbiology",
       "title": "Microbiology",
+      "count": 3,
+      "kinds": [
+        "lesson",
+        "package"
+      ]
+    },
+    {
+      "id": "molecular-biology",
+      "title": "Molecular Biology",
       "count": 1,
       "kinds": [
-        "lesson"
+        "package"
+      ]
+    },
+    {
+      "id": "networks",
+      "title": "Networks",
+      "count": 3,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "pathways",
+      "title": "Pathways",
+      "count": 2,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "pharmacology",
+      "title": "Pharmacology",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "phylogenetics",
+      "title": "Phylogenetics",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "proteomics",
+      "title": "Proteomics",
+      "count": 2,
+      "kinds": [
+        "package"
       ]
     },
     {
@@ -115,17 +279,50 @@
       ]
     },
     {
-      "id": "single-cell",
-      "title": "Single Cell",
+      "id": "reproducibility",
+      "title": "Reproducibility",
       "count": 1,
       "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "sequence-analysis",
+      "title": "Sequence Analysis",
+      "count": 3,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "sequencing",
+      "title": "Sequencing",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "single-cell",
+      "title": "Single Cell",
+      "count": 10,
+      "kinds": [
+        "package",
         "workflow"
+      ]
+    },
+    {
+      "id": "spatial",
+      "title": "Spatial",
+      "count": 1,
+      "kinds": [
+        "package"
       ]
     },
     {
       "id": "statistics",
       "title": "Statistics",
-      "count": 9,
+      "count": 21,
       "kinds": [
         "dataset",
         "lesson",
@@ -133,9 +330,25 @@
       ]
     },
     {
+      "id": "structural-biology",
+      "title": "Structural Biology",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
+      "id": "systems-biology",
+      "title": "Systems Biology",
+      "count": 1,
+      "kinds": [
+        "package"
+      ]
+    },
+    {
       "id": "teaching",
       "title": "Teaching",
-      "count": 19,
+      "count": 21,
       "kinds": [
         "dataset",
         "lesson",
@@ -145,9 +358,10 @@
     {
       "id": "transcriptomics",
       "title": "Transcriptomics",
-      "count": 2,
+      "count": 9,
       "kinds": [
         "lesson",
+        "package",
         "workflow"
       ]
     },

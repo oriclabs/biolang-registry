@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/immune",
+  "version": "0.1.0",
+  "title": "Immune repertoires",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/immune/biolang.toml",
+      "bytes": 477,
+      "sha256": "37521ec4e216a975948af513c0b1d7fbf5c00d7c3fa451de0e09faa74ef99b2f"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/immune/src/mod.bl",
+      "bytes": 1640,
+      "sha256": "5ba37915c400d49ab05785593790dfe1af2cb1e4881f94ee7b966dbcd6264348"
+    },
+    {
+      "path": "src/repertoire.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/immune/src/repertoire.bl",
+      "bytes": 712,
+      "sha256": "f8974edfeadbaf801ad33a694c402ec0113a7834fd08d9b035ef7ab68f7748cd"
+    }
+  ],
+  "package": {
+    "description": "Immune repertoire analysis: TCR/BCR VDJ parsing, clonotype diversity, expansion, V/J usage",
+    "features": [
+      "Read TCR/BCR VDJ tables",
+      "Clonotype diversity and expanded clones",
+      "V and J gene usage, CDR3 lengths",
+      "Clones shared between samples"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 10,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "cdr3_lengths",
+        "signature": "cdr3_lengths(vdj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "diversity",
+        "signature": "diversity(vdj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "expansion",
+        "signature": "expansion(vdj, threshold=0.01)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load",
+        "signature": "load(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "shared",
+        "signature": "shared(tables)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top_clones",
+        "signature": "top_clones(vdj, n=10)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "vj_usage",
+        "signature": "vj_usage(vdj, segment=\"v\")",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

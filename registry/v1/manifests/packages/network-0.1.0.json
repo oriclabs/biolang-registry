@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/network",
+  "version": "0.1.0",
+  "title": "Biological networks",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/network/biolang.toml",
+      "bytes": 541,
+      "sha256": "42a5a3cf9e6ead9deb4addcb24fa567fa68dcbadf25ddf5e0aab2f831cb01f3d"
+    },
+    {
+      "path": "src/analysis.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/network/src/analysis.bl",
+      "bytes": 1015,
+      "sha256": "b9f06cd159f6d6a3df4362a8def44d13fd2601eb8bf19df8ac3051e5a090e895"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/network/src/mod.bl",
+      "bytes": 1069,
+      "sha256": "47d4fa8fe5f4eeb3ffdb5f7377bb589b625700304fffd06e520e62d9ad08c40f"
+    },
+    {
+      "path": "src/ppi.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/network/src/ppi.bl",
+      "bytes": 555,
+      "sha256": "229ab71434193881ee6e2f8f563052ad1f8d119021c074bd9dc354e54bacc944"
+    }
+  ],
+  "package": {
+    "description": "Biological network analysis: PPI networks, centrality, shortest paths, community detection, disease modules",
+    "features": [
+      "Read STRING and CSV interaction networks, filter by score",
+      "Degree, betweenness and hub genes",
+      "Shortest paths, connected components, subnetworks",
+      "Network enrichment of a gene list"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 4,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "betweenness",
+        "signature": "betweenness(edges)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "components",
+        "signature": "components(edges)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "degree",
+        "signature": "degree(edges)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "enrichment",
+        "signature": "enrichment(gene_list, edges, bg)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "filter_score",
+        "signature": "filter_score(net, min=0.4)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "hub_genes",
+        "signature": "hub_genes(edges, n=20)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "largest_component",
+        "signature": "largest_component(edges)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load_csv",
+        "signature": "load_csv(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load_string",
+        "signature": "load_string(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "path",
+        "signature": "path(edges, src, tgt)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "subnetwork",
+        "signature": "subnetwork(net, genes)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

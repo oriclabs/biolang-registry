@@ -25,8 +25,8 @@
       "required": ["biolang", "studio", "runtimes"],
       "properties": {
         "biolang": {"type": "string"},
-        "studio": {"type": "string"},
-        "runtimes": {"type": "array", "items": {"enum": ["browser", "desktop", "somer", "cli"]}, "uniqueItems": true, "minItems": 1}
+        "studio": {"type": ["string", "null"]},
+        "runtimes": {"type": "array", "items": {"enum": ["browser", "desktop", "somer", "cli", "sdk"]}, "uniqueItems": true, "minItems": 1}
       }
     },
     "categories": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"}, "uniqueItems": true, "minItems": 1},
@@ -83,13 +83,59 @@
         "capabilities": {"type": "array", "items": {"enum": ["search", "resolve", "download", "range", "metadata"]}, "uniqueItems": true, "minItems": 1},
         "apiDocumentation": {"type": "string", "format": "uri", "pattern": "^https://"}
       }
+    },
+    "signature": {
+      "description": "The registry's Ed25519 signature over the manifest's bytes; BioLang checks it with the public key it has built in.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["keyId", "ed25519"],
+      "properties": {
+        "keyId": {"type": "string", "pattern": "^[a-f0-9]{16}$"},
+        "ed25519": {"type": "string", "pattern": "^[A-Za-z0-9+/]{86}==$"}
+      }
+    },
+    "package": {
+      "description": "What a package page shows without fetching the manifest; the manifest adds each function's signature and summary.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["features", "bundled", "capabilities", "dependencies", "functions", "documented", "tests", "sdk"],
+      "properties": {
+        "features": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "bundled": {"type": "boolean"},
+        "capabilities": {"oneOf": [{"type": "null"}, {"type": "array", "items": {"type": "string"}, "uniqueItems": true}]},
+        "dependencies": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+        "functions": {"type": "array", "items": {"type": "string", "pattern": "^[A-Za-z_]\\w*$"}, "uniqueItems": true},
+        "documented": {"type": "integer", "minimum": 0},
+        "tests": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["files", "functions", "passedOn"],
+          "properties": {
+            "files": {"type": "integer", "minimum": 0},
+            "functions": {"type": "integer", "minimum": 0},
+            "passedOn": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+          }
+        },
+        "sdk": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["typedMethods", "plainNames", "dynamicUse", "registerPackage"],
+          "properties": {
+            "typedMethods": {"$ref": "#/$defs/sdkList"},
+            "plainNames": {"type": "boolean"},
+            "dynamicUse": {"$ref": "#/$defs/sdkList"},
+            "registerPackage": {"$ref": "#/$defs/sdkList"}
+          }
+        }
+      }
     }
   },
   "allOf": [
     {"if": {"properties": {"kind": {"const": "lesson"}}}, "then": {"required": ["discoverability"]}},
     {"if": {"properties": {"kind": {"const": "dataset"}}}, "then": {"required": ["dataset"]}},
     {"if": {"properties": {"kind": {"const": "provider"}}}, "then": {"required": ["provider"]}},
-    {"if": {"required": ["series"]}, "then": {"properties": {"kind": {"const": "lesson"}}}}
+    {"if": {"required": ["series"]}, "then": {"properties": {"kind": {"const": "lesson"}}}},
+    {"if": {"required": ["package"]}, "then": {"properties": {"kind": {"const": "package"}}}}
   ],
   "$defs": {
     "searchTerms": {
@@ -99,6 +145,11 @@
     },
     "requiredSearchTerms": {
       "allOf": [{"$ref": "#/$defs/searchTerms"}, {"minItems": 1}]
+    },
+    "sdkList": {
+      "type": "array",
+      "items": {"enum": ["python", "r", "javascript", "dotnet", "go", "dart", "react-native"]},
+      "uniqueItems": true
     }
   }
 }

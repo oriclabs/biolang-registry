@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/notify",
+  "version": "1.10.0",
+  "title": "Notifications",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/notify/README.md",
+      "bytes": 1067,
+      "sha256": "e7c6d9f9e6011fd7d864ad7901864e9887544619494da3b31768ca870a886406"
+    },
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/notify/biolang.toml",
+      "bytes": 1252,
+      "sha256": "22240640c147863640424c7b6107aac4993e0648737ea1c87ae2b70b07bd7dd6"
+    },
+    {
+      "path": "src/core.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/notify/src/core.bl",
+      "bytes": 6969,
+      "sha256": "16c8a3e3e6b9d1ae225a4cf9b6a56f8fe1e67e603d219ce06faea725e87021bf"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/notify/src/mod.bl",
+      "bytes": 1873,
+      "sha256": "38472d660d944b7c8af90b652dff9b78a0c035da8848b1d179ceaae759412121"
+    }
+  ],
+  "package": {
+    "description": "Send a message to Slack, Microsoft Teams, Discord or Telegram, or through the provider BIOLANG_NOTIFY names",
+    "features": [
+      "Post to Slack, Microsoft Teams, Discord or Telegram",
+      "Send a plain message or a record with title, status and fields",
+      "One notify() call, sent wherever BIOLANG_NOTIFY points",
+      "Webhook URLs and tokens can come from environment variables and never appear in errors"
+    ],
+    "keywords": [
+      "notify",
+      "slack",
+      "teams",
+      "discord",
+      "telegram"
+    ],
+    "biolang": ">=1.10.0, <2.0.0",
+    "capabilities": [
+      "net-read",
+      "net-write",
+      "env"
+    ],
+    "dependencies": {},
+    "bundled": true,
+    "entry": "src/mod.bl",
+    "readme": "README.md",
+    "sdk": {
+      "typedMethods": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "plainNames": true,
+      "dynamicUse": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "registerPackage": []
+    },
+    "tests": {
+      "files": 0,
+      "functions": 0,
+      "passedOn": []
+    },
+    "exports": [
+      {
+        "name": "discord",
+        "signature": "discord(webhook_url, message = nil) -> Nil",
+        "summary": "Posts a message (Str, or a record with title, status, message and fields) to a Discord webhook given first or in DISCORD_WEBHOOK, and returns nil.",
+        "returns": "Nil"
+      },
+      {
+        "name": "notify",
+        "signature": "notify(message) -> Nil",
+        "summary": "Sends a message through the provider named in BIOLANG_NOTIFY (slack, teams, telegram, discord or email) and returns nil; with BIOLANG_NOTIFY unset it prints [notify] and the message to stderr.",
+        "returns": "Nil"
+      },
+      {
+        "name": "slack",
+        "signature": "slack(webhook_url, message = nil) -> Nil",
+        "summary": "Posts a message to a Slack incoming webhook given first or in SLACK_WEBHOOK; a record with title, status, message and fields becomes Block Kit sections. Returns nil.",
+        "returns": "Nil"
+      },
+      {
+        "name": "teams",
+        "signature": "teams(webhook_url, message = nil) -> Nil",
+        "summary": "Posts a message to a Microsoft Teams webhook given first or in TEAMS_WEBHOOK as a MessageCard, a record's fields becoming facts, and returns nil.",
+        "returns": "Nil"
+      },
+      {
+        "name": "telegram",
+        "signature": "telegram(token, chat_id = nil, message = nil) -> Nil",
+        "summary": "Sends a Markdown message through the Telegram Bot API; with one or two arguments the token (and chat ID) come from TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID. Returns nil.",
+        "returns": "Nil"
+      }
+    ]
+  }
+}

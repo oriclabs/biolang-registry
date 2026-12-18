@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/chipseq",
+  "name": "chipseq",
+  "title": "ChIP-seq and ATAC-seq peaks",
+  "summary": "ChIP-seq and ATAC-seq: peak merging, consensus peaks, FRiP score, TSS enrichment, annotation",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/chipseq-0.1.0.json",
+  "manifestSha256": "fe016b7157b262ed1d361341ad1f95280eba2953ecfcd4f4dda26f60eff513c4",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "epigenomics",
+    "genomics"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/chipseq",
+  "licence": "MIT",
+  "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Read BED and narrowPeak files",
+      "Merge peaks and build consensus peaks across samples",
+      "Remove blacklisted regions",
+      "FRiP, TSS enrichment and peak size QC in one report",
+      "Annotate peaks with nearby genes"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "annotate",
+      "consensus",
+      "filter_blacklist",
+      "frip",
+      "load_bed",
+      "load_narrowpeak",
+      "mean_peak_size",
+      "merge",
+      "n_peaks",
+      "peak_sizes",
+      "qc_report",
+      "tss_score"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 10,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

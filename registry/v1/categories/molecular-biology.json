@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "molecular-biology",
+    "title": "Molecular Biology",
+    "count": 1,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/qpcr",
+      "name": "qpcr",
+      "title": "RT-qPCR",
+      "summary": "RT-qPCR analysis: delta-delta Ct, efficiency, reference gene normalization, geNorm stability",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/qpcr-0.1.0.json",
+      "manifestSha256": "bd2647f7cd2509e9feca59afcaf66e75df36c13fb902754f1cccceebfc9fdbad",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "molecular-biology",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/qpcr",
+      "licence": "MIT",
+      "validation": "12 tests in 2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "ΔCt and ΔΔCt relative expression",
+          "Amplification efficiency from a dilution series",
+          "Normalise to reference genes",
+          "geNorm stability to choose the best reference"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "best_reference",
+          "dct",
+          "ddct",
+          "efficiency",
+          "normalize",
+          "stability"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 2,
+          "functions": 12,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

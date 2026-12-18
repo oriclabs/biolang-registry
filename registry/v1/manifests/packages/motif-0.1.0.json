@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/motif",
+  "version": "0.1.0",
+  "title": "Transcription factor motifs",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/motif/biolang.toml",
+      "bytes": 586,
+      "sha256": "48812885a7bb99da84aa19bade0b285f56f256ccd1c6851f6de568f3d0e3b4db"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/motif/src/mod.bl",
+      "bytes": 829,
+      "sha256": "89118dc173f4a6bdd2a7f03ced4c9ab99b01df61de73f72e33f0335ac137eaae"
+    },
+    {
+      "path": "src/scan.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/motif/src/scan.bl",
+      "bytes": 2042,
+      "sha256": "51dcd4ba19e50788a5dede11f344c5280da417ad4f62205232be4a9a15677464"
+    }
+  ],
+  "package": {
+    "description": "Transcription factor motif analysis: IUPAC scanning, PWM construction, motif enrichment",
+    "features": [
+      "Scan sequences with IUPAC patterns or position weight matrices",
+      "Build PWMs and consensus sequences from aligned sites",
+      "Motif enrichment against a background",
+      "GC content in windows"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 9,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "consensus",
+        "signature": "consensus(pwm_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "enrich",
+        "signature": "enrich(fg, bg, pattern)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "gc",
+        "signature": "gc(seq, window=100)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "iupac",
+        "signature": "iupac(seq, pattern)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "pwm",
+        "signature": "pwm(aligned_seqs)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "scan",
+        "signature": "scan(seq, pwm_table, t=0.8)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

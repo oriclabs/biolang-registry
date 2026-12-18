@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "pharmacology",
+    "title": "Pharmacology",
+    "count": 1,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/drug",
+      "name": "drug",
+      "title": "Drug response and synergy",
+      "summary": "Drug response analysis: IC50 fitting (4PL), Bliss/Loewe synergy, AUC, dose-response curves",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/drug-0.1.0.json",
+      "manifestSha256": "ba65202e1e3531565f6b426b287e3520115773dd8edaaaaea0c19b6f91942e4a",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "pharmacology",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/drug",
+      "licence": "MIT",
+      "validation": "7 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Fit four-parameter dose-response curves for IC50",
+          "Area under the curve",
+          "Bliss and Loewe synergy",
+          "Rank compounds by potency"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "auc",
+          "bliss",
+          "curve",
+          "fit",
+          "loewe",
+          "rank"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 7,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

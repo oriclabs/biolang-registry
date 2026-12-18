@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/cellchat",
+  "version": "0.1.0",
+  "title": "Cell-cell communication",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cellchat/biolang.toml",
+      "bytes": 576,
+      "sha256": "7ee5d8e208a9c61734e3460e5dab90885857edf777f9b1eef9b5d7644bf21133"
+    },
+    {
+      "path": "src/database.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cellchat/src/database.bl",
+      "bytes": 2395,
+      "sha256": "725afbdce5651a4051a16ef2327210886c99dcb81881154bf2c1a19dc1bc169b"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cellchat/src/mod.bl",
+      "bytes": 3070,
+      "sha256": "8433a2a77845f805661cf79449d0c725811a4ba7f5873f8b39f9054c7e6f5ee9"
+    },
+    {
+      "path": "src/network.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cellchat/src/network.bl",
+      "bytes": 1566,
+      "sha256": "91afaf4c6b45688956dedeb9913040206877879bb9ce4b8aeb97710749267c66"
+    },
+    {
+      "path": "src/scoring.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cellchat/src/scoring.bl",
+      "bytes": 1993,
+      "sha256": "cb594eed7e16394886e4890dae14346136c778155ba19a2e89ac034e1ec94159"
+    }
+  ],
+  "package": {
+    "description": "Cell-cell communication analysis via ligand-receptor scoring",
+    "features": [
+      "Built-in ligand-receptor database, resolved against your genes",
+      "Score communication between every pair of cell types",
+      "Top senders, receivers and pathways",
+      "Interactions between one sender and one receiver"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 8,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "between",
+        "signature": "between(scores, sender, receiver)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "lr_database",
+        "signature": "lr_database()",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "pathways",
+        "signature": "pathways(scores)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "receivers",
+        "signature": "receivers(scores)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "resolve",
+        "signature": "resolve(lr_db, genes)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "score",
+        "signature": "score(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "score_pairs",
+        "signature": "score_pairs(obj, lr_pairs)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "senders",
+        "signature": "senders(scores)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "summary",
+        "signature": "summary(scores)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top",
+        "signature": "top(scores, n = 20)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "epigenomics",
+    "title": "Epigenomics",
+    "count": 4,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/atac",
+      "name": "atac",
+      "title": "Single-cell ATAC-seq",
+      "summary": "Sparse scATAC-seq quantification, TF-IDF/LSI, Harmony integration, clustering inputs, and quality control",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/atac-0.1.0.json",
+      "manifestSha256": "e00051b9671def5a47578c6a3c58b339e29e716030e2ef25becced33a87b60fe",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "single-cell",
+        "epigenomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/atac",
+      "licence": "MIT",
+      "validation": "2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Fragment, TSS enrichment, nucleosome signal and FRiP metrics per cell, matching Signac",
+          "Count fragments into peaks as a sparse matrix, merge samples on consensus peaks",
+          "TF-IDF and LSI, with checks of depth correlation",
+          "Harmony batch correction and a mixing score",
+          "Gene activity scores from fragments and a GTF"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "activity",
+          "consensus",
+          "depth_cor",
+          "detected_features",
+          "filter_peaks",
+          "fragment_metrics",
+          "frip",
+          "from_gtf",
+          "harmony",
+          "lsi",
+          "merge_samples",
+          "mixing_score",
+          "nfr",
+          "ngs101_part2_filter",
+          "nucleosomes",
+          "peak_metrics",
+          "peaks",
+          "peaks_sparse",
+          "qc",
+          "select_dimensions",
+          "signac_nucleosome",
+          "sizes",
+          "tfidf",
+          "top_features",
+          "tss",
+          "tss_metrics"
+        ],
+        "documented": 21,
+        "tests": {
+          "files": 2,
+          "functions": 0,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/chipseq",
+      "name": "chipseq",
+      "title": "ChIP-seq and ATAC-seq peaks",
+      "summary": "ChIP-seq and ATAC-seq: peak merging, consensus peaks, FRiP score, TSS enrichment, annotation",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/chipseq-0.1.0.json",
+      "manifestSha256": "fe016b7157b262ed1d361341ad1f95280eba2953ecfcd4f4dda26f60eff513c4",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "epigenomics",
+        "genomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/chipseq",
+      "licence": "MIT",
+      "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read BED and narrowPeak files",
+          "Merge peaks and build consensus peaks across samples",
+          "Remove blacklisted regions",
+          "FRiP, TSS enrichment and peak size QC in one report",
+          "Annotate peaks with nearby genes"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "annotate",
+          "consensus",
+          "filter_blacklist",
+          "frip",
+          "load_bed",
+          "load_narrowpeak",
+          "mean_peak_size",
+          "merge",
+          "n_peaks",
+          "peak_sizes",
+          "qc_report",
+          "tss_score"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 10,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/hic",
+      "name": "hic",
+      "title": "Hi-C chromatin conformation",
+      "summary": "Hi-C chromatin conformation: ICE normalization, insulation score, TAD boundary calling, distance decay",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/hic-0.1.0.json",
+      "manifestSha256": "0fe0d7ba42f5d029ff715e018ee0174c5640b52a5f9462189426d18307edd354",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "epigenomics",
+        "genomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/hic",
+      "licence": "MIT",
+      "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "ICE normalisation of contact matrices",
+          "Insulation scores and TAD boundaries",
+          "Distance decay, expected contacts and observed/expected"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "boundaries",
+          "contact_table",
+          "decay",
+          "expected",
+          "insulation",
+          "normalize",
+          "obs_over_expected",
+          "ordered_table"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 10,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/methylation",
+      "name": "methylation",
+      "title": "DNA methylation",
+      "summary": "DNA methylation: beta/M-value conversion, DMR calling, CpG density, epigenetic clocks",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/methylation-0.1.0.json",
+      "manifestSha256": "2a1d43b17c4f41bd2839ee78c778c55833ed6b37973a2edc7dfd05b4772e7d4d",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "epigenomics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/methylation",
+      "licence": "MIT",
+      "validation": "4 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Convert between beta and M-values",
+          "Differential CpGs and DMR calling",
+          "CpG density",
+          "Epigenetic clock ages from coefficients"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
+        "functions": [
+          "clock_age",
+          "density",
+          "diff_cpgs",
+          "find_dmrs",
+          "significant_cpgs",
+          "to_beta",
+          "to_mvalue"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 4,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

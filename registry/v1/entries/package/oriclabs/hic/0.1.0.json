@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/hic",
+  "name": "hic",
+  "title": "Hi-C chromatin conformation",
+  "summary": "Hi-C chromatin conformation: ICE normalization, insulation score, TAD boundary calling, distance decay",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/hic-0.1.0.json",
+  "manifestSha256": "0fe0d7ba42f5d029ff715e018ee0174c5640b52a5f9462189426d18307edd354",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "epigenomics",
+    "genomics"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/hic",
+  "licence": "MIT",
+  "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "ICE normalisation of contact matrices",
+      "Insulation scores and TAD boundaries",
+      "Distance decay, expected contacts and observed/expected"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "boundaries",
+      "contact_table",
+      "decay",
+      "expected",
+      "insulation",
+      "normalize",
+      "obs_over_expected",
+      "ordered_table"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 10,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/qpcr",
+  "version": "0.1.0",
+  "title": "RT-qPCR",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/qpcr/biolang.toml",
+      "bytes": 498,
+      "sha256": "4df07bf1045783bf23f9c1021624753fc5cd15efdb7aac115c79ac43404dcb5f"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/qpcr/src/mod.bl",
+      "bytes": 1560,
+      "sha256": "22c173e921205c6cfc610e3dd76ff53851d4f91483520bf1bdad1454db5b35e0"
+    },
+    {
+      "path": "src/normalize.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/qpcr/src/normalize.bl",
+      "bytes": 759,
+      "sha256": "751f18ef4d4a26a8580b849dd93cce4ebc585dead30a6a769f3e44b6e5e7b7d0"
+    }
+  ],
+  "package": {
+    "description": "RT-qPCR analysis: delta-delta Ct, efficiency, reference gene normalization, geNorm stability",
+    "features": [
+      "ΔCt and ΔΔCt relative expression",
+      "Amplification efficiency from a dilution series",
+      "Normalise to reference genes",
+      "geNorm stability to choose the best reference"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 2,
+      "functions": 12,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "best_reference",
+        "signature": "best_reference(ct_table, ref_indices)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "dct",
+        "signature": "dct(sample_ct, ref_ct)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ddct",
+        "signature": "ddct(sample_dct, control_dct)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "efficiency",
+        "signature": "efficiency(cts, log_dilutions)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normalize",
+        "signature": "normalize(ct_table, ref_indices)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "stability",
+        "signature": "stability(ct_table, ref_indices)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

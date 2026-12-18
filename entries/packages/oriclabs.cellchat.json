@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/cellchat",
+  "name": "cellchat",
+  "title": "Cell-cell communication",
+  "summary": "Cell-cell communication analysis via ligand-receptor scoring",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/cellchat-0.1.0.json",
+  "manifestSha256": "bf433b8183eb5b51040821a47a61e47b995286ad3a2de2aeea953bba825f0d08",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "single-cell",
+    "networks"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cellchat",
+  "licence": "MIT",
+  "validation": "8 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Built-in ligand-receptor database, resolved against your genes",
+      "Score communication between every pair of cell types",
+      "Top senders, receivers and pathways",
+      "Interactions between one sender and one receiver"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*"
+    },
+    "functions": [
+      "between",
+      "lr_database",
+      "pathways",
+      "receivers",
+      "resolve",
+      "score",
+      "score_pairs",
+      "senders",
+      "summary",
+      "top"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 8,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

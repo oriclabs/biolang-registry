@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/annotation",
+  "name": "annotation",
+  "title": "Genomic annotation",
+  "summary": "Genomic annotation: GTF/GFF3 parsing, gene bodies, promoters, interval overlap, peak annotation",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/annotation-0.1.0.json",
+  "manifestSha256": "332d02fa5bb08e2c207cd3c1a409b9c335685964410fea83b262b6efdb45f442",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "genomics",
+    "annotation"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/annotation",
+  "licence": "MIT",
+  "validation": "8 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Read GTF and GFF3 files into gene tables and an ID map",
+      "Gene bodies and promoter regions with set upstream and downstream sizes",
+      "Interval overlap between any two region tables",
+      "Annotate peaks with their nearest genes"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "annotate",
+      "genes",
+      "id_map",
+      "load",
+      "overlap",
+      "promoters"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 8,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

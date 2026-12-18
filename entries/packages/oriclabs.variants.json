@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/variants",
+  "name": "variants",
+  "title": "VCF variants",
+  "summary": "VCF variant analysis: parsing, filtering, annotation, Ti/Tv ratio, allele frequencies",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/variants-0.1.0.json",
+  "manifestSha256": "85e0bb34ff6063090945786aeb25254fbdd6d8f31e830e0fdbdf7ae821c8927d",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "genetics",
+    "genomics"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/variants",
+  "licence": "MIT",
+  "validation": "11 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Read VCF files, filtered by quality and PASS",
+      "SNPs, indels, regions and chromosomes",
+      "Common and rare variants by allele frequency",
+      "Ti/Tv ratio, allele frequency spectrum and QC report"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "afs",
+      "by_chrom",
+      "common",
+      "filter",
+      "in_region",
+      "indels_only",
+      "info_value",
+      "load",
+      "load_filtered",
+      "qc_report",
+      "rare",
+      "snps_only",
+      "summary",
+      "titv"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 11,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

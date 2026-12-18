@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "sequencing",
+    "title": "Sequencing",
+    "count": 1,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/longread",
+      "name": "longread",
+      "title": "Long-read sequencing QC",
+      "summary": "Long-read sequencing QC: Nanopore/PacBio FASTQ stats, N50, length histograms, quality filtering",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/longread-0.1.0.json",
+      "manifestSha256": "eea791022acca1f71b0e60b85a5e940467b9b7b433bbd1c38931f3766ffca8b5",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "sequencing",
+        "data-quality"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/longread",
+      "licence": "MIT",
+      "validation": "1 test in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Nanopore and PacBio read statistics and N50",
+          "Read length histograms and quality distributions",
+          "Per-read GC content",
+          "Filter reads by length and quality"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "filter",
+          "gc_per_read",
+          "length_hist",
+          "n50",
+          "quality_dist",
+          "stats"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 1,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

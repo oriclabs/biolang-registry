@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/spatial",
+  "version": "0.1.0",
+  "title": "Spatial transcriptomics",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/spatial/biolang.toml",
+      "bytes": 579,
+      "sha256": "1019423aaa9a66b8be22e70057b5746ce6fe28db902d02d86b554d33f2df4afb"
+    },
+    {
+      "path": "src/coords.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/spatial/src/coords.bl",
+      "bytes": 3024,
+      "sha256": "061cfe2adca123ff8f19f5492ce33a64967ec2a39d95d76159cf0b2bb46e7f0c"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/spatial/src/mod.bl",
+      "bytes": 1368,
+      "sha256": "e9ddffd0134831752c5fb0814bf1d2312952c21018575ff3669efa6e6dbb917f"
+    },
+    {
+      "path": "src/niche.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/spatial/src/niche.bl",
+      "bytes": 1703,
+      "sha256": "930337adf5b39d03d5ed37c61f6dfa374d6b86f3df875c92780f4561a87ca48a"
+    },
+    {
+      "path": "src/svg.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/spatial/src/svg.bl",
+      "bytes": 1258,
+      "sha256": "37ef7781cc82f75dac0e6614b877b31333f0ca7d2ce489eb655a88fb1e18b67a"
+    }
+  ],
+  "package": {
+    "description": "Spatial transcriptomics analysis: spatially variable genes, neighborhood enrichment, ligand-receptor overlay",
+    "features": [
+      "Attach spot or cell coordinates",
+      "Spatial neighbour graphs",
+      "Spatially variable genes",
+      "Niche enrichment between clusters"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*",
+      "cellchat": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 2,
+      "functions": 9,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "get_coords",
+        "signature": "get_coords(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load_coords",
+        "signature": "load_coords(obj, csv)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "neighbors",
+        "signature": "neighbors(obj, k = 6)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "niche_enrichment",
+        "signature": "niche_enrichment(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "set_coords",
+        "signature": "set_coords(obj, xs, ys)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top_neighbors_of",
+        "signature": "top_neighbors_of(obj, cluster)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top_svg",
+        "signature": "top_svg(obj, n = 50)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "variable_genes",
+        "signature": "variable_genes(obj, min_expr = 0.1)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

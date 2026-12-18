@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/popgen",
+  "name": "popgen",
+  "title": "Population genetics",
+  "summary": "Population genetics: HWE test, Fst, Tajima's D, LD (r²), allele frequency spectrum, nucleotide diversity",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/popgen-0.1.0.json",
+  "manifestSha256": "b5ff7c835cec13a3faabef652ab7c3f96e8b65034233c71ba9429c003467b662",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "genetics",
+    "statistics"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/popgen",
+  "licence": "MIT",
+  "validation": "6 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Hardy-Weinberg tests",
+      "Fst, Tajima's D, Watterson's theta and nucleotide diversity",
+      "Linkage disequilibrium (r²) between sites and as a matrix",
+      "Allele frequency spectrum"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*",
+      "variants": "*"
+    },
+    "functions": [
+      "afs",
+      "fst",
+      "hwe",
+      "ld",
+      "ld_matrix",
+      "pi",
+      "tajima",
+      "watterson_theta"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 6,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

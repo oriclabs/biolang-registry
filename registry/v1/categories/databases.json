@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "databases",
+    "title": "Databases",
+    "count": 1,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/apis",
+      "name": "apis",
+      "title": "Clients for public biological databases",
+      "summary": "Clients for public biological databases: NCBI, Ensembl, UniProt and more",
+      "publisher": "oriclabs",
+      "version": "1.10.0",
+      "status": "stable",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/apis-1.10.0.json",
+      "manifestSha256": "dd0129a0b9e161077f0a55f607aab5a38282c3870fd07c0c61a40e0b53b6c533",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.10.0, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop",
+          "browser"
+        ]
+      },
+      "categories": [
+        "databases",
+        "api"
+      ],
+      "tags": [
+        "ncbi",
+        "ensembl",
+        "uniprot",
+        "databases",
+        "web"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis",
+      "licence": "MIT",
+      "validation": "195 tests in 27 test files; CI runs them on every commit",
+      "package": {
+        "features": [
+          "NCBI (Entrez, Datasets, PubMed, SRA, GEO), Ensembl (genes, sequence, VEP, liftover), UniProt and PDB",
+          "Variants: ClinVar, gnomAD frequencies and COSMIC",
+          "Expression and pathways: GTEx, KEGG, Reactome, GO (QuickGO), STRING, Open Targets",
+          "cBioPortal studies, mutations, clinical data and expression; BioMart queries; remote BLAST",
+          "Workflow catalogues: nf-core pipelines and Galaxy tools; citations from Crossref",
+          "Calls the services directly over HTTPS; installing a newer copy brings fixes before the next BioLang"
+        ],
+        "bundled": true,
+        "capabilities": [
+          "net-read",
+          "net-write",
+          "env"
+        ],
+        "dependencies": {},
+        "functions": [
+          "biomart_query",
+          "blast_remote",
+          "cbio_clinical",
+          "cbio_expression",
+          "cbio_mutations",
+          "cbio_studies",
+          "cite",
+          "clinvar_gene",
+          "clinvar_lookup",
+          "clinvar_pathogenic",
+          "clinvar_search",
+          "clinvar_variant",
+          "cosmic_gene",
+          "datasets_gene",
+          "ensembl_gene",
+          "ensembl_sequence",
+          "ensembl_symbol",
+          "ensembl_vep",
+          "fetch_sra",
+          "galaxy_categories",
+          "galaxy_popular",
+          "galaxy_search",
+          "galaxy_tool",
+          "geo_platforms",
+          "geo_samples",
+          "geo_search",
+          "geo_series",
+          "gnomad_freq",
+          "gnomad_gene",
+          "gnomad_populations",
+          "gnomad_variant",
+          "go_ancestors",
+          "go_annotations",
+          "go_children",
+          "go_descendants",
+          "go_parents",
+          "go_term",
+          "gtex_eqtls",
+          "gtex_expression",
+          "gtex_tissues",
+          "gtex_top_tissues",
+          "kegg_find",
+          "kegg_get",
+          "kegg_link",
+          "liftover",
+          "ncbi_fetch",
+          "ncbi_gene",
+          "ncbi_pubmed",
+          "ncbi_search",
+          "ncbi_sequence",
+          "ncbi_summary",
+          "nfcore_info",
+          "nfcore_list",
+          "nfcore_params",
+          "nfcore_releases",
+          "nfcore_search",
+          "ot_associations",
+          "ot_drugs",
+          "ot_safety",
+          "ot_target",
+          "paper_score",
+          "pdb_chains",
+          "pdb_entity",
+          "pdb_entry",
+          "pdb_search",
+          "pdb_sequence",
+          "pubmed_abstract",
+          "pubmed_search",
+          "reactome_pathways",
+          "reactome_search",
+          "resolve",
+          "string_enrichment",
+          "string_network",
+          "ucsc_genomes",
+          "ucsc_sequence",
+          "ucsc_tracks",
+          "uniprot_entry",
+          "uniprot_fasta",
+          "uniprot_features",
+          "uniprot_go",
+          "uniprot_search"
+        ],
+        "documented": 81,
+        "tests": {
+          "files": 27,
+          "functions": 195,
+          "passedOn": []
+        },
+        "sdk": {
+          "typedMethods": [
+            "python",
+            "r",
+            "javascript",
+            "dotnet",
+            "go",
+            "dart",
+            "react-native"
+          ],
+          "plainNames": true,
+          "dynamicUse": [
+            "python",
+            "r",
+            "javascript",
+            "dotnet",
+            "go",
+            "dart",
+            "react-native"
+          ],
+          "registerPackage": []
+        }
+      }
+    }
+  ]
+}

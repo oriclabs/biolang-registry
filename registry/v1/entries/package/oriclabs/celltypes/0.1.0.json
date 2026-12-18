@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/celltypes",
+  "name": "celltypes",
+  "title": "Cell type annotation",
+  "summary": "Automated cell type annotation via reference atlas label transfer",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/celltypes-0.1.0.json",
+  "manifestSha256": "571d4c2e579975654288c8a576161240f4ff8dcde85a3b251fcf32375cbff7be",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "single-cell",
+    "annotation"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/celltypes",
+  "licence": "MIT",
+  "validation": "7 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Transfer labels from a reference atlas",
+      "Score marker gene sets per cell",
+      "Per-cell confidence and a list of low-confidence cells",
+      "Cell type counts"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*"
+    },
+    "functions": [
+      "confidence_table",
+      "from_reference",
+      "get_labels",
+      "low_confidence",
+      "score_markers",
+      "top_type_per_cell",
+      "type_counts"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 7,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

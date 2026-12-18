@@ -3,232 +3,254 @@
   "category": {
     "id": "sequence-analysis",
     "title": "Sequence Analysis",
-    "count": 2,
+    "count": 3,
     "kinds": [
-      "lesson"
+      "package"
     ]
   },
   "entries": [
     {
       "schema": 1,
-      "kind": "lesson",
-      "id": "oriclabs/little-book-r-bioinformatics",
-      "name": "little-book-r-bioinformatics",
-      "title": "A Little Book of R for Bioinformatics",
-      "summary": "Two selectable BioLang notebooks with in-notebook Previous/Next navigation, all twelve exercises, worked solutions, and all eighteen source figures copied byte-for-byte without substitute plots.",
+      "kind": "package",
+      "id": "oriclabs/immune",
+      "name": "immune",
+      "title": "Immune repertoires",
+      "summary": "Immune repertoire analysis: TCR/BCR VDJ parsing, clonotype diversity, expansion, V/J usage",
       "publisher": "oriclabs",
       "version": "0.1.0",
-      "status": "stable",
-      "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/sequence-analysis/little-book-r-bioinformatics/lesson.json",
-      "manifestSha256": "1170d965f461cd586a0dc81c1dfaa0a4d889240c5b7cce9cbb219881870fb338",
-      "publishedAt": "2026-09-02",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/immune-0.1.0.json",
+      "manifestSha256": "7279d406bd36f216157121662b1dca63aa49c9f5ce9e4f47cd9ccff11a97ed34",
+      "publishedAt": "2026-12-18",
       "compatibility": {
-        "biolang": ">=1.5.0",
-        "studio": ">=0.1.0",
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
         "runtimes": [
-          "browser",
-          "desktop",
-          "somer"
+          "cli",
+          "sdk",
+          "desktop"
         ]
       },
       "categories": [
-        "sequence-analysis",
-        "bioinformatics",
-        "teaching"
+        "immunology",
+        "sequence-analysis"
       ],
-      "tags": [
-        "FASTA",
-        "GC content",
-        "sliding windows",
-        "k-mer",
-        "SeqinR",
-        "Dengue",
-        "Mycobacterium leprae"
-      ],
-      "discoverability": {
-        "problems": [
-          "inspect a FASTA genome",
-          "calculate genome GC content",
-          "count bases and DNA words",
-          "solve sequence-statistics exercises",
-          "measure local genome composition",
-          "choose a sequence window size",
-          "compare GC and AT content",
-          "calculate observed-to-expected word frequency"
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/immune",
+      "licence": "MIT",
+      "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read TCR/BCR VDJ tables",
+          "Clonotype diversity and expanded clones",
+          "V and J gene usage, CDR3 lengths",
+          "Clones shared between samples"
         ],
-        "methods": [
-          "FASTA parsing",
-          "base composition",
-          "GC content",
-          "sequence complement",
-          "directional k-mer counting",
-          "non-overlapping sliding windows",
-          "local GC analysis",
-          "local AT analysis",
-          "observed-to-expected ratio"
-        ],
-        "plots": [
-          "base-composition bar plot",
-          "sliding-window line plot",
-          "multi-panel comparison plot"
-        ],
-        "terms": [
-          "FASTA",
-          "NCBI accession",
-          "Dengue virus",
-          "Mycobacterium leprae",
-          "DNA",
-          "nucleotide",
-          "ambiguous base",
-          "dinucleotide",
-          "window size",
-          "local GC",
-          "local AT",
-          "k-mer",
-          "rho statistic",
-          "word enrichment",
-          "genome position"
-        ],
-        "aliases": [
-          "SeqinR chapter 1",
-          "DNA sequence statistics 1",
-          "genome composition",
-          "SeqinR chapter 2",
-          "DNA sequence statistics 2",
-          "sliding window GC plot"
-        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
         "functions": [
-          "read_fasta",
-          "subseq",
-          "base_counts",
-          "gc_content",
-          "complement",
-          "kmer_index",
-          "range",
-          "map",
-          "motif_count"
-        ]
-      },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
-      "licence": "CC BY 3.0",
-      "validation": "Exact chapter exercise answers against pinned NCBI accession versions; all eighteen displayed chapter and answer figures copied byte-for-byte; adjacent in-notebook navigation links structurally checked; full BioLang notebooks rerun",
-      "series": {
-        "id": "a-little-book-of-r-for-bioinformatics",
-        "title": "A Little Book of R for Bioinformatics",
-        "url": "https://a-little-book-of-r-for-bioinformatics.readthedocs.io/en/latest/",
-        "order": 1,
-        "chapter": "Chapters 1–2 · DNA Sequence Statistics"
+          "cdr3_lengths",
+          "diversity",
+          "expansion",
+          "load",
+          "shared",
+          "top_clones",
+          "vj_usage"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 10,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
       }
     },
     {
       "schema": 1,
-      "kind": "lesson",
-      "id": "oriclabs/little-book-r-gene-finding",
-      "name": "little-book-r-gene-finding",
-      "title": "Computational Gene-finding",
-      "summary": "A BioLang notebook porting the Computational Gene-finding chapter with all nine worked answers and four byte-for-byte source figures; the unpublished random draw is not replaced with invented data.",
+      "kind": "package",
+      "id": "oriclabs/motif",
+      "name": "motif",
+      "title": "Transcription factor motifs",
+      "summary": "Transcription factor motif analysis: IUPAC scanning, PWM construction, motif enrichment",
       "publisher": "oriclabs",
       "version": "0.1.0",
-      "status": "stable",
-      "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/sequence-analysis/little-book-r-gene-finding/lesson.json",
-      "manifestSha256": "a0135b3426106ff9fa58bda41f62cebb97d56f54b625aacdf9cd730343e5ccad",
-      "publishedAt": "2026-09-02",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/motif-0.1.0.json",
+      "manifestSha256": "cc70dac4df982696f70e12f9ab432992128bf223837a017a3fe49c19ea8e3cad",
+      "publishedAt": "2026-12-18",
       "compatibility": {
-        "biolang": ">=1.5.0",
-        "studio": ">=0.1.0",
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
         "runtimes": [
-          "browser",
-          "desktop",
-          "somer"
+          "cli",
+          "sdk",
+          "desktop"
         ]
       },
       "categories": [
         "sequence-analysis",
-        "bioinformatics",
-        "teaching"
+        "genomics"
       ],
-      "tags": [
-        "ORF",
-        "gene finding",
-        "genetic code",
-        "reading frame",
-        "translation",
-        "Dengue",
-        "rabies virus"
-      ],
-      "discoverability": {
-        "problems": [
-          "find start and stop codons in a sequence",
-          "work out which reading frame a codon is in",
-          "find open reading frames in a genome",
-          "find ORFs on the reverse strand",
-          "translate a predicted coding region",
-          "decide whether an ORF is longer than chance explains",
-          "choose a length threshold for candidate genes"
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/motif",
+      "licence": "MIT",
+      "validation": "9 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Scan sequences with IUPAC patterns or position weight matrices",
+          "Build PWMs and consensus sequences from aligned sites",
+          "Motif enrichment against a background",
+          "GC content in windows"
         ],
-        "methods": [
-          "codon table lookup",
-          "motif search",
-          "reading-frame arithmetic",
-          "open reading frame detection",
-          "reverse-complement strand search",
-          "translation",
-          "source-reported random null comparison",
-          "ORF length threshold"
-        ],
-        "plots": [
-          "start and stop codon scatter",
-          "ORF genome track",
-          "ORF length distribution"
-        ],
-        "terms": [
-          "genetic code",
-          "codon",
-          "start codon",
-          "stop codon",
-          "reading frame",
-          "open reading frame",
-          "ORF",
-          "forward strand",
-          "reverse strand",
-          "translation",
-          "null model",
-          "gene prediction",
-          "Dengue virus",
-          "rabies virus"
-        ],
-        "aliases": [
-          "SeqinR chapter 7",
-          "computational gene finding",
-          "ORF finding",
-          "gene prediction in BioLang",
-          "open reading frames tutorial"
-        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
         "functions": [
-          "read_fasta",
-          "subseq",
-          "find_motif",
-          "find_orfs",
-          "translate",
-          "reverse_complement",
-          "kmers",
-          "table",
-          "arrange",
-          "select",
-          "sort_by"
+          "consensus",
+          "enrich",
+          "gc",
+          "iupac",
+          "pwm",
+          "scan"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 9,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/phylo",
+      "name": "phylo",
+      "title": "Phylogenetics",
+      "summary": "Phylogenetics: Newick tree parsing, pairwise distances, UPGMA tree building",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/phylo-0.1.0.json",
+      "manifestSha256": "357389c91ee1a1a9572d9925273684164732bcb19d5cff5fd9148edc4f76e797",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
-      "licence": "CC BY 3.0",
-      "validation": "Exercise answers checked against the source chapter using pinned NCBI accessions; four displayed source figures copied byte-for-byte; the source-reported 99% threshold is retained without inventing a replacement random dataset. Full notebook rerun with `bl notebook`.",
-      "series": {
-        "id": "a-little-book-of-r-for-bioinformatics",
-        "title": "A Little Book of R for Bioinformatics",
-        "url": "https://a-little-book-of-r-for-bioinformatics.readthedocs.io/en/latest/",
-        "order": 1,
-        "chapter": "Chapter 7 · Computational Gene-finding"
+      "categories": [
+        "phylogenetics",
+        "sequence-analysis"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/phylo",
+      "licence": "MIT",
+      "validation": "18 tests in 2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read and write Newick and NEXUS trees",
+          "Build trees by neighbour joining and UPGMA",
+          "Reroot, midpoint-root, ladderize, prune and keep tips",
+          "Distances, MRCA, Faith's PD and tree comparison"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "build_nj",
+          "build_upgma",
+          "compare",
+          "distance",
+          "distance_matrix",
+          "faith_pd",
+          "from_nexus",
+          "from_string",
+          "keep_tips",
+          "ladderize",
+          "leaves",
+          "load",
+          "load_nexus",
+          "mean_pairwise_distance",
+          "midpoint_root",
+          "mrca",
+          "n_leaves",
+          "nearest_taxon_distance",
+          "prune",
+          "reroot",
+          "save",
+          "save_nexus"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 2,
+          "functions": 18,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
       }
     }
   ]

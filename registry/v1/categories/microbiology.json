@@ -3,9 +3,10 @@
   "category": {
     "id": "microbiology",
     "title": "Microbiology",
-    "count": 1,
+    "count": 3,
     "kinds": [
-      "lesson"
+      "lesson",
+      "package"
     ]
   },
   "entries": [
@@ -89,6 +90,167 @@
         "url": "https://www.modernstatisticswithr.com/",
         "order": 8,
         "chapter": "Predictive modelling - extrapolation"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/microbiome",
+      "name": "microbiome",
+      "title": "Microbiome analysis",
+      "summary": "Microbiome analysis: 16S/shotgun diversity, taxonomic profiling, differential abundance",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/microbiome-0.1.0.json",
+      "manifestSha256": "69165f8809f4677ef6824f1602244cdb536a380a1cbd765b3056452759d07e08",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "microbiology",
+        "ecology"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/microbiome",
+      "licence": "MIT",
+      "validation": "3 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Alpha diversity (Shannon and others) and beta diversity (Bray-Curtis and others)",
+          "Rarefaction",
+          "Relative abundance, prevalence filters, collapsing to a taxonomic level",
+          "Top taxa"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "alpha",
+          "alpha_table",
+          "beta",
+          "collapse",
+          "filter_taxa",
+          "rarefy",
+          "rarefy_matrix",
+          "rel_abundance",
+          "top_taxa"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 3,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/oric",
+      "name": "oric",
+      "title": "Origins of replication",
+      "summary": "Origin of replication prediction for bacterial genomes",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/oric-0.1.0.json",
+      "manifestSha256": "8a0ab95b006c5cd681f6eb33da58f5b2291bbf599b35ed4c579246e201ad3667",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genomics",
+        "microbiology"
+      ],
+      "tags": [
+        "oric",
+        "replication",
+        "dnaa",
+        "gc-skew",
+        "microbiology"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/oric",
+      "licence": "MIT",
+      "validation": "2 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "GC skew and cumulative skew along a bacterial genome",
+          "Find DnaA boxes on both strands, allowing mismatches",
+          "Predict the origin and terminus of replication",
+          "Skew tables and plots"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "at_content",
+          "find_dnaa_boxes",
+          "find_skew_maximum",
+          "find_skew_minimum",
+          "gc_skew_profile",
+          "plot_skew",
+          "predict_oric",
+          "scan_oric_table"
+        ],
+        "documented": 7,
+        "tests": {
+          "files": 1,
+          "functions": 2,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
       }
     }
   ]

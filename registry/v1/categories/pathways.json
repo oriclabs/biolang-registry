@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "pathways",
+    "title": "Pathways",
+    "count": 2,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/metabolomics",
+      "name": "metabolomics",
+      "title": "LC-MS metabolomics",
+      "summary": "LC-MS metabolomics: m/z matching, isotope correction, feature grouping, pathway enrichment",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/metabolomics-0.1.0.json",
+      "manifestSha256": "e827f11bd4c00ea88a3e356b8828ff296927d26942f59daa5d276a18cc769473",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "metabolomics",
+        "pathways"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/metabolomics",
+      "licence": "MIT",
+      "validation": "9 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Match m/z values to a database within ppm",
+          "Group features by m/z and retention time",
+          "Natural isotope correction",
+          "Normalise, log-transform and test pathway enrichment"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
+        "functions": [
+          "enrich",
+          "group",
+          "isotopes",
+          "log_transform",
+          "match_mz",
+          "normalize"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 9,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/pathway",
+      "name": "pathway",
+      "title": "Pathway enrichment",
+      "summary": "Gene set enrichment analysis and over-representation using GO, KEGG, and Reactome",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/pathway-0.1.0.json",
+      "manifestSha256": "15ec8e5788836e2982402114445c7fe87eb92e6f29f465955ce292a06d0b5ce8",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "pathways",
+        "statistics"
+      ],
+      "tags": [
+        "gsea",
+        "ora",
+        "pathway",
+        "enrichment",
+        "go",
+        "kegg"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/pathway",
+      "licence": "MIT",
+      "validation": "5 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Over-representation analysis with FDR",
+          "Preranked GSEA with leading-edge genes",
+          "Top pathways and text-mode plots"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "bubble_plot",
+          "fdr_filter",
+          "gsea_preranked",
+          "leading_edge",
+          "ora",
+          "plot_enrichment",
+          "top_pathways"
+        ],
+        "documented": 7,
+        "tests": {
+          "files": 1,
+          "functions": 5,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

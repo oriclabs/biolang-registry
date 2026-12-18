@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/hic",
+  "version": "0.1.0",
+  "title": "Hi-C chromatin conformation",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/hic/biolang.toml",
+      "bytes": 484,
+      "sha256": "370a0bf629c09bc6e8b8a34019654dffbe00991f1dc98f30bffd5d15ec488e77"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/hic/src/mod.bl",
+      "bytes": 2022,
+      "sha256": "25a8dcb30548d085b2547a43366d055bfb668814e4e3cb6ed317fd81ca544a23"
+    },
+    {
+      "path": "src/tads.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/hic/src/tads.bl",
+      "bytes": 263,
+      "sha256": "73d43b4a92d564b81b51d4edd0afbd196992c1d9d453343ee292fe8f99e453a0"
+    }
+  ],
+  "package": {
+    "description": "Hi-C chromatin conformation: ICE normalization, insulation score, TAD boundary calling, distance decay",
+    "features": [
+      "ICE normalisation of contact matrices",
+      "Insulation scores and TAD boundaries",
+      "Distance decay, expected contacts and observed/expected"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 10,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "boundaries",
+        "signature": "boundaries(scores, delta=0.1)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "contact_table",
+        "signature": "contact_table(rows)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "decay",
+        "signature": "decay(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "expected",
+        "signature": "expected(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "insulation",
+        "signature": "insulation(matrix, window=10)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normalize",
+        "signature": "normalize(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "obs_over_expected",
+        "signature": "obs_over_expected(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ordered_table",
+        "signature": "ordered_table(names, columns)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

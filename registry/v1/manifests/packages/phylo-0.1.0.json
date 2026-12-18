@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/phylo",
+  "version": "0.1.0",
+  "title": "Phylogenetics",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/phylo/biolang.toml",
+      "bytes": 515,
+      "sha256": "b26c17b4fcc812e31f90de52e43e5e4cbc17c2644be900dac56db8f3ee50a63c"
+    },
+    {
+      "path": "src/diversity.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/phylo/src/diversity.bl",
+      "bytes": 839,
+      "sha256": "ff1dcfd82394838d26e0eabb86d61aa0c617edf282c45a7513c9067f2ba7197b"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/phylo/src/mod.bl",
+      "bytes": 2988,
+      "sha256": "fa71bfb1ca11a0bbc6c26964ea9f48512d329e3bf879cb02f6bcb85b8af0d6f5"
+    },
+    {
+      "path": "src/tree.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/phylo/src/tree.bl",
+      "bytes": 1344,
+      "sha256": "7de8dbb1c76d981dde10328388607fd6d8caa8ccb810775483c0f8bc1662d9c8"
+    }
+  ],
+  "package": {
+    "description": "Phylogenetics: Newick tree parsing, pairwise distances, UPGMA tree building",
+    "features": [
+      "Read and write Newick and NEXUS trees",
+      "Build trees by neighbour joining and UPGMA",
+      "Reroot, midpoint-root, ladderize, prune and keep tips",
+      "Distances, MRCA, Faith's PD and tree comparison"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 2,
+      "functions": 18,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "build_nj",
+        "signature": "build_nj(alignment, model = \"p_distance\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "build_upgma",
+        "signature": "build_upgma(labels, dmat)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "compare",
+        "signature": "compare(a, b, options = {})",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "distance",
+        "signature": "distance(t, a, b)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "distance_matrix",
+        "signature": "distance_matrix(t)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "faith_pd",
+        "signature": "faith_pd(t)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "from_nexus",
+        "signature": "from_nexus(nexus_text)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "from_string",
+        "signature": "from_string(nw_str)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "keep_tips",
+        "signature": "keep_tips(t, tips)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ladderize",
+        "signature": "ladderize(t)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "leaves",
+        "signature": "leaves(t)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load",
+        "signature": "load(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load_nexus",
+        "signature": "load_nexus(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "mean_pairwise_distance",
+        "signature": "mean_pairwise_distance(t, taxa)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "midpoint_root",
+        "signature": "midpoint_root(t)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "mrca",
+        "signature": "mrca(t, taxa)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "n_leaves",
+        "signature": "n_leaves(t)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "nearest_taxon_distance",
+        "signature": "nearest_taxon_distance(t)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "prune",
+        "signature": "prune(t, tips)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "reroot",
+        "signature": "reroot(t, outgroup)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "save",
+        "signature": "save(t, path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "save_nexus",
+        "signature": "save_nexus(trees, path)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/rstats",
+  "version": "0.1.0",
+  "title": "R-style statistics names",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rstats/README.md",
+      "bytes": 1459,
+      "sha256": "2d38d54a08fd08eb6f638547d05b06c0e521aed7b4bffdceb92ba73c1483da47"
+    },
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rstats/biolang.toml",
+      "bytes": 742,
+      "sha256": "5cae5ca1d776d3668ea710cf01981f6c0d0e36e520e58998e1fc8361ddf5dd66"
+    },
+    {
+      "path": "src/compat.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rstats/src/compat.bl",
+      "bytes": 3783,
+      "sha256": "6d37ebfc060a2e4731bc1ca098396ee929b0c60809f681d02618e37894ac7948"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rstats/src/mod.bl",
+      "bytes": 1154,
+      "sha256": "7f5a60b7f4e2fe1e5df1052547ee56a89427bef3d6a9d7204bd4f4b03ac569fb"
+    }
+  ],
+  "package": {
+    "description": "Optional R-style statistical names backed by independently implemented BioLang methods",
+    "features": [
+      "R names for BioLang's tests: t_test, wilcox_test, chisq_test, fisher_test, cor_test",
+      "ANOVA, Kruskal-Wallis, Tukey and Breslow-Day",
+      "lm_fit, survfit and p-value adjustment"
+    ],
+    "keywords": [
+      "statistics",
+      "r",
+      "compatibility",
+      "biostatistics"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": "README.md",
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 6,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "adjust_p",
+        "signature": "adjust_p(p_values, method = \"BH\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "aov",
+        "signature": "aov(groups)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "breslow_day",
+        "signature": "breslow_day(strata, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "chisq_goodness",
+        "signature": "chisq_goodness(observed, expected)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "chisq_test",
+        "signature": "chisq_test(counts, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "cor_test",
+        "signature": "cor_test(x, y, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "fisher_test",
+        "signature": "fisher_test(counts, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "kruskal_test",
+        "signature": "kruskal_test(groups)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "lm_fit",
+        "signature": "lm_fit(x, y)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "oneway_test",
+        "signature": "oneway_test(groups, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "survfit",
+        "signature": "survfit(time, event)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "t_test",
+        "signature": "t_test(x, y = nil, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "tukey_test",
+        "signature": "tukey_test(groups, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "wilcox_test",
+        "signature": "wilcox_test(x, y, options = ({}))",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

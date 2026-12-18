@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/proteomics",
+  "version": "0.1.0",
+  "title": "Mass spectrometry proteomics",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/proteomics/biolang.toml",
+      "bytes": 573,
+      "sha256": "7dc98fcd48ee8dafe518bc6f726da8d4b5c3a191680f1acf580a04fcf7bc98de"
+    },
+    {
+      "path": "src/de.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/proteomics/src/de.bl",
+      "bytes": 1331,
+      "sha256": "5afb5a423af107c726844c8a1d35bd0bdd4a8caf89bec947916a3fbed89d0550"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/proteomics/src/mod.bl",
+      "bytes": 2074,
+      "sha256": "f9617e1486c3fe1e2703ac3ef3f14e889536201788738f751684a44a5c1c2335"
+    },
+    {
+      "path": "src/preprocess.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/proteomics/src/preprocess.bl",
+      "bytes": 1834,
+      "sha256": "a0534c9bcc8052ad4e69129311c7bc526d7b571a8692bdab0e78934dae5beada"
+    }
+  ],
+  "package": {
+    "description": "Mass spectrometry proteomics: MaxQuant loading, normalization, imputation, differential abundance",
+    "features": [
+      "Read MaxQuant output",
+      "Log2 transform, quantile normalisation, imputation",
+      "Differential abundance with t-tests and volcano data",
+      "A full pipeline in one call"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 2,
+      "functions": 14,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "full_pipeline",
+        "signature": "full_pipeline(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "impute",
+        "signature": "impute(matrix, fraction=0.5)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "intensities",
+        "signature": "intensities(data)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load",
+        "signature": "load(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "log2_transform",
+        "signature": "log2_transform(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "preprocess",
+        "signature": "preprocess(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "quantile_normalize",
+        "signature": "quantile_normalize(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "significant",
+        "signature": "significant(result, fc=1.0, padj=0.05)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ttest",
+        "signature": "ttest(matrix, group_a, group_b, logged=true)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "volcano",
+        "signature": "volcano(result, fc=1.0, p=0.05)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

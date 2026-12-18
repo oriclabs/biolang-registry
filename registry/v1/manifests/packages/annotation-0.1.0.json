@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/annotation",
+  "version": "0.1.0",
+  "title": "Genomic annotation",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/annotation/biolang.toml",
+      "bytes": 564,
+      "sha256": "a555011780c9ceb1ef329ce0b4349b7d121be00b3c61ef87465be09f54630b57"
+    },
+    {
+      "path": "src/gtf.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/annotation/src/gtf.bl",
+      "bytes": 400,
+      "sha256": "e38b39ae9981f5816bc8ee4691eba916b9bc991e6b5a9642c6a558407c55d6db"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/annotation/src/mod.bl",
+      "bytes": 749,
+      "sha256": "ede2faadf9047dfbe151c9ec61e841d5cd6f0e894ba51df9eee63fbda5f11b12"
+    }
+  ],
+  "package": {
+    "description": "Genomic annotation: GTF/GFF3 parsing, gene bodies, promoters, interval overlap, peak annotation",
+    "features": [
+      "Read GTF and GFF3 files into gene tables and an ID map",
+      "Gene bodies and promoter regions with set upstream and downstream sizes",
+      "Interval overlap between any two region tables",
+      "Annotate peaks with their nearest genes"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 8,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "annotate",
+        "signature": "annotate(peaks, gtf)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "genes",
+        "signature": "genes(gtf)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "id_map",
+        "signature": "id_map(gtf)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load",
+        "signature": "load(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "overlap",
+        "signature": "overlap(query, subject)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "promoters",
+        "signature": "promoters(gtf, up=2000, down=200)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

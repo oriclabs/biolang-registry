@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "systems-biology",
+    "title": "Systems Biology",
+    "count": 1,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/network",
+      "name": "network",
+      "title": "Biological networks",
+      "summary": "Biological network analysis: PPI networks, centrality, shortest paths, community detection, disease modules",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/network-0.1.0.json",
+      "manifestSha256": "c6bc00fb7e6467271932f3f995bd6e7512002e5cf841912379e10d13e1472b19",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "networks",
+        "systems-biology"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/network",
+      "licence": "MIT",
+      "validation": "4 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read STRING and CSV interaction networks, filter by score",
+          "Degree, betweenness and hub genes",
+          "Shortest paths, connected components, subnetworks",
+          "Network enrichment of a gene list"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "betweenness",
+          "components",
+          "degree",
+          "enrichment",
+          "filter_score",
+          "hub_genes",
+          "largest_component",
+          "load_csv",
+          "load_string",
+          "path",
+          "subnetwork"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 4,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

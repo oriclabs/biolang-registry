@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/methylation",
+  "name": "methylation",
+  "title": "DNA methylation",
+  "summary": "DNA methylation: beta/M-value conversion, DMR calling, CpG density, epigenetic clocks",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/methylation-0.1.0.json",
+  "manifestSha256": "2a1d43b17c4f41bd2839ee78c778c55833ed6b37973a2edc7dfd05b4772e7d4d",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "epigenomics",
+    "statistics"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/methylation",
+  "licence": "MIT",
+  "validation": "4 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Convert between beta and M-values",
+      "Differential CpGs and DMR calling",
+      "CpG density",
+      "Epigenetic clock ages from coefficients"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*"
+    },
+    "functions": [
+      "clock_age",
+      "density",
+      "diff_cpgs",
+      "find_dmrs",
+      "significant_cpgs",
+      "to_beta",
+      "to_mvalue"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 4,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

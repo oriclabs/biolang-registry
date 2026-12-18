@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/clustering",
+  "version": "0.1.0",
+  "title": "Clustering",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/clustering/biolang.toml",
+      "bytes": 869,
+      "sha256": "051ea1f48ccb947afad5bdf5482a85657908717cca4c3f38d4afc31401f01804"
+    },
+    {
+      "path": "src/algorithms.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/clustering/src/algorithms.bl",
+      "bytes": 19098,
+      "sha256": "ad66aa28921e1638925c9213457e129c2a4f9cc7d8bf88d0803e76676dd9e87f"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/clustering/src/mod.bl",
+      "bytes": 1020,
+      "sha256": "80baec9f8e63886570965e453030733e634e3d62e57d7988b517bf643c23e262"
+    }
+  ],
+  "package": {
+    "description": "Cell and sample clustering: k-means, hierarchical, and graph-based Leiden/Louvain",
+    "features": [
+      "k-means, with an elbow scan over k",
+      "Hierarchical clustering (Ward and other linkages) and tree cutting",
+      "Leiden community detection on a graph",
+      "Silhouette scores per sample"
+    ],
+    "keywords": [
+      "clustering",
+      "kmeans",
+      "leiden",
+      "scrna",
+      "single-cell"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 4,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "cut_tree",
+        "signature": "cut_tree(dendrogram, k) -> List<Int>",
+        "summary": "Extract k flat clusters from a hierarchical clustering dendrogram by cutting the tree at the appropriate height.",
+        "returns": "List<Int>"
+      },
+      {
+        "name": "hierarchical",
+        "signature": "hierarchical(data, linkage = \"ward\", metric = \"euclidean\") -> List<Record>",
+        "summary": "Agglomerative hierarchical clustering.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "kmeans",
+        "signature": "kmeans(data, k, max_iter = 300, seed = 42) -> Record",
+        "summary": "K-means clustering on a matrix of feature vectors.",
+        "returns": "Record"
+      },
+      {
+        "name": "kmeans_elbow",
+        "signature": "kmeans_elbow(data, k_range, max_iter = 100) -> List<Record>",
+        "summary": "Run k-means for each k from k_range[0] to k_range[1] (inclusive) and return the inertia at each k. Used to select optimal k via the elbow method.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "leiden",
+        "signature": "leiden(adjacency, resolution = 1.0, seed = 42) -> List<Int>",
+        "summary": "Leiden community detection on a weighted adjacency list (graph).",
+        "returns": "List<Int>"
+      },
+      {
+        "name": "silhouette",
+        "signature": "silhouette(data, labels) -> Record",
+        "summary": "Compute the silhouette coefficient for each sample and the mean across all.",
+        "returns": "Record"
+      }
+    ]
+  }
+}

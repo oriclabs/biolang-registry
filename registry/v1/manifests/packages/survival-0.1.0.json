@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/survival",
+  "version": "0.1.0",
+  "title": "Survival analysis",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/survival/biolang.toml",
+      "bytes": 902,
+      "sha256": "70cffa0f65e131b4f724d162a3bc8e7059c5c236c7b1682dea937891a99df8af"
+    },
+    {
+      "path": "src/cox.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/survival/src/cox.bl",
+      "bytes": 5527,
+      "sha256": "d2e576e879f6f65a759d25003d329b5b81ddf7f7fe36c894e32d67604126c832"
+    },
+    {
+      "path": "src/km.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/survival/src/km.bl",
+      "bytes": 3519,
+      "sha256": "f33b52f2255f4d261a1e0973019e9b0256d3fcb82eb80014070bf91091a0d490"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/survival/src/mod.bl",
+      "bytes": 1348,
+      "sha256": "3c9e3c0f3fac1c482ca3d7a06f408c873e42d08bf1421f7e41788353f223c7c0"
+    }
+  ],
+  "package": {
+    "description": "Kaplan-Meier survival curves and Cox proportional hazards models",
+    "features": [
+      "Kaplan-Meier curves with confidence intervals, overall and by group",
+      "Log-rank tests, median and restricted mean survival",
+      "Cox proportional hazards, one covariate or many, with hazard ratio tables",
+      "Harrell's C-index"
+    ],
+    "keywords": [
+      "survival",
+      "kaplan-meier",
+      "cox",
+      "clinical"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 7,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "c_index",
+        "signature": "c_index(times, events, predicted_risk) -> Record",
+        "summary": "Harrell's C-index: among pairs of subjects where it is known who had the event first, the share in which that subject had the higher predicted risk. A pair is usable when one subject had the event and the other was still being followed at that moment (they left later, or were censored then). Two events at the same time say nothing about order and are left out. Equal risks count as half. 0.5 is chance.",
+        "returns": "Record"
+      },
+      {
+        "name": "cox",
+        "signature": "cox(times, events, covariates, covariate_names = nil) -> Record",
+        "summary": "Returns the cox_ph() result with a `covariate_names` field. Tied event times use the Breslow method; subjects with a missing value are left out and counted in `rows_dropped`.",
+        "returns": "Record"
+      },
+      {
+        "name": "cox_univariate",
+        "signature": "cox_univariate(times, events, covariate_table) -> List<Record>",
+        "summary": "A separate one-covariate Cox model for every field of the records in `covariate_table`, skipping identifier fields (patient_id, sample_id, id, subject_id). Returns {covariate, hr, hr_lower_ci, hr_upper_ci, coef, se, z_stat, pvalue}, smallest p-value first. These are screening results: with many covariates, adjust the p-values (p_adjust) before reading them.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "hazard_ratio_table",
+        "signature": "hazard_ratio_table(cox_result) -> List<Record>",
+        "summary": "One row per covariate of a cox() result: {covariate, hr, lower_95ci, upper_95ci, pvalue, stars}.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "km",
+        "signature": "km(times, events, options = ({})) -> Record",
+        "summary": "Returns {steps, n_total, n_events, n_censored, times, events, interval}.",
+        "returns": "Record"
+      },
+      {
+        "name": "km_by_group",
+        "signature": "km_by_group(times, events, groups, options = ({})) -> List<Record{group, km_result}>",
+        "summary": "One Kaplan-Meier fit per distinct value of `groups`.",
+        "returns": "List<Record{group, km_result}>"
+      },
+      {
+        "name": "km_compare",
+        "signature": "km_compare(result_a, result_b) -> Record",
+        "summary": "Log-rank test between two km() results.",
+        "returns": "Record"
+      },
+      {
+        "name": "median_survival",
+        "signature": "median_survival(km_result) -> Record{median, lower_ci, upper_ci}",
+        "summary": "The median is the first time the curve reaches a half. Its interval is read off the curve's own limits (Brookmeyer and Crowley): the lower limit is where the curve's lower limit reaches a half, and the upper limit is where the curve's upper limit does. Any of the three is nil when the curve or its limit never falls that far, which means \"not reached\", not zero.",
+        "returns": "Record{median, lower_ci, upper_ci}"
+      },
+      {
+        "name": "restricted_mean",
+        "signature": "restricted_mean(km_result, tau) -> Float",
+        "summary": "Mean survival time up to `tau`: the area under the survival curve from 0 to tau. Unlike the median it is always defined.",
+        "returns": "Float"
+      }
+    ]
+  }
+}

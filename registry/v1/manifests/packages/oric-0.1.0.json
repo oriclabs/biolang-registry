@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/oric",
+  "version": "0.1.0",
+  "title": "Origins of replication",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/oric/biolang.toml",
+      "bytes": 843,
+      "sha256": "048ef186b8421bbf88290c77dedc6d11909adc9d87b8d1ca2f865781467adf94"
+    },
+    {
+      "path": "src/find.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/oric/src/find.bl",
+      "bytes": 6448,
+      "sha256": "34987c4e50d8b70f1920f86c07045d5c0c13ad60c09d46b5c79182d6fbb8031a"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/oric/src/mod.bl",
+      "bytes": 1407,
+      "sha256": "ade4978dcf6a0d6b0466e0f59fb18e6bf6fe07a12e8cefe3d4edb768d689854a"
+    }
+  ],
+  "package": {
+    "description": "Origin of replication prediction for bacterial genomes",
+    "features": [
+      "GC skew and cumulative skew along a bacterial genome",
+      "Find DnaA boxes on both strands, allowing mismatches",
+      "Predict the origin and terminus of replication",
+      "Skew tables and plots"
+    ],
+    "keywords": [
+      "oric",
+      "replication",
+      "dnaa",
+      "gc-skew",
+      "microbiology"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 2,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "at_content",
+        "signature": "at_content(seq) -> Float",
+        "summary": "Fraction of A+T bases in the sequence.",
+        "returns": "Float"
+      },
+      {
+        "name": "find_dnaa_boxes",
+        "signature": "find_dnaa_boxes(seq, pattern = DNAA_BOX_CONSENSUS, max_mismatches = 1) -> List<{pos, strand, matched, mismatches}>",
+        "summary": "Locate DnaA boxes on both strands using IUPAC-aware matching.",
+        "returns": "List<{pos, strand, matched, mismatches}>"
+      },
+      {
+        "name": "find_skew_maximum",
+        "signature": "find_skew_maximum(profile) -> {pos, cumulative_skew}",
+        "summary": "Return the window with the most positive cumulative GC skew (origin).",
+        "returns": "{pos, cumulative_skew}"
+      },
+      {
+        "name": "find_skew_minimum",
+        "signature": "find_skew_minimum(profile) -> {pos, cumulative_skew}",
+        "summary": "Return the window with the most negative cumulative GC skew (terminus).",
+        "returns": "{pos, cumulative_skew}"
+      },
+      {
+        "name": "gc_skew_profile",
+        "signature": "gc_skew_profile(seq, window_size = 1000) -> List<{pos, end, g, c, skew, cumulative_skew}>",
+        "summary": "Compute per-window GC skew and cumulative GC skew.",
+        "returns": "List<{pos, end, g, c, skew, cumulative_skew}>"
+      },
+      {
+        "name": "plot_skew",
+        "signature": "plot_skew(seq, window_size = 1000)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "predict_oric",
+        "signature": "predict_oric(seq, window_size = 1000, search_radius = 500, dnaa_pattern = DNAA_BOX_CONSENSUS, max_mismatches = 1) -> Record",
+        "summary": "Full oriC prediction pipeline: 1. Compute cumulative GC skew 2. Find the maximum (oriC side) and minimum (ter side) 3. Search for DnaA boxes within search_radius bp of the skew maximum 4. Score confidence from DnaA box count + AT content",
+        "returns": "Record"
+      },
+      {
+        "name": "scan_oric_table",
+        "signature": "scan_oric_table(seq, window_size = 1000, step = 500) -> Table",
+        "summary": "Return the full GC skew profile as a table for plotting or CSV export.",
+        "returns": "Table"
+      }
+    ]
+  }
+}

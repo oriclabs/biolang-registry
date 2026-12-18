@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/cnv",
+  "version": "0.1.0",
+  "title": "Copy number variation",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cnv/biolang.toml",
+      "bytes": 486,
+      "sha256": "2cd6c5123e9a0bc80b0721fcc095d3bb63a612e735498b447bb0b800772548d7"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cnv/src/mod.bl",
+      "bytes": 596,
+      "sha256": "0bfdaffeece73b06c943f79965b234bfa847b6a6fe74c5e2be23c8c72d2912e0"
+    },
+    {
+      "path": "src/segment.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/cnv/src/segment.bl",
+      "bytes": 248,
+      "sha256": "7014f7b96a00f895133f87af11b280db776ebcc7cb09d74125eceb209a908665"
+    }
+  ],
+  "package": {
+    "description": "Copy number variation analysis: log2 ratios, CBS segmentation, CN calls, allele-specific CNV",
+    "features": [
+      "Log2 tumour/normal ratios",
+      "Circular binary segmentation",
+      "Copy number calls for a chosen ploidy",
+      "Allele-specific copy number from B-allele frequencies"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 7,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "allelic",
+        "signature": "allelic(baf, ratio)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "call",
+        "signature": "call(segments, ploidy=2)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ratios",
+        "signature": "ratios(tumor, normal)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "segment",
+        "signature": "segment(ratios)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "summary",
+        "signature": "summary(segments)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

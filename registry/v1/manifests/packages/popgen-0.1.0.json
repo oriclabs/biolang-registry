@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/popgen",
+  "version": "0.1.0",
+  "title": "Population genetics",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/popgen/biolang.toml",
+      "bytes": 617,
+      "sha256": "f6fb9b209d57849f60bd7c73a19c25ad88b2054344cd7a6d4dad42f42a19d7fb"
+    },
+    {
+      "path": "src/diversity.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/popgen/src/diversity.bl",
+      "bytes": 571,
+      "sha256": "ad4d27d223079eb7724a2b1c7e76c26f18caab1b7dd3f77e910f3d1ac0599842"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/popgen/src/mod.bl",
+      "bytes": 855,
+      "sha256": "eac2285cc6db9dc450963612812a57763e2d2afaa6f720e588979ce99eb7ea86"
+    },
+    {
+      "path": "src/selection.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/popgen/src/selection.bl",
+      "bytes": 1072,
+      "sha256": "3054d533db7cb5a1f0d2b70a5a4c8a5fd01c591ff6df22ba79fa40fccf6b8669"
+    }
+  ],
+  "package": {
+    "description": "Population genetics: HWE test, Fst, Tajima's D, LD (r²), allele frequency spectrum, nucleotide diversity",
+    "features": [
+      "Hardy-Weinberg tests",
+      "Fst, Tajima's D, Watterson's theta and nucleotide diversity",
+      "Linkage disequilibrium (r²) between sites and as a matrix",
+      "Allele frequency spectrum"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*",
+      "variants": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 6,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "afs",
+        "signature": "afs(geno_matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "fst",
+        "signature": "fst(ac1, ac2, n1, n2)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "hwe",
+        "signature": "hwe(n_aa, n_ab, n_bb)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ld",
+        "signature": "ld(geno_a, geno_b)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ld_matrix",
+        "signature": "ld_matrix(geno_matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "pi",
+        "signature": "pi(geno_matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "tajima",
+        "signature": "tajima(site_differences, n_sequences)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "watterson_theta",
+        "signature": "watterson_theta(n_seg, n_seq)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}
