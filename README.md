@@ -38,6 +38,29 @@ OriClabs teaching manifests and notebooks live in the separate
 One registry entry represents either one notebook or an ordered multi-notebook
 collection; subject discovery comes from its categories and tags.
 
+## Notebooks
+
+A `notebook` entry lists one notebook in any format BioLang opens (`bln`,
+`ipynb`, `qmd`, `rmd`). Its `manifest` is the notebook file itself, pinned to a
+commit or release (never a branch) and checked by `manifestSha256`. The
+`notebook` object repeats what a catalogue shows before fetching it: format,
+languages, size, the data it fetches when prepared (each with URL, size and
+sha256), its parameters, and `run`, the last time every cell ran.
+
+```text
+bl notebook get publisher/name@version     fetch and check the notebook
+bl notebook prepare name.bln               fetch and check its data
+bl notebook serve name.bln                 open it; nothing runs until you run it
+```
+
+`scripts/run-notebooks.mjs` runs entries the way a reader would. Pull requests
+run the notebook entries they change, and a weekly run on the newest BioLang
+catches notebooks a release breaks (`.github/workflows/notebooks.yml`). A
+publisher records a passing run in the entry with
+`BL=path/to/bl node scripts/run-notebooks.mjs entries/notebooks/x.json --record`.
+A verified notebook must have a run record. `notebooks.json` lists notebooks
+and lessons together, since both open as notebooks.
+
 ## Hosting
 
 `.github/workflows/pages.yml` validates the generated index and publishes only

@@ -1,0 +1,5 @@
+# The /v1/ documents are public, static metadata: any page may read them,
+# such as a notebook page that opens a registry entry from a link.
+/v1/*
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff

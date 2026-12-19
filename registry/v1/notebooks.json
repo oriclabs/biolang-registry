@@ -1,0 +1,1813 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/aml4td-cell-tabularization",
+      "name": "aml4td-cell-tabularization",
+      "title": "AML4TD: From Cell Images to a Table",
+      "summary": "The exact four-cell biological feature table and both byte-for-byte canonical microscopy and segmentation images.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/machine-learning/aml4td-cell-tabularization/lesson.json",
+      "manifestSha256": "62bd20b3c33bb84ed0401466d046a7673b5a8ce18a0a26ba8934ee2be55fd753",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "machine-learning",
+        "cell-biology",
+        "bioinformatics",
+        "data-analysis",
+        "teaching"
+      ],
+      "tags": [
+        "machine learning",
+        "tabular data",
+        "microscopy",
+        "cell biology",
+        "CC BY-NC-SA"
+      ],
+      "discoverability": {
+        "problems": [
+          "represent segmented biological images as tabular predictors",
+          "inspect cell morphology features"
+        ],
+        "methods": [
+          "image segmentation",
+          "feature extraction",
+          "tabular representation"
+        ],
+        "plots": [
+          "fluorescence microscopy image",
+          "segmented cell image"
+        ],
+        "terms": [
+          "cell",
+          "nucleus",
+          "eccentricity",
+          "area",
+          "intensity",
+          "cytoskeleton",
+          "DNA"
+        ],
+        "aliases": [
+          "AML4TD cells",
+          "cell image tabularization",
+          "biological image features"
+        ],
+        "functions": [
+          "read_csv",
+          "col",
+          "filter",
+          "mean",
+          "table"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC-SA 4.0",
+      "validation": "Mechanical serialization of the exact four-row table and two byte-for-byte canonical source images",
+      "series": {
+        "id": "applied-machine-learning-for-tabular-data",
+        "title": "Applied Machine Learning for Tabular Data",
+        "url": "https://aml4td.org/",
+        "order": 1,
+        "chapter": "Introduction - biological images to tabular predictors"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/bdsr-essential-statistics-extended",
+      "name": "bdsr-essential-statistics-extended",
+      "title": "Biological Data Science with R: Essential Statistics 8.3.2-8.7",
+      "summary": "Five connected source-faithful notebooks restore the Wilcoxon, regression, categorical-data, power, model-tidying, and closing study-design sequence, including Understanding panels and BioLang-generated figures.",
+      "publisher": "oriclabs",
+      "version": "1.1.1",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-essential-statistics-extended/lesson.json",
+      "manifestSha256": "bbfa7a459404a11b726cbeb45f398522593a48da46ffa16e441419ca6d978004",
+      "publishedAt": "2026-09-05",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "biostatistics",
+        "epidemiology",
+        "teaching",
+        "visualization"
+      ],
+      "tags": [
+        "biostatistics",
+        "NHANES",
+        "regression",
+        "power",
+        "CC BY-NC"
+      ],
+      "discoverability": {
+        "problems": [
+          "compare skewed alcohol-use observations",
+          "show equivalence of two-group mean models",
+          "adjust testosterone associations for age and gender",
+          "test association between gender and diabetes",
+          "model insurance status from race age and income",
+          "calculate statistical power",
+          "plan sample size for gene expression and GWAS",
+          "extract reusable model results",
+          "inspect residuals from a multiple regression",
+          "distinguish biological sample size from technical measurements"
+        ],
+        "methods": [
+          "Wilcoxon rank-sum test",
+          "equal-variance t-test",
+          "two-group ANOVA",
+          "indicator linear regression",
+          "multiple linear regression",
+          "nested model interpretation",
+          "contingency table",
+          "chi-square independence test",
+          "Fisher exact test",
+          "logistic regression",
+          "two-sample t-test power",
+          "two-proportion power",
+          "sample-size calculation",
+          "tidy coefficient extraction",
+          "model augmentation",
+          "model-level summary"
+        ],
+        "plots": [
+          "AlcoholYear histogram",
+          "gender diabetes mosaic plot",
+          "race insurance mosaic plot",
+          "residuals versus fitted plot"
+        ],
+        "terms": [
+          "NHANES",
+          "nonparametric test",
+          "rank sum",
+          "dummy variable",
+          "confounding",
+          "adjusted association",
+          "coefficient",
+          "R squared",
+          "categorical outcome",
+          "row proportion",
+          "expected count",
+          "log odds",
+          "White reference level",
+          "effect size",
+          "statistical power",
+          "significance level",
+          "samples per group",
+          "fitted value",
+          "residual",
+          "coefficient table",
+          "model diagnostics",
+          "batch effect",
+          "biological replicate",
+          "technical replicate"
+        ],
+        "aliases": [
+          "Mann-Whitney U test",
+          "BDSR Wilcoxon",
+          "two group linear model",
+          "BDSR multiple regression",
+          "testosterone model",
+          "BDSR categorical data",
+          "insurance GLM",
+          "mosaicplot",
+          "BDSR power analysis",
+          "power.t.test",
+          "power.prop.test",
+          "BDSR broom",
+          "tidy augment glance",
+          "residual plot"
+        ],
+        "functions": [
+          "read_csv",
+          "filter",
+          "drop_null",
+          "histogram",
+          "wilcoxon",
+          "ttest",
+          "anova",
+          "lm",
+          "stats_multiple_linear_diagnostics",
+          "cross_tab",
+          "chi_square_contingency",
+          "fisher_exact",
+          "mosaic_plot",
+          "mutate",
+          "arrange",
+          "stats_glm_diagnostics",
+          "power_t_test",
+          "power_prop_test",
+          "table",
+          "stats_relationship_plot"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC 4.0",
+      "validation": "Exact source-hosted NHANES calculations, White-reference logistic models, R-default power convention, and four BioLang runtime figures; both mosaic plots use exact source geometry with distinct categorical response colours",
+      "series": {
+        "id": "biological-data-science-with-r",
+        "title": "Biological Data Science with R",
+        "url": "https://bdsr.stephenturner.us/",
+        "order": 11,
+        "chapter": "Essential statistics 8.3.2-8.7"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/bdsr-lung-survival",
+      "name": "bdsr-lung-survival",
+      "title": "BDSR: Survival Analysis with Lung, Colon, and TCGA Data",
+      "summary": "The complete source-faithful BDSR Chapter 9 through section 9.3.2, including Understanding panels, Exercises 1-13, exact lung, colon, and RTCGA analyses, and all figures generated by BioLang.",
+      "publisher": "oriclabs",
+      "version": "2.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-lung-survival/lesson.json",
+      "manifestSha256": "143a355a1023b52f8260c50a98c265fcbcf5cb608d7086bf6ae13eb09db4ef50",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "biostatistics",
+        "clinical-research",
+        "data-analysis",
+        "visualization",
+        "teaching"
+      ],
+      "tags": [
+        "survival",
+        "Kaplan-Meier",
+        "Cox regression",
+        "TCGA",
+        "lung cancer",
+        "CC BY-NC"
+      ],
+      "discoverability": {
+        "problems": [
+          "analyse time until death or recurrence",
+          "handle censored follow-up data",
+          "estimate survival over time",
+          "compare survival between patient groups",
+          "estimate an adjusted hazard ratio",
+          "assess treatment and prognostic factors",
+          "relate gene expression to patient survival"
+        ],
+        "methods": [
+          "Kaplan-Meier estimator",
+          "life table",
+          "log-rank test",
+          "Cox proportional hazards regression",
+          "multivariable Cox model",
+          "risk set estimation",
+          "survival stratification"
+        ],
+        "plots": [
+          "survival curve",
+          "Kaplan-Meier plot",
+          "risk table",
+          "censoring marks",
+          "hazard ratio forest plot",
+          "histogram",
+          "box plot",
+          "violin plot",
+          "faceted gene expression plot"
+        ],
+        "terms": [
+          "right censoring",
+          "event time",
+          "follow-up time",
+          "median survival",
+          "hazard",
+          "hazard ratio",
+          "proportional hazards",
+          "confidence interval",
+          "number at risk",
+          "recurrence-free survival",
+          "overall survival",
+          "clinical covariate",
+          "TCGA",
+          "RTCGA",
+          "pan-kidney cohort",
+          "TCGAbiolinks",
+          "cBioPortal",
+          "OncoLnc",
+          "TANRIC",
+          "MEXPRESS"
+        ],
+        "aliases": [
+          "time-to-event analysis",
+          "KM curve",
+          "survival probability",
+          "log rank test",
+          "Cox model",
+          "Cox PH",
+          "relative hazard",
+          "censored observations",
+          "patient outcome analysis"
+        ],
+        "functions": [
+          "kaplan_meier",
+          "log_rank_test",
+          "stats_cox_diagnostics",
+          "forest_plot",
+          "histogram",
+          "stats_group_plot",
+          "violin_plot",
+          "plot_grid",
+          "cross_tab",
+          "inner_join",
+          "read_csv"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC 4.0; data LGPL (>= 2) and GPL-2",
+      "validation": "R 4.5.2 numeric oracle over exact source-derived data; all sections through 9.3.2, Exercises 1-13, and source plot calls executed in BioLang",
+      "series": {
+        "id": "biological-data-science-with-r",
+        "title": "Biological Data Science with R",
+        "url": "https://bdsr.stephenturner.us/",
+        "order": 12,
+        "chapter": "Chapter 9 - Survival analysis"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/bdsr-nhanes-eda",
+      "name": "bdsr-nhanes-eda",
+      "title": "Biological Data Science with R: Essential Statistics with NHANES",
+      "summary": "A source-faithful, single-notebook BioLang port of every Chapter 8 section from NHANES description and EDA through continuous and discrete tests, regression, power, model tidying, and study design, with Understanding guidance and all analytical figures generated from the exact source data.",
+      "publisher": "oriclabs",
+      "version": "2.0.2",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-eda/lesson.json",
+      "manifestSha256": "f848734a68cf8cc5e1506dd0de61a41fbf9f78f881026d6547adda27710b8009",
+      "publishedAt": "2026-09-05",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "biostatistics",
+        "epidemiology",
+        "statistics",
+        "regression",
+        "teaching",
+        "visualization"
+      ],
+      "tags": [
+        "biostatistics",
+        "NHANES",
+        "EDA",
+        "inference",
+        "regression",
+        "power",
+        "study design",
+        "CC BY-NC"
+      ],
+      "discoverability": {
+        "problems": [
+          "summarize a biomedical dataset",
+          "find missing values and unusual observations",
+          "compare two independent groups",
+          "compare more than two groups",
+          "measure relationships between continuous variables",
+          "test association between categorical variables",
+          "adjust an outcome for several predictors",
+          "estimate sample size and statistical power",
+          "diagnose a fitted statistical model"
+        ],
+        "methods": [
+          "descriptive statistics",
+          "exploratory data analysis",
+          "Welch t-test",
+          "Wilcoxon rank-sum test",
+          "analysis of variance",
+          "Tukey HSD",
+          "linear regression",
+          "multiple regression",
+          "chi-square test",
+          "Fisher exact test",
+          "logistic regression",
+          "power analysis"
+        ],
+        "plots": [
+          "histogram",
+          "scatter plot",
+          "regression plot",
+          "confidence band",
+          "box plot",
+          "mosaic plot",
+          "residual plot"
+        ],
+        "terms": [
+          "mean",
+          "median",
+          "quartile",
+          "variance",
+          "standard deviation",
+          "missing data",
+          "outlier",
+          "distribution",
+          "continuous variable",
+          "categorical variable",
+          "contingency table",
+          "p-value",
+          "effect size",
+          "confidence interval",
+          "batch effect",
+          "biological replicate",
+          "technical replicate",
+          "independent observations"
+        ],
+        "aliases": [
+          "EDA",
+          "t test",
+          "Student t test",
+          "Mann-Whitney U test",
+          "rank sum test",
+          "ANOVA",
+          "OLS",
+          "generalized linear model",
+          "GLM",
+          "chi squared test",
+          "sample size calculation"
+        ],
+        "functions": [
+          "read_csv",
+          "summary",
+          "mean",
+          "median",
+          "quantile",
+          "variance",
+          "stdev",
+          "histogram",
+          "stats_relationship_plot",
+          "ttest",
+          "wilcoxon",
+          "anova",
+          "tukey_hsd",
+          "lm",
+          "stats_group_plot",
+          "cross_tab",
+          "chi_square_contingency",
+          "fisher_exact",
+          "mosaic_plot",
+          "stats_glm_diagnostics",
+          "stats_multiple_linear_diagnostics",
+          "power_t_test",
+          "power_prop_test"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC 4.0",
+      "validation": "Complete source-ordered BDSR Chapter 8 coverage over the exact checksum-pinned 5,000-row NHANES table; all computations and figures execute in BioLang; mosaic areas/order/labels match the source analysis with distinct categorical response colours",
+      "series": {
+        "id": "biological-data-science-with-r",
+        "title": "Biological Data Science with R",
+        "url": "https://bdsr.stephenturner.us/",
+        "order": 8,
+        "chapter": "Chapter 8 - Essential statistics"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/bdsr-nhanes-group-tests",
+      "name": "bdsr-nhanes-group-tests",
+      "title": "Biological Data Science with R: NHANES Group Comparisons",
+      "summary": "All three source NHANES Welch tests, the smoking-status ANOVA and Tukey comparisons, restored Understanding guidance, and a source-matched BioLang boxplot.",
+      "publisher": "oriclabs",
+      "version": "1.1.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-group-tests/lesson.json",
+      "manifestSha256": "9716b55c44d5fb35c4110ae680091232bcd660fc178ee3f0431bc135ec1936b2",
+      "publishedAt": "2026-09-04",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "biostatistics",
+        "epidemiology",
+        "teaching",
+        "visualization"
+      ],
+      "tags": [
+        "biostatistics",
+        "NHANES",
+        "t-test",
+        "ANOVA",
+        "CC BY-NC"
+      ],
+      "discoverability": {
+        "problems": [
+          "compare adult age by gender",
+          "compare BMI by diabetes",
+          "compare alcohol use by relationship status",
+          "compare BMI across smoking groups"
+        ],
+        "methods": [
+          "Welch two-sample t-test",
+          "one-way ANOVA",
+          "Tukey HSD"
+        ],
+        "plots": [
+          "BMI by smoking-status boxplot"
+        ],
+        "terms": [
+          "NHANES",
+          "group comparison",
+          "Welch test",
+          "paired and unpaired tests",
+          "ANOVA",
+          "multiple comparisons"
+        ],
+        "aliases": [
+          "BDSR t test",
+          "BDSR ANOVA",
+          "NHANES smoking BMI"
+        ],
+        "functions": [
+          "read_csv",
+          "filter",
+          "drop_null",
+          "ttest",
+          "anova",
+          "tukey_hsd",
+          "stats_group_plot"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC 4.0",
+      "validation": "All three source Welch questions, exact ANOVA and Tukey results, and source-matched BioLang smoking-BMI boxplot",
+      "series": {
+        "id": "biological-data-science-with-r",
+        "title": "Biological Data Science with R",
+        "url": "https://bdsr.stephenturner.us/",
+        "order": 9,
+        "chapter": "Essential statistics - group comparisons"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/bdsr-nhanes-regression",
+      "name": "bdsr-nhanes-regression",
+      "title": "Biological Data Science with R: NHANES Linear Regression",
+      "summary": "Exact adult height-weight model with restored interpretation guidance and both source-matched regression figures generated by BioLang.",
+      "publisher": "oriclabs",
+      "version": "1.0.2",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-regression/lesson.json",
+      "manifestSha256": "7f9d77778b46763819e02178154ae32dcb31a17cc3a5451b6deb533d48b359a5",
+      "publishedAt": "2026-09-04",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "biostatistics",
+        "epidemiology",
+        "teaching",
+        "visualization"
+      ],
+      "tags": [
+        "biostatistics",
+        "NHANES",
+        "linear regression",
+        "CC BY-NC"
+      ],
+      "discoverability": {
+        "problems": [
+          "model adult weight from height",
+          "recognize unsafe model extrapolation"
+        ],
+        "methods": [
+          "ordinary least squares",
+          "complete-case analysis",
+          "range-aware interpretation"
+        ],
+        "plots": [
+          "height-weight regression with confidence band",
+          "regression extrapolation plot"
+        ],
+        "terms": [
+          "NHANES",
+          "linear regression",
+          "slope",
+          "intercept",
+          "R squared",
+          "extrapolation"
+        ],
+        "aliases": [
+          "BDSR linear model",
+          "NHANES height weight",
+          "adult weight regression"
+        ],
+        "functions": [
+          "read_csv",
+          "filter",
+          "drop_null",
+          "lm",
+          "stats_relationship_plot"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC 4.0",
+      "validation": "Exact official-data model coefficients, restored interpretation guidance, and two source-matched BioLang figures",
+      "series": {
+        "id": "biological-data-science-with-r",
+        "title": "Biological Data Science with R",
+        "url": "https://bdsr.stephenturner.us/",
+        "order": 10,
+        "chapter": "Essential statistics - simple linear regression"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/bdsr-rnaseq",
+      "name": "bdsr-rnaseq",
+      "title": "Count-based differential expression analysis of RNA-seq data",
+      "summary": "A source-faithful BDSR Chapter 12 port using exact real airway data, all fourteen exercises, independently regenerated historical DESeq2 results, and every analytical plot generated by BioLang.",
+      "publisher": "oriclabs",
+      "version": "1.0.1",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/transcriptomics/bdsr-rnaseq/lesson.json",
+      "manifestSha256": "19fa85172926883889f93bd8a526927de4234fc9e99c9d4277ce106fc73b209f",
+      "publishedAt": "2026-09-06",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "transcriptomics",
+        "statistics",
+        "teaching",
+        "validation"
+      ],
+      "tags": [
+        "RNA-seq",
+        "DESeq2",
+        "differential expression",
+        "PCA",
+        "heatmap",
+        "pathway analysis",
+        "airway"
+      ],
+      "discoverability": {
+        "problems": [
+          "find genes changed by a treatment",
+          "compare replicated RNA-seq conditions",
+          "normalise unequal sequencing depth",
+          "control false discoveries across thousands of genes",
+          "inspect RNA-seq sample structure and outliers",
+          "prepare ranked genes for pathway analysis"
+        ],
+        "methods": [
+          "negative binomial model",
+          "DESeq2",
+          "median-of-ratios size factors",
+          "dispersion estimation",
+          "Wald test",
+          "Benjamini-Hochberg adjustment",
+          "independent filtering",
+          "variance stabilising transformation",
+          "principal component analysis",
+          "Pearson hierarchical clustering"
+        ],
+        "plots": [
+          "RNA-seq mean-count scatter plot",
+          "log-log scatter plot",
+          "box plot",
+          "MA plot",
+          "volcano plot",
+          "PCA plot",
+          "clustered heatmap",
+          "dendrogram"
+        ],
+        "terms": [
+          "RNA-seq",
+          "count matrix",
+          "sample metadata",
+          "dexamethasone",
+          "airway",
+          "Ensembl gene ID",
+          "gene annotation",
+          "log2 fold change",
+          "baseMean",
+          "adjusted p-value",
+          "false discovery rate",
+          "VST",
+          "CRISPLD2",
+          "over-representation analysis",
+          "ranked enrichment",
+          "pathway analysis"
+        ],
+        "aliases": [
+          "differential gene expression",
+          "DGE",
+          "differential expression",
+          "DE analysis",
+          "RNA sequencing",
+          "DEG analysis",
+          "gene expression workflow"
+        ],
+        "functions": [
+          "read_csv",
+          "table",
+          "filter",
+          "arrange",
+          "inner_join",
+          "select",
+          "stats_relationship_plot",
+          "stats_group_plot",
+          "pca_plot",
+          "clustered_heatmap"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC 4.0; airway data LGPL; annotation GPL-3",
+      "validation": "Exact real airway inputs; R 4.5.2 and historical DESeq2 1.44.0 numeric oracle; 14/14 exercises; full BioLang notebook and analytical-plot contract rerun",
+      "series": {
+        "id": "biological-data-science-with-r",
+        "title": "Biological Data Science with R",
+        "url": "https://bdsr.stephenturner.us/",
+        "order": 12,
+        "chapter": "Chapter 12 - Count-based differential expression analysis of RNA-seq data"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/beyondmlr-birdkeeping",
+      "name": "beyondmlr-birdkeeping",
+      "title": "Beyond MLR: Birdkeeping and Lung Cancer",
+      "summary": "The exact 147-person case-control data, unadjusted birdkeeping odds ratio, and source years-smoking-adjusted logistic model.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/epidemiology/beyondmlr-birdkeeping/lesson.json",
+      "manifestSha256": "1687a5c338e943a8e4f4df178e7d2449d604a9c7e2f8cfd1c45b78e485c448ce",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "epidemiology",
+        "biostatistics",
+        "clinical-research",
+        "data-analysis",
+        "teaching"
+      ],
+      "tags": [
+        "epidemiology",
+        "logistic regression",
+        "case-control",
+        "lung cancer",
+        "CC BY-NC-SA"
+      ],
+      "discoverability": {
+        "problems": [
+          "estimate lung-cancer odds associated with birdkeeping",
+          "adjust an exposure odds ratio for smoking duration"
+        ],
+        "methods": [
+          "case-control study",
+          "two-way table",
+          "odds ratio",
+          "logistic regression"
+        ],
+        "plots": [],
+        "terms": [
+          "birdkeeping",
+          "lung cancer",
+          "smoking history",
+          "confounding",
+          "retrospective observational study"
+        ],
+        "aliases": [
+          "BeyondMLR birdkeeping",
+          "pet birds lung cancer",
+          "birdkeeping case-control"
+        ],
+        "functions": [
+          "read_csv",
+          "filter",
+          "glm",
+          "exp",
+          "table"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC-SA 4.0",
+      "validation": "Exact source CSV, exact 2x2 counts and odds ratio, and source model 4 coefficients; source exercise has no canonical answer figure",
+      "series": {
+        "id": "beyond-multiple-linear-regression",
+        "title": "Beyond Multiple Linear Regression",
+        "url": "https://bookdown.org/roback/bookdown-BeyondMLR/",
+        "order": 6,
+        "chapter": "Chapter 6 - birdkeeping and lung cancer"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/computational-genomics-refseq-tss",
+      "name": "computational-genomics-refseq-tss",
+      "title": "Computational Genomics with R: RefSeq Transcription Starts",
+      "summary": "A one-to-one Chapter 6 RefSeq BED-to-TSS workflow using the exact hg19 chromosome 21 package file.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/genomics/computational-genomics-refseq-tss/lesson.json",
+      "manifestSha256": "3a41e037d390e3322ef0d8a47308be44a5b9c13bda048b0654df37186387c795",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "genomics",
+        "bioinformatics",
+        "data-analysis",
+        "teaching"
+      ],
+      "tags": [
+        "genomics",
+        "RefSeq",
+        "BED",
+        "CC BY-NC-SA"
+      ],
+      "discoverability": {
+        "problems": [
+          "import RefSeq genomic intervals",
+          "derive transcription start sites from strand",
+          "remove alternate transcripts with duplicate start sites"
+        ],
+        "methods": [
+          "BED import",
+          "strand-aware TSS extraction",
+          "duplicate interval detection"
+        ],
+        "plots": [],
+        "terms": [
+          "RefSeq",
+          "BED",
+          "hg19",
+          "chromosome 21",
+          "transcription start site",
+          "strand",
+          "alternative transcript"
+        ],
+        "aliases": [
+          "Computational Genomics RefSeq import",
+          "chr21 TSS",
+          "BED to GRanges workflow"
+        ],
+        "functions": [
+          "read_csv",
+          "mutate",
+          "map",
+          "unique",
+          "filter"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC-SA 4.0; data GPL-3",
+      "validation": "Exact 571-row official BED, strand counts, and 378 unique TSS ranges",
+      "series": {
+        "id": "computational-genomics-with-r",
+        "title": "Computational Genomics with R",
+        "url": "https://compgenomr.github.io/book/",
+        "order": 7,
+        "chapter": "Chapter 6 - RefSeq BED import and transcription start sites"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/data-carpentry-ecology",
+      "name": "data-carpentry-ecology",
+      "title": "Data Analysis and Visualization in R for Ecologists: Data Visualization",
+      "summary": "The complete ggplot2 visualization chapter translated to BioLang: 32 shared-library layered_plot stages, original Portal survey data, challenges, and preserved grouped summaries.",
+      "publisher": "oriclabs",
+      "version": "1.2.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/data-carpentry-ecology/lesson.json",
+      "manifestSha256": "bad0ad7884a894f0420ae5f7e580597e24eec5ab8435b4512a88fcf4b4cadbc0",
+      "publishedAt": "2026-09-06",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "ecology",
+        "data-analysis",
+        "visualization",
+        "teaching"
+      ],
+      "tags": [
+        "ecology",
+        "data visualization",
+        "scatterplots",
+        "boxplots",
+        "violin plots",
+        "faceting",
+        "data wrangling",
+        "grouped summaries",
+        "CC BY"
+      ],
+      "discoverability": {
+        "problems": [
+          "visualize ecological survey measurements",
+          "compare rodent size across plot treatments",
+          "expose overlapping observations",
+          "separate ecological plots by sex",
+          "summarize ecological observations by species and sex",
+          "remove missing weights before aggregation",
+          "rank ecological groups by mean weight"
+        ],
+        "methods": [
+          "aesthetic mapping",
+          "logarithmic scales",
+          "layered graphics",
+          "Gaussian kernel density",
+          "faceting",
+          "split-apply-combine",
+          "grouped mean",
+          "missing-value filtering"
+        ],
+        "plots": [
+          "scatterplot",
+          "log-scale scatterplot",
+          "boxplot",
+          "jitter plot",
+          "violin plot",
+          "faceted boxplot"
+        ],
+        "terms": [
+          "ecological survey",
+          "species",
+          "sex",
+          "mean weight",
+          "hindfoot length",
+          "plot type",
+          "grouped summary",
+          "Portal Project",
+          "ggplot2",
+          "viridis",
+          "data visualization"
+        ],
+        "aliases": [
+          "Data Carpentry ecology",
+          "R ecology lesson",
+          "species weight summary",
+          "Data Carpentry ggplot2",
+          "Portal ecology visualization"
+        ],
+        "functions": [
+          "layered_plot",
+          "read_csv",
+          "drop_null",
+          "boxplot_data",
+          "merge",
+          "mutate",
+          "group_by",
+          "summarize",
+          "arrange"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY 4.0",
+      "validation": "40 notebook cells and all 32 source plotting stages pass in native BioLang and Studio WASM. Original CSV unchanged; point counts, all 20 boxplots, and 2,560 density positions checked against R. See validation.json for unseeded-jitter and KDE numerical differences. Portal download verified as 1,206,176 LF bytes against the pinned upstream HTTPS response; no observation or plot changes.",
+      "series": {
+        "id": "data-analysis-visualization-r-ecologists",
+        "title": "Data Analysis and Visualization in R for Ecologists",
+        "url": "https://datacarpentry.github.io/R-ecology-lesson/",
+        "order": 2,
+        "chapter": "Data visualization with ggplot2; grouped summaries appendix"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/little-book-biomedical-statistics",
+      "name": "little-book-biomedical-statistics",
+      "title": "Biomedical statistics in BioLang",
+      "summary": "One guided medical-statistics course with eight selectable sections and in-notebook Previous/Next navigation across epidemiological measures, study design, trials, and evidence synthesis.",
+      "publisher": "oriclabs",
+      "version": "0.2.0",
+      "status": "preview",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/little-book-biomedical/lesson.json",
+      "manifestSha256": "e8418effaaedd86dec18b9de398a14ccd2149dd9df8b6ee2c5e01289796c341e",
+      "publishedAt": "2026-08-30",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "statistics",
+        "epidemiology",
+        "teaching"
+      ],
+      "tags": [
+        "biomedical statistics",
+        "risk",
+        "odds ratio",
+        "clinical trials",
+        "meta-analysis",
+        "CC BY"
+      ],
+      "discoverability": {
+        "problems": [
+          "choose a biomedical study design",
+          "estimate risk and odds ratios",
+          "test categorical association",
+          "adjust for confounding",
+          "analyse matched case-control data",
+          "test a dose-response trend",
+          "plan sample size and power",
+          "combine results across studies",
+          "choose an epidemiological study design",
+          "identify the unit of analysis",
+          "distinguish exposure sampling from outcome sampling",
+          "compare disease occurrence between exposed and unexposed groups",
+          "estimate effect size from a 2x2 table",
+          "test association between categorical variables",
+          "analyse a sparse contingency table",
+          "adjust a categorical association for a confounder",
+          "check whether effects differ across strata",
+          "analyse matched case-control pairs",
+          "test change in paired binary outcomes",
+          "test whether risk changes with increasing dose",
+          "model an ordered exposure trend",
+          "calculate randomized trial sample size",
+          "estimate power for two proportions",
+          "allow for loss to follow-up",
+          "combine effect estimates across studies",
+          "visualize study uncertainty",
+          "assess between-study heterogeneity"
+        ],
+        "methods": [
+          "cohort study",
+          "case-control study",
+          "risk ratio",
+          "odds ratio",
+          "chi-square test",
+          "Fisher exact test",
+          "Mantel-Haenszel odds ratio",
+          "Breslow-Day test",
+          "McNemar test",
+          "linear trend regression",
+          "power calculation",
+          "fixed-effect meta-analysis",
+          "matched study",
+          "randomized controlled trial",
+          "meta-analysis",
+          "Wald confidence interval",
+          "Pearson chi-square test",
+          "expected cell count assessment",
+          "Tarone adjustment",
+          "stratified analysis",
+          "matched odds ratio",
+          "continuity correction",
+          "dose-response analysis",
+          "log-odds transformation",
+          "two-proportion sample size",
+          "normal approximation",
+          "inverse-variance weighting",
+          "Cochran Q test"
+        ],
+        "plots": [
+          "dose-response plot",
+          "scatter plot",
+          "fitted trend line",
+          "forest plot"
+        ],
+        "terms": [
+          "study design",
+          "exposure",
+          "outcome",
+          "risk",
+          "odds",
+          "confidence interval",
+          "confounding",
+          "effect modification",
+          "matched pairs",
+          "dose response",
+          "statistical power",
+          "type I error",
+          "type II error",
+          "heterogeneity",
+          "sampling frame",
+          "temporality",
+          "selection bias",
+          "relative risk",
+          "sample odds ratio",
+          "conditional odds ratio",
+          "observed count",
+          "expected count",
+          "degrees of freedom",
+          "p-value",
+          "effect size",
+          "sparse table",
+          "homogeneity",
+          "common odds ratio",
+          "stratum",
+          "interaction",
+          "matched pair",
+          "discordant pair",
+          "concordant pair",
+          "paired binary data",
+          "conditional analysis",
+          "dose",
+          "response",
+          "monotonic trend",
+          "log odds",
+          "ordered exposure",
+          "slope",
+          "alpha",
+          "attrition",
+          "allocation ratio",
+          "pooled effect",
+          "study weight",
+          "standard error",
+          "odds ratio"
+        ],
+        "aliases": [
+          "RR",
+          "OR",
+          "two by two table",
+          "chi squared test",
+          "MH estimate",
+          "paired proportions",
+          "trend test",
+          "RCT planning",
+          "evidence synthesis",
+          "RCT",
+          "observational study",
+          "prospective study",
+          "retrospective study",
+          "risk ratio",
+          "cross-product ratio",
+          "test of independence",
+          "exact test",
+          "categorical association",
+          "adjusted odds ratio",
+          "heterogeneity test",
+          "subgroup analysis",
+          "paired proportions test",
+          "matched 2x2 table",
+          "McNemar chi-square",
+          "exposure-response",
+          "dose effect",
+          "linear trend",
+          "trial size",
+          "power analysis",
+          "required participants",
+          "dropout adjustment",
+          "pooled odds ratio",
+          "inverse variance model",
+          "meta analytic model"
+        ],
+        "functions": [
+          "fisher_exact",
+          "chi_square_contingency",
+          "breslow_day_test",
+          "stats_relationship_plot",
+          "lm",
+          "forest_plot",
+          "meta_analysis",
+          "qnorm",
+          "pnorm",
+          "table",
+          "sqrt",
+          "exp",
+          "log",
+          "ceil",
+          "abs",
+          "map"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY 3.0",
+      "validation": "Eight selectable sections execute in BioLang; adjacent in-notebook Previous/Next links are structurally checked; source example metrics are pinned in collection tests."
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/little-book-r-multivariate-analysis",
+      "name": "little-book-r-multivariate-analysis",
+      "title": "A Little Book of R for Multivariate Analysis",
+      "summary": "Four connected source-faithful notebooks over the exact UCI Wine observations, with summaries, PCA, LDA score replay, and all nine analytical figures generated by BioLang.",
+      "publisher": "oriclabs",
+      "version": "1.0.6",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/c316fc0/lessons/biostatistics/little-book-r-multivariate/lesson.json",
+      "manifestSha256": "9928ca2ef496b9d64ac518885a5bce0f24de984daca46b9d037549742ff48cc8",
+      "publishedAt": "2026-09-04",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "statistics",
+        "data-analysis",
+        "machine-learning",
+        "bioinformatics",
+        "teaching"
+      ],
+      "tags": [
+        "multivariate analysis",
+        "PCA",
+        "LDA",
+        "wine chemistry",
+        "classification",
+        "CC BY"
+      ],
+      "discoverability": {
+        "problems": [
+          "inspect a multivariate chemical dataset",
+          "compare measurements among biological groups",
+          "separate within-group and between-group variation",
+          "find highly correlated multivariate measurements",
+          "reduce correlated biological measurements",
+          "choose how many principal components to retain",
+          "separate biological groups using multiple measurements",
+          "classify wine cultivars from chemical measurements"
+        ],
+        "methods": [
+          "multivariate data import",
+          "grouped exploratory data analysis",
+          "within-group variance",
+          "between-group variance",
+          "within-group covariance",
+          "between-group covariance",
+          "Pearson correlation",
+          "z-score standardisation",
+          "principal component analysis",
+          "Kaiser criterion",
+          "cumulative variance threshold",
+          "linear discriminant analysis",
+          "discriminant score calculation",
+          "threshold allocation rule",
+          "training confusion matrix"
+        ],
+        "plots": [
+          "scatterplot matrix",
+          "labelled scatter plot",
+          "profile plot",
+          "scree plot",
+          "principal component score plot",
+          "stacked discriminant histogram",
+          "linear discriminant score plot"
+        ],
+        "terms": [
+          "wine cultivar",
+          "chemical constituent",
+          "multivariate observation",
+          "measurement scale",
+          "separation",
+          "covariance",
+          "correlation coefficient",
+          "sample standard deviation",
+          "cultivar",
+          "principal component",
+          "loading",
+          "score",
+          "explained variance",
+          "dimensionality reduction",
+          "discriminant function",
+          "LDA loading",
+          "group separation",
+          "misclassification rate",
+          "resubstitution error"
+        ],
+        "aliases": [
+          "UCI Wine exploration",
+          "wine chemistry data",
+          "multivariate EDA",
+          "pooled within variance",
+          "between class variance",
+          "feature standardization",
+          "PCA",
+          "component analysis",
+          "ordination",
+          "LDA",
+          "canonical discriminant analysis",
+          "discriminant classification"
+        ],
+        "functions": [
+          "read_csv",
+          "colnames",
+          "rename",
+          "filter",
+          "head",
+          "nrow",
+          "ncol",
+          "table",
+          "mean",
+          "stdev",
+          "variance",
+          "cor",
+          "zip",
+          "map",
+          "sum",
+          "pca",
+          "select",
+          "mutate",
+          "scatterplot_matrix",
+          "plot",
+          "elbow_plot",
+          "stats_facet_plot",
+          "stats_relationship_plot"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY 3.0; data CC BY 4.0",
+      "validation": "Exact 178-row source data; source-matching summaries, PCA, discriminant scores and allocations; all nine analytical figures generated at runtime by BioLang with no copied figure assets; scree, PCA scores, LDA histograms, and LDA scores reproduce the source markers, labels, axes, grouping, and orientation; all four sections pass native BioLang"
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/msmb-celegans-mitochondrial-composition",
+      "name": "msmb-celegans-mitochondrial-composition",
+      "title": "Modern Statistics for Modern Biology: C. elegans Mitochondrial Composition",
+      "summary": "A deterministic Exercise 1.8 port using the exact UCSC ce2 chromosome M sequence and published nucleotide results.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/msmb-celegans-mitochondrial-composition/lesson.json",
+      "manifestSha256": "d50c4acce9a09fea1036a80f7b6975a4fe9ca559f976cd56e46fc38754dfc158",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "biostatistics",
+        "genomics",
+        "bioinformatics",
+        "teaching"
+      ],
+      "tags": [
+        "statistics",
+        "genomics",
+        "mitochondrial DNA",
+        "CC BY-NC-SA"
+      ],
+      "discoverability": {
+        "problems": [
+          "count nucleotides in a mitochondrial genome",
+          "compare observed bases with equal frequencies",
+          "inspect C. elegans mitochondrial composition"
+        ],
+        "methods": [
+          "nucleotide composition",
+          "observed-versus-expected statistic",
+          "multinomial model preparation"
+        ],
+        "plots": [],
+        "terms": [
+          "Caenorhabditis elegans",
+          "mitochondrial genome",
+          "ce2",
+          "nucleotide frequency",
+          "multinomial",
+          "uniform composition"
+        ],
+        "aliases": [
+          "MSMB Exercise 1.8",
+          "worm mitochondrial composition",
+          "C elegans chrM"
+        ],
+        "functions": [
+          "read_json",
+          "dna",
+          "base_counts",
+          "len"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC-SA",
+      "validation": "Exact UCSC ce2 chrM sequence; published length, four nucleotide counts, proportions, and observed-equal statistic reproduced without simulation",
+      "series": {
+        "id": "modern-statistics-for-modern-biology",
+        "title": "Modern Statistics for Modern Biology",
+        "url": "https://www.huber.embl.de/msmb/",
+        "order": 2,
+        "chapter": "Chapter 1 - Exercise 1.8, C. elegans mitochondrial composition"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/mswr-bacteria-extrapolation",
+      "name": "mswr-bacteria-extrapolation",
+      "title": "Modern Statistics with R: Bacterial Growth Extrapolation",
+      "summary": "The exact 241 bacterial optical-density measurements and the same observations 45–90 linear-model window used to demonstrate unsafe extrapolation.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/microbiology/mswr-bacteria-extrapolation/lesson.json",
+      "manifestSha256": "ff2dc6986e24baa95d1e4d11052d98d9f2a68d06b992eb993f2007b4782cbc05",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "microbiology",
+        "statistics",
+        "machine-learning",
+        "data-analysis",
+        "teaching"
+      ],
+      "tags": [
+        "microbiology",
+        "bacterial growth",
+        "regression",
+        "extrapolation",
+        "CC BY-NC-SA"
+      ],
+      "discoverability": {
+        "problems": [
+          "show why a bacterial-growth model should not be extrapolated",
+          "fit exponential-phase optical-density data"
+        ],
+        "methods": [
+          "linear regression",
+          "training-range selection",
+          "extrapolation diagnostic"
+        ],
+        "plots": [],
+        "terms": [
+          "bacteria",
+          "optical density",
+          "growth curve",
+          "exponential phase",
+          "training range",
+          "extrapolation"
+        ],
+        "aliases": [
+          "MSwR bacteria",
+          "bacterial OD",
+          "growth extrapolation"
+        ],
+        "functions": [
+          "read_csv",
+          "split",
+          "int",
+          "range",
+          "map",
+          "lm",
+          "table"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC-SA 4.0",
+      "validation": "Exact 241-row source CSV, exact observations 45–90 model window and fitted geometry; selected source section has no rendered canonical figure",
+      "series": {
+        "id": "modern-statistics-with-r",
+        "title": "Modern Statistics with R",
+        "url": "https://www.modernstatisticswithr.com/",
+        "order": 8,
+        "chapter": "Predictive modelling - extrapolation"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/rmrwr-blood-storage-columns",
+      "name": "rmrwr-blood-storage-columns",
+      "title": "Reproducible Medical Research with R: Blood-Storage Columns",
+      "summary": "A one-to-one non-contiguous column-selection example using the exact de-identified 316-patient blood-storage cohort.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-blood-storage-columns/lesson.json",
+      "manifestSha256": "d3897ecd0f9d73d2b82d25e714e4ccdf593c2bbc17fb14ec5d4fd1a3d467a426",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "clinical-research",
+        "biostatistics",
+        "data-analysis",
+        "teaching"
+      ],
+      "tags": [
+        "clinical research",
+        "data wrangling",
+        "cohort",
+        "CC0"
+      ],
+      "discoverability": {
+        "problems": [
+          "select non-contiguous clinical variables",
+          "reorder a clinical table",
+          "inspect a de-identified prostate-cancer cohort"
+        ],
+        "methods": [
+          "column selection",
+          "column range expansion",
+          "clinical data inspection"
+        ],
+        "plots": [],
+        "terms": [
+          "blood storage",
+          "prostate cancer",
+          "retrospective cohort",
+          "Gleason score",
+          "PSA",
+          "column selection"
+        ],
+        "aliases": [
+          "RMRWR selecting columns",
+          "medicaldata blood_storage",
+          "prostate cohort columns"
+        ],
+        "functions": [
+          "read_csv",
+          "select",
+          "head",
+          "colnames",
+          "nrow"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC0-1.0; data package MIT",
+      "validation": "Exact 316x20 medicaldata object and exact ten-column source order with first rows reproduced",
+      "series": {
+        "id": "reproducible-medical-research-with-r",
+        "title": "Reproducible Medical Research with R",
+        "url": "https://peter-higgins-rmrwr.share.connect.posit.cloud/",
+        "order": 5,
+        "chapter": "Selecting Columns - non-contiguous blood-storage example"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/rmrwr-sample-size",
+      "name": "rmrwr-sample-size",
+      "title": "Reproducible Medical Research with R: Sample Size",
+      "summary": "A source-mapped BioLang port of the opening two-arm A1c sample-size and constrained-power example.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-sample-size/lesson.json",
+      "manifestSha256": "99391c70d48e22c89cec4f1057553a94818bf318b60fcff1ac6c89734fcaada1",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "statistics",
+        "clinical-research",
+        "teaching"
+      ],
+      "tags": [
+        "sample size",
+        "power",
+        "two-sample t test",
+        "clinical research",
+        "CC0"
+      ],
+      "discoverability": {
+        "problems": [
+          "plan a two-arm clinical study",
+          "inflate sample size for participant dropout",
+          "calculate achieved power with a fixed budget"
+        ],
+        "methods": [
+          "Cohen effect size",
+          "two-sample t-test power",
+          "attrition inflation"
+        ],
+        "plots": [],
+        "terms": [
+          "sample size",
+          "statistical power",
+          "Cohen d",
+          "alpha",
+          "dropout",
+          "participants per arm"
+        ],
+        "aliases": [
+          "clinical trial planning",
+          "pwr t test",
+          "A1c study example"
+        ],
+        "functions": [
+          "power_t_test",
+          "abs"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "MIT",
+      "validation": "BioLang sample size and achieved power checked against the source pwr.t.test inputs; the published 45-per-arm/90-total attrition result is reproduced exactly and its arithmetic inconsistency is disclosed",
+      "series": {
+        "id": "reproducible-medical-research-with-r",
+        "title": "Reproducible Medical Research with R",
+        "url": "https://peter-higgins-rmrwr.share.connect.posit.cloud/",
+        "order": 69,
+        "chapter": "Sample Size Calculations - opening continuous endpoint example"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lesson",
+      "id": "oriclabs/stats4nr-redpine-ols",
+      "name": "stats4nr-redpine-ols",
+      "title": "Statistics in Natural Resources: Red-Pine OLS",
+      "summary": "A bounded one-to-one Exercise 14.1 port using 450 real tree observations and exact correlation, OLS, and AIC results.",
+      "publisher": "oriclabs",
+      "version": "1.0.0",
+      "status": "stable",
+      "verified": false,
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-redpine-ols/lesson.json",
+      "manifestSha256": "a89d77c8222e8bee1b96bdc1397072a49511757edde0d80752a8507cce675378",
+      "publishedAt": "2026-09-03",
+      "compatibility": {
+        "biolang": ">=1.5.0",
+        "studio": ">=0.1.0",
+        "runtimes": [
+          "browser",
+          "desktop",
+          "somer"
+        ]
+      },
+      "categories": [
+        "ecology",
+        "statistics",
+        "data-analysis",
+        "teaching"
+      ],
+      "tags": [
+        "ecology",
+        "forestry",
+        "linear regression",
+        "CC BY-NC-SA"
+      ],
+      "discoverability": {
+        "problems": [
+          "predict tree height from diameter",
+          "fit ordinary least squares to forestry data",
+          "calculate Pearson correlation for tree measurements"
+        ],
+        "methods": [
+          "Pearson correlation",
+          "simple linear regression",
+          "Akaike information criterion"
+        ],
+        "plots": [],
+        "terms": [
+          "red pine",
+          "Cloquet Forestry Center",
+          "diameter at breast height",
+          "tree height",
+          "OLS",
+          "AIC"
+        ],
+        "aliases": [
+          "Stats4NR redpine",
+          "red pine height diameter",
+          "forestry OLS exercise"
+        ],
+        "functions": [
+          "read_csv",
+          "cor",
+          "lm",
+          "map",
+          "sum",
+          "log"
+        ]
+      },
+      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "licence": "CC BY-NC-SA 4.0; package data CC0",
+      "validation": "Exact 450-row field dataset, Pearson correlation, OLS coefficients, R squared, and AIC; source table intercept typo disclosed",
+      "series": {
+        "id": "statistics-in-natural-resources",
+        "title": "Statistics in Natural Resources: Applications with R",
+        "url": "https://stats4nr.com/",
+        "order": 14,
+        "chapter": "Chapter 14 - Exercise 14.1 red-pine ordinary least squares"
+      }
+    }
+  ]
+}

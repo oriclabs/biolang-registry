@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "kind": "notebook",
+  "id": "example/counts-by-sample",
+  "name": "counts-by-sample",
+  "title": "Counts by sample",
+  "summary": "Filters a small count table by a minimum count, with the sample as a parameter.",
+  "publisher": "example",
+  "version": "1.0.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://raw.githubusercontent.com/example/notebooks/0123456789abcdef0123456789abcdef01234567/counts.bln",
+  "manifestSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "publishedAt": "2026-12-19",
+  "compatibility": {"biolang": ">=1.10.0", "studio": null, "runtimes": ["cli", "browser", "sdk"]},
+  "categories": ["teaching"],
+  "tags": ["counts"],
+  "sourceRepository": "https://github.com/example/notebooks",
+  "licence": "MIT",
+  "validation": "Every cell runs with the pinned inputs and default parameters",
+  "notebook": {
+    "format": "bln",
+    "languages": ["biolang"],
+    "bytes": 333,
+    "inputs": [{"name": "counts", "url": "https://example.org/counts.tsv", "sha256": "2222222222222222222222222222222222222222222222222222222222222222", "bytes": 40, "title": "Count table"}],
+    "params": [{"name": "sample", "value": "A", "title": "Sample"}, {"name": "min_count", "value": 5}],
+    "run": {"biolang": "1.10.0", "on": "2026-12-19", "seconds": 0.4, "data": "full"}
+  }
+}
