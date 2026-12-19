@@ -133,7 +133,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-redpine-ols/lesson.json",
-      "manifestSha256": "81a8f0f02181a92ea7a37352647b2f6eea31b721131aa13e2b6dd4d442561112",
+      "manifestSha256": "a89d77c8222e8bee1b96bdc1397072a49511757edde0d80752a8507cce675378",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",

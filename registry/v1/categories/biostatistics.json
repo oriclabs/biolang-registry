@@ -170,7 +170,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-lung-survival/lesson.json",
-      "manifestSha256": "f3e03facd9e8d1dabaf393ba35ecb24aea118ebabaed835ffec6c6c39af93903",
+      "manifestSha256": "143a355a1023b52f8260c50a98c265fcbcf5cb608d7086bf6ae13eb09db4ef50",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -608,7 +608,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/epidemiology/beyondmlr-birdkeeping/lesson.json",
-      "manifestSha256": "8ec9884108653ae17704c2fae3ec26b7f06e3543a86e02e890a6a4d310f6d11e",
+      "manifestSha256": "1687a5c338e943a8e4f4df178e7d2449d604a9c7e2f8cfd1c45b78e485c448ce",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
@@ -766,7 +766,7 @@
       "status": "stable",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-blood-storage-columns/lesson.json",
-      "manifestSha256": "b42f2eb46cc5781772b89c7702c50d2dec5a7276c6db5324d0ed992cdc1352bd",
+      "manifestSha256": "d3897ecd0f9d73d2b82d25e714e4ccdf593c2bbc17fb14ec5d4fd1a3d467a426",
       "publishedAt": "2026-09-03",
       "compatibility": {
         "biolang": ">=1.5.0",
