@@ -21,7 +21,7 @@
       "status": "preview",
       "verified": false,
       "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-registry/main/manifests/providers/direct-https.json",
-      "manifestSha256": "16bd66c011cce508f1e43eff3135588c019570edabf0ca33756f0faa704e74ec",
+      "manifestSha256": "a3743efa3ac34206632f6fc6a3df5eb3eeda98d0538c1f5f41be22dcb3a957dc",
       "publishedAt": "2026-08-28",
       "compatibility": {
         "biolang": ">=1.5.0",

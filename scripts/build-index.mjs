@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -13,6 +13,8 @@ const allowedStatuses = new Set(["preview", "stable", "deprecated", "withdrawn"]
 const allowedRuntimes = new Set(["browser", "desktop", "somer", "cli", "sdk"]);
 const sdkNames = new Set(["python", "r", "javascript", "dotnet", "go", "dart", "react-native"]);
 const siteOrigin = "https://registry.biolang.dev/";
+// Manifests kept in this repository but served from GitHub.
+const repoOrigin = "https://raw.githubusercontent.com/oriclabs/biolang-registry/main/";
 const allowedAccess = new Set(["public", "registration", "controlled"]);
 const allowedAuthentication = new Set(["none", "api-key", "oauth", "controlled"]);
 const movingReference = /\/(?:main|master|latest)\//i;
@@ -127,6 +129,12 @@ function validate(entry, file) {
     if (!existsSync(local)) fail(file, `manifest ${path.relative(root, local)} is missing`);
     if (createHash("sha256").update(readFileSync(local)).digest("hex") !== entry.manifestSha256) fail(file, `manifest ${path.relative(root, local)} does not match manifestSha256`);
   }
+  // A manifest kept in this repository must have the bytes the entry pins.
+  if (entry.manifest.startsWith(repoOrigin)) {
+    const local = path.join(root, ...entry.manifest.slice(repoOrigin.length).split("/"));
+    if (!existsSync(local)) fail(file, `manifest ${path.relative(root, local)} is missing`);
+    if (createHash("sha256").update(readFileSync(local)).digest("hex") !== entry.manifestSha256) fail(file, `manifest ${path.relative(root, local)} does not match manifestSha256`);
+  }
   if (entry.kind === "provider") {
     const provider = entry.provider;
     if (!provider?.adapter || !allowedAuthentication.has(provider.authentication) || !uniqueStrings(provider.capabilities) || !provider.capabilities.length || !/^https:\/\//.test(provider.apiDocumentation ?? "")) fail(file, "invalid provider discovery fields");
@@ -217,4 +225,17 @@ for (const [file, value] of outputs) {
     writeFileSync(file, expected);
   }
 }
-console.log(`${entries.length} entries, ${categories.length} categories, and ${outputs.size} API documents ${check ? "checked" : "written"}.`);
+// Generated documents no entry or category produces any more (an old
+// version's page, a category nothing uses) are removed; --check fails on them.
+const generatedRoots = [path.join(apiRoot, "entries"), path.join(apiRoot, "categories")];
+const leftovers = generatedRoots.filter(existsSync).flatMap(filesBelow).filter(file => !outputs.has(file));
+if (check && leftovers.length) {
+  throw new Error(`${leftovers.length} generated documents no entry produces, such as ${path.relative(root, leftovers[0])}; run npm run build`);
+}
+for (const file of leftovers) rmSync(file);
+for (const dir of generatedRoots) if (existsSync(dir)) removeEmptyFolders(dir);
+function removeEmptyFolders(dir) {
+  for (const item of readdirSync(dir, { withFileTypes: true })) if (item.isDirectory()) removeEmptyFolders(path.join(dir, item.name));
+  if (dir !== apiRoot && !readdirSync(dir).length && !generatedRoots.includes(dir)) rmSync(dir, { recursive: true });
+}
+console.log(`${entries.length} entries, ${categories.length} categories, and ${outputs.size} API documents ${check ? "checked" : "written"}${leftovers.length ? `; ${leftovers.length} leftover documents removed` : ""}.`);
