@@ -1,0 +1,40 @@
+name: run notebooks
+
+# Every notebook entry must run: every cell, with its pinned inputs and its
+# default parameters, on the newest BioLang release. Pull requests run the
+# entries they touch; the weekly run catches notebooks a new release breaks.
+on:
+  pull_request:
+    paths: ["entries/**"]
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Install BioLang
+        run: |
+          mkdir -p "$HOME/bin"
+          curl -fsSL https://biolang.dev/install.sh | BIOLANG_INSTALL_DIR="$HOME/bin" sh
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+      - name: Run the notebook entries this pull request changes
+        if: github.event_name == 'pull_request'
+        run: |
+          changed=$(git diff --name-only --diff-filter=AM "origin/${{ github.base_ref }}...HEAD" -- 'entries/**/*.json')
+          if [ -z "$changed" ]; then echo "no entries changed"; exit 0; fi
+          node scripts/run-notebooks.mjs $changed
+      - name: Run every notebook entry
+        if: github.event_name != 'pull_request'
+        run: node scripts/run-notebooks.mjs

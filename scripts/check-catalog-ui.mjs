@@ -10,6 +10,7 @@ const required = [
   'target="biolang-studio"', "different lessons open as notebook tabs", "entry.series?.title",
   "entry.discoverability", "Problems this helps solve", "entry.discoverability.methods", "entry.discoverability.plots",
   "Checksum pinned", "Publisher verified", "kind-${entry.kind}",
+  "['notebook','Notebooks']", "notebookSection(entry)", "bl notebook get",
 ];
 for (const marker of required) {
   if (!html.includes(marker)) throw new Error(`registry catalogue is missing ${marker}`);

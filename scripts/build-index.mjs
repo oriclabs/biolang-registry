@@ -6,7 +6,9 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const entriesRoot = path.join(root, "entries");
 const apiRoot = path.join(root, "registry", "v1");
-const allowedKinds = new Set(["lesson", "package", "workflow", "tool", "dataset", "provider"]);
+const allowedKinds = new Set(["lesson", "notebook", "package", "workflow", "tool", "dataset", "provider"]);
+const notebookFormats = new Set(["bln", "ipynb", "qmd", "rmd"]);
+const notebookLanguages = new Set(["biolang", "python", "r", "javascript", "typescript", "dotnet", "go", "dart", "c", "sh"]);
 const allowedStatuses = new Set(["preview", "stable", "deprecated", "withdrawn"]);
 const allowedRuntimes = new Set(["browser", "desktop", "somer", "cli", "sdk"]);
 const sdkNames = new Set(["python", "r", "javascript", "dotnet", "go", "dart", "react-native"]);
@@ -97,6 +99,26 @@ function validate(entry, file) {
       fail(file, "invalid package fields");
     }
   }
+  if (entry.kind === "notebook" || entry.notebook !== undefined) {
+    const info = entry.notebook;
+    const identifier = value => /^[A-Za-z_][A-Za-z0-9_]*$/.test(value ?? "");
+    const date = value => /^\d{4}-\d{2}-\d{2}$/.test(value ?? "");
+    if (entry.kind !== "notebook" || !info || !notebookFormats.has(info.format) ||
+        !uniqueStrings(info.languages) || !info.languages.length || info.languages.some(name => !notebookLanguages.has(name)) ||
+        !Number.isSafeInteger(info.bytes) || info.bytes < 1 ||
+        !Array.isArray(info.inputs) || info.inputs.some(input => !identifier(input?.name) || !/^https:\/\//.test(input.url ?? "") ||
+          !/^[a-f0-9]{64}$/.test(input.sha256 ?? "") || !Number.isSafeInteger(input.bytes) || input.bytes < 1) ||
+        new Set(info.inputs.map(input => input.name)).size !== info.inputs.length ||
+        !Array.isArray(info.params) || info.params.some(param => !identifier(param?.name)) ||
+        new Set(info.params.map(param => param.name)).size !== info.params.length ||
+        (info.run !== null && (!info.run || !/^\d+\.\d+\.\d+/.test(info.run.biolang ?? "") || !date(info.run.on) ||
+          typeof info.run.seconds !== "number" || info.run.seconds < 0 || !["full", "sample"].includes(info.run.data)))) {
+      fail(file, "invalid notebook fields");
+    }
+    // The manifest is the notebook itself: it must name one exact file, never a branch.
+    if (movingReference.test(entry.manifest)) fail(file, "a notebook's manifest must be pinned to a commit or release, not a branch");
+    if (entry.verified && info.run === null) fail(file, "a verified notebook needs a run record");
+  }
   if (entry.signature !== undefined && (!/^[a-f0-9]{16}$/.test(entry.signature?.keyId ?? "") ||
       !/^[A-Za-z0-9+/]{86}==$/.test(entry.signature?.ed25519 ?? ""))) fail(file, "signature needs a 16-hex keyId and an Ed25519 signature in base64");
   // A manifest this site serves must be here, with the bytes the entry pins.
@@ -113,6 +135,14 @@ function validate(entry, file) {
 
 function render(value) { return `${JSON.stringify(value, null, 2)}\n`; }
 function title(slug) { return slug.split("-").map(word => word.slice(0, 1).toUpperCase() + word.slice(1)).join(" "); }
+
+// `--validate FILE...` checks entries that are not in entries/ (tests use it) and writes nothing.
+const validateAt = process.argv.indexOf("--validate");
+if (validateAt >= 0) {
+  for (const file of process.argv.slice(validateAt + 1)) validate(JSON.parse(readFileSync(file, "utf8")), path.resolve(file));
+  console.log("valid");
+  process.exit(0);
+}
 
 const entries = filesBelow(entriesRoot).map(file => { const entry = JSON.parse(readFileSync(file, "utf8")); validate(entry, file); return entry; });
 entries.sort((a, b) => a.kind.localeCompare(b.kind) || a.id.localeCompare(b.id) || compareVersionsDescending(a.version, b.version));
@@ -143,6 +173,7 @@ const searchDocuments = activeEntries.map(entry => ({
     ...(entry.dataset?.formats ?? []), ...(entry.dataset?.modalities ?? []), ...(entry.dataset?.organisms ?? []),
     entry.provider?.adapter ?? "", entry.provider?.authentication ?? "", ...(entry.provider?.capabilities ?? []),
     entry.series?.id ?? "", entry.series?.title ?? "", entry.series?.chapter ?? "",
+    ...(entry.notebook ? [entry.notebook.format] : []), ...(entry.notebook?.languages ?? []), ...(entry.notebook?.inputs ?? []).map(input => input.title ?? input.name),
     ...(entry.package?.features ?? []), ...(entry.package?.functions ?? []), ...Object.keys(entry.package?.dependencies ?? {})].join(" ").toLowerCase()
 }));
 
@@ -153,6 +184,7 @@ const outputs = new Map([
   [path.join(apiRoot, "datasets.json"), { schema: 1, entries: activeEntries.filter(entry => entry.kind === "dataset") }],
   [path.join(apiRoot, "providers.json"), { schema: 1, entries: activeEntries.filter(entry => entry.kind === "provider") }],
   [path.join(apiRoot, "packages.json"), { schema: 1, entries: activeEntries.filter(entry => entry.kind === "package") }],
+  [path.join(apiRoot, "notebooks.json"), { schema: 1, entries: activeEntries.filter(entry => entry.kind === "notebook" || entry.kind === "lesson") }],
   [path.join(apiRoot, "api.json"), {
     schema: 1,
     endpoints: {
@@ -162,9 +194,11 @@ const outputs = new Map([
       datasets: "datasets.json",
       providers: "providers.json",
       packages: "packages.json",
+      notebooks: "notebooks.json",
       packageManifest: "manifests/packages/{name}-{version}.json",
       entry: "entries/{kind}/{publisher}/{name}/{version}.json",
-      category: "categories/{category}.json"
+      category: "categories/{category}.json",
+      open: "https://notebook.biolang.dev/{publisher}/{name}@{version}"
     }
   }]
 ]);
