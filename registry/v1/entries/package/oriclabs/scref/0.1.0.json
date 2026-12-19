@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/scref",
+  "name": "scref",
+  "title": "Reference single-cell methods",
+  "summary": "Reference single-cell methods (scanpy/scvi-tools/leidenalg) run reproducibly in containers",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/scref-0.1.0.json",
+  "manifestSha256": "d2e54dd105dfe68e309ba050338061604a9bbc946f68b734e178e73931653c3e",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "single-cell",
+    "reproducibility"
+  ],
+  "tags": [
+    "scrna-seq",
+    "scanpy",
+    "scvi",
+    "leiden",
+    "container",
+    "reproducible"
+  ],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/scref",
+  "licence": "MIT",
+  "validation": "1 test in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Run scanpy, scvi-tools and leidenalg in containers for exact reference results",
+      "Leiden clustering as scanpy does it",
+      "scVI latent spaces and SOLO doublets",
+      "Checks for a container runtime and pulls images ahead"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "available",
+      "leidenalg_cluster",
+      "pull",
+      "scvi_latent",
+      "solo_doublets"
+    ],
+    "documented": 5,
+    "tests": {
+      "files": 1,
+      "functions": 1,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

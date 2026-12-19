@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/llm",
+  "version": "1.10.0",
+  "title": "Large language models",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/llm/README.md",
+      "bytes": 1442,
+      "sha256": "275e4a06992a1085795d003335122eb744eb3d094a332c3ba1225f1bbcf25b2c"
+    },
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/llm/biolang.toml",
+      "bytes": 1130,
+      "sha256": "841624206f117c1b2db0226336a9d81ac3221d48a82961f16ce444d20033a3a8"
+    },
+    {
+      "path": "src/core.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/llm/src/core.bl",
+      "bytes": 7469,
+      "sha256": "444f2dbda7bf386bdb0644fbb9e8823a64918837798014a15c239fca6d219e9b"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/llm/src/mod.bl",
+      "bytes": 1551,
+      "sha256": "1356a00c1d55c9f609eddb1302c76f66678b3fcee3b935e69c71882a66d84190"
+    },
+    {
+      "path": "src/prompts.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/llm/src/prompts.bl",
+      "bytes": 1823,
+      "sha256": "40a96c1048c6204881eab9a3ae4d49cb54699c02d9a50cd828b021cdb35ef8e6"
+    }
+  ],
+  "package": {
+    "description": "Ask a large language model (Anthropic, OpenAI, Ollama or any OpenAI-compatible server) from BioLang",
+    "features": [
+      "Ask Anthropic, OpenAI, Ollama or any OpenAI-compatible server",
+      "Attach records, lists and tables as context",
+      "Have the model write BioLang code",
+      "Shows which model setup was found"
+    ],
+    "keywords": [
+      "llm",
+      "chat",
+      "anthropic",
+      "openai",
+      "ollama"
+    ],
+    "biolang": ">=1.10.0, <2.0.0",
+    "capabilities": [
+      "net-read",
+      "net-write",
+      "env"
+    ],
+    "dependencies": {},
+    "bundled": true,
+    "entry": "src/mod.bl",
+    "readme": "README.md",
+    "sdk": {
+      "typedMethods": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "plainNames": true,
+      "dynamicUse": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "registerPackage": []
+    },
+    "tests": {
+      "files": 0,
+      "functions": 0,
+      "passedOn": []
+    },
+    "exports": [
+      {
+        "name": "chat",
+        "signature": "chat(message, context = nil) -> Str",
+        "summary": "Sends a message, with an optional context value appended (records, lists and tables are formatted as text), to the LLM chosen from environment variables (Anthropic, OpenAI, Ollama or OpenAI-compatible) and returns its reply.",
+        "returns": "Str"
+      },
+      {
+        "name": "chat_code",
+        "signature": "chat_code(description, context = nil) -> Str",
+        "summary": "Asks the configured LLM to write BioLang code for a description, with optional context, and returns only the generated code as a Str.",
+        "returns": "Str"
+      },
+      {
+        "name": "llm_models",
+        "signature": "llm_models() -> Record",
+        "summary": "Returns the LLM setup detected from environment variables: configured, provider, model, base_url and the env_vars that select one; provider and model are nil and base_url absent when none is set.",
+        "returns": "Record"
+      }
+    ]
+  }
+}

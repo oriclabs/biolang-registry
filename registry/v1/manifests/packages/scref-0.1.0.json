@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/scref",
+  "version": "0.1.0",
+  "title": "Reference single-cell methods",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/scref/biolang.toml",
+      "bytes": 903,
+      "sha256": "4c093d093c51e65713065485d1531277860ef7eae14c0f08f673f664689dc5ee"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/scref/src/mod.bl",
+      "bytes": 5397,
+      "sha256": "c9a9e69f930337321b3ed68d24a166ec1a219e37ab384ce7936deadd84c2d011"
+    }
+  ],
+  "package": {
+    "description": "Reference single-cell methods (scanpy/scvi-tools/leidenalg) run reproducibly in containers",
+    "features": [
+      "Run scanpy, scvi-tools and leidenalg in containers for exact reference results",
+      "Leiden clustering as scanpy does it",
+      "scVI latent spaces and SOLO doublets",
+      "Checks for a container runtime and pulls images ahead"
+    ],
+    "keywords": [
+      "scrna-seq",
+      "scanpy",
+      "scvi",
+      "leiden",
+      "container",
+      "reproducible"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 1,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "available",
+        "signature": "available() -> Record{runtime, image_dir}",
+        "summary": "Report the detected container runtime (runtime is Nil if none).",
+        "returns": "Record{runtime, image_dir}"
+      },
+      {
+        "name": "leidenalg_cluster",
+        "signature": "leidenalg_cluster(obj, resolution = 1.0, n_neighbors = 15, image = SCANPY_IMAGE) -> Record",
+        "summary": "Reproduce Scanpy's `sc.tl.leiden` (leidenalg) exactly. Runs PCA → neighbors → leiden in the container and returns obj with obj.clusters (List<Int>).",
+        "returns": "Record"
+      },
+      {
+        "name": "pull",
+        "signature": "pull(image) -> Record",
+        "summary": "Pre-pull an image so the first analysis call doesn't wait on a download.",
+        "returns": "Record"
+      },
+      {
+        "name": "scvi_latent",
+        "signature": "scvi_latent(obj, n_latent = 10, image = SCVI_IMAGE) -> Record",
+        "summary": "Train scVI in the container and return obj with obj.scvi_latent (List<List<Float>>, cells × n_latent) — the integrated latent space the tutorial builds neighbors/clustering on.",
+        "returns": "Record"
+      },
+      {
+        "name": "solo_doublets",
+        "signature": "solo_doublets(obj, image = SCVI_IMAGE) -> Record",
+        "summary": "Reproduce the tutorial's SOLO (scVI) doublet detection. Returns obj with obj.is_doublet (List<Bool>).",
+        "returns": "Record"
+      }
+    ]
+  }
+}

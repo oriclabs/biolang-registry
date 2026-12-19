@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/variants",
+  "version": "0.1.0",
+  "title": "VCF variants",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/variants/biolang.toml",
+      "bytes": 511,
+      "sha256": "136b05e9a18392cf9d2587acb7e2003dbf4164b15db93f9eb5c0911644f696f5"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/variants/src/mod.bl",
+      "bytes": 1751,
+      "sha256": "1fd67cf7b7e5053174d4fc1b4de38407904bc725776fc43ce95edb3f36348bac"
+    },
+    {
+      "path": "src/parse.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/variants/src/parse.bl",
+      "bytes": 1315,
+      "sha256": "371032cdc489ab24b462c83bb726609c759199a12cde1b518a55aaab550df90e"
+    },
+    {
+      "path": "src/stats.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/variants/src/stats.bl",
+      "bytes": 2722,
+      "sha256": "d939befdf81a376acaf191f72a0422fa843930b6df29140d60316f1cdcb4b135"
+    }
+  ],
+  "package": {
+    "description": "VCF variant analysis: parsing, filtering, annotation, Ti/Tv ratio, allele frequencies",
+    "features": [
+      "Read VCF files, filtered by quality and PASS",
+      "SNPs, indels, regions and chromosomes",
+      "Common and rare variants by allele frequency",
+      "Ti/Tv ratio, allele frequency spectrum and QC report"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 11,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "afs",
+        "signature": "afs(table, field=\"AF\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "by_chrom",
+        "signature": "by_chrom(table, chrom)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "common",
+        "signature": "common(table, min_af=0.05)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "filter",
+        "signature": "filter(table, min_qual=0.0, require_pass=false)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "in_region",
+        "signature": "in_region(table, chrom, start, stop)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "indels_only",
+        "signature": "indels_only(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "info_value",
+        "signature": "info_value(info, field=\"AF\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load",
+        "signature": "load(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load_filtered",
+        "signature": "load_filtered(path, min_qual=20.0, require_pass=true)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "qc_report",
+        "signature": "qc_report(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "rare",
+        "signature": "rare(table, max_af=0.01)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "snps_only",
+        "signature": "snps_only(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "summary",
+        "signature": "summary(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "titv",
+        "signature": "titv(table)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

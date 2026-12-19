@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/structure",
+  "version": "0.1.0",
+  "title": "Protein structure",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/structure/biolang.toml",
+      "bytes": 634,
+      "sha256": "21741542663a777316601c5f857ce981913c5e8e92c6b5f8fc726dc0c4a74a69"
+    },
+    {
+      "path": "src/analysis.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/structure/src/analysis.bl",
+      "bytes": 2518,
+      "sha256": "c62ead5d7ecd4e1e7b353a8a2234e1763890d4ed85bd999a365c67a57af37d79"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/structure/src/mod.bl",
+      "bytes": 1552,
+      "sha256": "9ea0b3d1ff53f934f505106abee1e5f2dc12e0c5ece8102a23c3bd5da3fdc050"
+    },
+    {
+      "path": "src/pdb.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/structure/src/pdb.bl",
+      "bytes": 1392,
+      "sha256": "085de10439bab36ce2216a36f303c2f7bf6582604a1a8a9c74ede41ac367e3e2"
+    }
+  ],
+  "package": {
+    "description": "Protein structure analysis: PDB and mmCIF files, RMSD and superposition, contact maps, secondary structure, torsion angles, solvent-accessible surface, AlphaFold confidence",
+    "features": [
+      "Read PDB and mmCIF files",
+      "Chains, residues, backbone and C-alpha atoms",
+      "RMSD and superposition",
+      "Contact maps, torsions and Ramachandran data",
+      "Secondary structure, surface and AlphaFold confidence"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 17,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "backbone",
+        "signature": "backbone(pdb_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ca_atoms",
+        "signature": "ca_atoms(pdb_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "chain",
+        "signature": "chain(pdb_table, id)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "confidence",
+        "signature": "confidence(pdb_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "contacts",
+        "signature": "contacts(pdb_table, dist=8.0)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "coords",
+        "signature": "coords(atoms)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load",
+        "signature": "load(path, options={})",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ramachandran",
+        "signature": "ramachandran(pdb_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "residues",
+        "signature": "residues(pdb_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "rmsd",
+        "signature": "rmsd(pdb_a, pdb_b)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ss",
+        "signature": "ss(pdb_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ss_composition",
+        "signature": "ss_composition(pdb_table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "superposed",
+        "signature": "superposed(mobile, target)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "surface",
+        "signature": "surface(pdb_table, options={})",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "torsions",
+        "signature": "torsions(pdb_table)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

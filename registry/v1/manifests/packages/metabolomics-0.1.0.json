@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/metabolomics",
+  "version": "0.1.0",
+  "title": "LC-MS metabolomics",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/metabolomics/biolang.toml",
+      "bytes": 568,
+      "sha256": "0de17b0d32b7a968bf38810c20ab95479e7ad72a2191d814750f9488e3b3e8a5"
+    },
+    {
+      "path": "src/features.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/metabolomics/src/features.bl",
+      "bytes": 1688,
+      "sha256": "fbaaa95c51394e7346d72b3d8f069212f9510049c371cac72ed353e7b3954ff9"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/metabolomics/src/mod.bl",
+      "bytes": 2174,
+      "sha256": "51b05cef12212fdb19dc2e1c1d1b7451fa21dbc4f23266356414abe6aa160672"
+    }
+  ],
+  "package": {
+    "description": "LC-MS metabolomics: m/z matching, isotope correction, feature grouping, pathway enrichment",
+    "features": [
+      "Match m/z values to a database within ppm",
+      "Group features by m/z and retention time",
+      "Natural isotope correction",
+      "Normalise, log-transform and test pathway enrichment"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 9,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "enrich",
+        "signature": "enrich(metabolites, pathway_db)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "group",
+        "signature": "group(table, mz_ppm=5.0, rt_tol=0.1)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "isotopes",
+        "signature": "isotopes(intensities, n_carbons)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "log_transform",
+        "signature": "log_transform(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "match_mz",
+        "signature": "match_mz(mz, db, ppm=5.0)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normalize",
+        "signature": "normalize(table, method=\"median\")",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

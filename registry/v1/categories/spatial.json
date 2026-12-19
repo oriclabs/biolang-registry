@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "spatial",
+    "title": "Spatial",
+    "count": 1,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/spatial",
+      "name": "spatial",
+      "title": "Spatial transcriptomics",
+      "summary": "Spatial transcriptomics analysis: spatially variable genes, neighborhood enrichment, ligand-receptor overlay",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/spatial-0.1.0.json",
+      "manifestSha256": "f5809ab8614d082e3f752144d11de62a991be4cf0b6d4213cc0ef3d6276e7b7e",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "spatial",
+        "transcriptomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/spatial",
+      "licence": "MIT",
+      "validation": "9 tests in 2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Attach spot or cell coordinates",
+          "Spatial neighbour graphs",
+          "Spatially variable genes",
+          "Niche enrichment between clusters"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "singlecell": "*",
+          "cellchat": "*"
+        },
+        "functions": [
+          "get_coords",
+          "load_coords",
+          "neighbors",
+          "niche_enrichment",
+          "set_coords",
+          "top_neighbors_of",
+          "top_svg",
+          "variable_genes"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 2,
+          "functions": 9,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

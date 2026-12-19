@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/structure",
+  "name": "structure",
+  "title": "Protein structure",
+  "summary": "Protein structure analysis: PDB and mmCIF files, RMSD and superposition, contact maps, secondary structure, torsion angles, solvent-accessible surface, AlphaFold confidence",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/structure-0.1.0.json",
+  "manifestSha256": "98c32b07e5fd700ab81737ff6332505c2ed55e0d7cc7471449cf7c59e98c755d",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "structural-biology",
+    "proteomics"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/structure",
+  "licence": "MIT",
+  "validation": "17 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Read PDB and mmCIF files",
+      "Chains, residues, backbone and C-alpha atoms",
+      "RMSD and superposition",
+      "Contact maps, torsions and Ramachandran data",
+      "Secondary structure, surface and AlphaFold confidence"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "backbone",
+      "ca_atoms",
+      "chain",
+      "confidence",
+      "contacts",
+      "coords",
+      "load",
+      "ramachandran",
+      "residues",
+      "rmsd",
+      "ss",
+      "ss_composition",
+      "superposed",
+      "surface",
+      "torsions"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 17,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

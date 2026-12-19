@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/phylo",
+  "name": "phylo",
+  "title": "Phylogenetics",
+  "summary": "Phylogenetics: Newick tree parsing, pairwise distances, UPGMA tree building",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/phylo-0.1.0.json",
+  "manifestSha256": "357389c91ee1a1a9572d9925273684164732bcb19d5cff5fd9148edc4f76e797",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "phylogenetics",
+    "sequence-analysis"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/phylo",
+  "licence": "MIT",
+  "validation": "18 tests in 2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Read and write Newick and NEXUS trees",
+      "Build trees by neighbour joining and UPGMA",
+      "Reroot, midpoint-root, ladderize, prune and keep tips",
+      "Distances, MRCA, Faith's PD and tree comparison"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "build_nj",
+      "build_upgma",
+      "compare",
+      "distance",
+      "distance_matrix",
+      "faith_pd",
+      "from_nexus",
+      "from_string",
+      "keep_tips",
+      "ladderize",
+      "leaves",
+      "load",
+      "load_nexus",
+      "mean_pairwise_distance",
+      "midpoint_root",
+      "mrca",
+      "n_leaves",
+      "nearest_taxon_distance",
+      "prune",
+      "reroot",
+      "save",
+      "save_nexus"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 2,
+      "functions": 18,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "genetics",
+    "title": "Genetics",
+    "count": 3,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/gwas",
+      "name": "gwas",
+      "title": "GWAS summary statistics",
+      "summary": "GWAS analysis: summary stat loading, Manhattan/QQ plot data, LD clumping, genome-wide significant loci",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/gwas-0.1.0.json",
+      "manifestSha256": "993acce8537677ba8e16ff77778e685658b819d89157e22ece08dcb6819c9fd7",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genetics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/gwas",
+      "licence": "MIT",
+      "validation": "9 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read summary statistics",
+          "Genome-wide significant hits and LD clumping into loci",
+          "Manhattan and QQ plot data",
+          "Genomic inflation (lambda)"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
+        "functions": [
+          "clump",
+          "hits",
+          "lambda",
+          "load",
+          "manhattan",
+          "qq"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 9,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/popgen",
+      "name": "popgen",
+      "title": "Population genetics",
+      "summary": "Population genetics: HWE test, Fst, Tajima's D, LD (r²), allele frequency spectrum, nucleotide diversity",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/popgen-0.1.0.json",
+      "manifestSha256": "b5ff7c835cec13a3faabef652ab7c3f96e8b65034233c71ba9429c003467b662",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genetics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/popgen",
+      "licence": "MIT",
+      "validation": "6 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Hardy-Weinberg tests",
+          "Fst, Tajima's D, Watterson's theta and nucleotide diversity",
+          "Linkage disequilibrium (r²) between sites and as a matrix",
+          "Allele frequency spectrum"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*",
+          "variants": "*"
+        },
+        "functions": [
+          "afs",
+          "fst",
+          "hwe",
+          "ld",
+          "ld_matrix",
+          "pi",
+          "tajima",
+          "watterson_theta"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 6,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/variants",
+      "name": "variants",
+      "title": "VCF variants",
+      "summary": "VCF variant analysis: parsing, filtering, annotation, Ti/Tv ratio, allele frequencies",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/variants-0.1.0.json",
+      "manifestSha256": "85e0bb34ff6063090945786aeb25254fbdd6d8f31e830e0fdbdf7ae821c8927d",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genetics",
+        "genomics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/variants",
+      "licence": "MIT",
+      "validation": "11 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read VCF files, filtered by quality and PASS",
+          "SNPs, indels, regions and chromosomes",
+          "Common and rare variants by allele frequency",
+          "Ti/Tv ratio, allele frequency spectrum and QC report"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "afs",
+          "by_chrom",
+          "common",
+          "filter",
+          "in_region",
+          "indels_only",
+          "info_value",
+          "load",
+          "load_filtered",
+          "qc_report",
+          "rare",
+          "snps_only",
+          "summary",
+          "titv"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 11,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

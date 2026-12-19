@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/deconvolution",
+  "version": "0.1.0",
+  "title": "Bulk RNA-seq deconvolution",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/deconvolution/biolang.toml",
+      "bytes": 587,
+      "sha256": "b283be08139a0d3125f2ff87bbdd933b924df62dfa4bdc023f91debfac0d3243"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/deconvolution/src/mod.bl",
+      "bytes": 7476,
+      "sha256": "d6d1db91741a61585b4d532335abeb87ba443b5c2c79710b6564c4dc358c8a31"
+    }
+  ],
+  "package": {
+    "description": "Bulk RNA-seq cell type deconvolution: NNLS, marker scoring, purity estimation",
+    "features": [
+      "Cell type fractions per sample by non-negative least squares",
+      "Marker-based scoring when there is no reference",
+      "Tumour purity from the fractions",
+      "Correlation between cell types across samples"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "rnaseq": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 8,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "correlation",
+        "signature": "correlation(fractions) -> Table",
+        "summary": "Pearson correlation between cell types across samples, from a run() result.",
+        "returns": "Table"
+      },
+      {
+        "name": "markers",
+        "signature": "markers(bulk, marker_map) -> Table",
+        "summary": "Marker-based scoring without a reference. bulk needs a \"gene\" column; marker_map is {cell_type: [gene names]}. Returns one row per cell type: cell_type, n_markers (how many of its markers were found), then for each sample the mean expression of those markers. Scores are in the units of bulk; they rank samples for one cell type and are not fractions.",
+        "returns": "Table"
+      },
+      {
+        "name": "nnls",
+        "signature": "nnls(mixture, reference) -> List<Float>",
+        "summary": "Fractions (summing to 1) of each reference cell type in one mixture: a list with one value per gene, in the reference's row order.",
+        "returns": "List<Float>"
+      },
+      {
+        "name": "purity",
+        "signature": "purity(fractions, tumor_col) -> List<Float>",
+        "summary": "The fraction of the cell type named tumor_col in each sample, in the order of the sample columns of a run() result.",
+        "returns": "List<Float>"
+      },
+      {
+        "name": "run",
+        "signature": "run(bulk, reference) -> Table",
+        "summary": "One row per cell type: cell_type, then one column of fractions per sample.",
+        "returns": "Table"
+      }
+    ]
+  }
+}

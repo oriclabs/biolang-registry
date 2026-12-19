@@ -1,0 +1,2 @@
+# Manifests are checked by sha256, so every file keeps LF line endings on every computer.
+* text=auto eol=lf

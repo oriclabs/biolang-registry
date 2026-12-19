@@ -3,7 +3,7 @@
   "category": {
     "id": "statistics",
     "title": "Statistics",
-    "count": 9,
+    "count": 21,
     "kinds": [
       "dataset",
       "lesson",
@@ -924,6 +924,806 @@
     {
       "schema": 1,
       "kind": "package",
+      "id": "oriclabs/crispr",
+      "name": "crispr",
+      "title": "CRISPR screens",
+      "summary": "CRISPR screen analysis: guide counting, MAGeCK scoring, gene essentiality, QC",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/crispr-0.1.0.json",
+      "manifestSha256": "3175e198997d492421b17933af975706cb3a2dfd790a3acea5fde9b823ce5490",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "functional-genomics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/crispr",
+      "licence": "MIT",
+      "validation": "8 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read guide count tables and check their quality",
+          "Log fold changes and MAGeCK-style gene scores",
+          "Top hits and essential genes",
+          "Guide GC content"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "essential",
+          "guide_gc",
+          "hits",
+          "lfc",
+          "load",
+          "qc",
+          "score"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 8,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/differential",
+      "name": "differential",
+      "title": "Differential expression",
+      "summary": "Differential expression analysis for RNA-seq and single-cell data",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/differential-0.1.0.json",
+      "manifestSha256": "6dcc694f80651a8934ec8d47bbb10cdfa5eeebfe62ec90a70b8798b1a0a79828",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "transcriptomics",
+        "statistics"
+      ],
+      "tags": [
+        "rnaseq",
+        "differential",
+        "deseq",
+        "wilcoxon"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential",
+      "licence": "MIT",
+      "validation": "17 tests in 3 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "DESeq2-style size factors and normalisation",
+          "Count models from a design formula and contrast (rnaseq_de), and moderated tests for log data like limma",
+          "Welch and Wald-style tests per gene",
+          "Single-cell markers: Wilcoxon tests, AUROC, pseudo-bulk"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "auroc",
+          "de_moderated",
+          "de_wald",
+          "de_welch",
+          "de_wilcoxon",
+          "deseq2_norm",
+          "digamma",
+          "marker_genes",
+          "moderated_de",
+          "pseudo_bulk",
+          "pseudobulk_de",
+          "rnaseq_de",
+          "size_factors",
+          "trigamma",
+          "trigamma_inverse"
+        ],
+        "documented": 12,
+        "tests": {
+          "files": 3,
+          "functions": 17,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/drug",
+      "name": "drug",
+      "title": "Drug response and synergy",
+      "summary": "Drug response analysis: IC50 fitting (4PL), Bliss/Loewe synergy, AUC, dose-response curves",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/drug-0.1.0.json",
+      "manifestSha256": "ba65202e1e3531565f6b426b287e3520115773dd8edaaaaea0c19b6f91942e4a",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "pharmacology",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/drug",
+      "licence": "MIT",
+      "validation": "7 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Fit four-parameter dose-response curves for IC50",
+          "Area under the curve",
+          "Bliss and Loewe synergy",
+          "Rank compounds by potency"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "auc",
+          "bliss",
+          "curve",
+          "fit",
+          "loewe",
+          "rank"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 7,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/gwas",
+      "name": "gwas",
+      "title": "GWAS summary statistics",
+      "summary": "GWAS analysis: summary stat loading, Manhattan/QQ plot data, LD clumping, genome-wide significant loci",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/gwas-0.1.0.json",
+      "manifestSha256": "993acce8537677ba8e16ff77778e685658b819d89157e22ece08dcb6819c9fd7",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genetics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/gwas",
+      "licence": "MIT",
+      "validation": "9 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read summary statistics",
+          "Genome-wide significant hits and LD clumping into loci",
+          "Manhattan and QQ plot data",
+          "Genomic inflation (lambda)"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
+        "functions": [
+          "clump",
+          "hits",
+          "lambda",
+          "load",
+          "manhattan",
+          "qq"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 9,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/methylation",
+      "name": "methylation",
+      "title": "DNA methylation",
+      "summary": "DNA methylation: beta/M-value conversion, DMR calling, CpG density, epigenetic clocks",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/methylation-0.1.0.json",
+      "manifestSha256": "2a1d43b17c4f41bd2839ee78c778c55833ed6b37973a2edc7dfd05b4772e7d4d",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "epigenomics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/methylation",
+      "licence": "MIT",
+      "validation": "4 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Convert between beta and M-values",
+          "Differential CpGs and DMR calling",
+          "CpG density",
+          "Epigenetic clock ages from coefficients"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
+        "functions": [
+          "clock_age",
+          "density",
+          "diff_cpgs",
+          "find_dmrs",
+          "significant_cpgs",
+          "to_beta",
+          "to_mvalue"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 4,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/pathway",
+      "name": "pathway",
+      "title": "Pathway enrichment",
+      "summary": "Gene set enrichment analysis and over-representation using GO, KEGG, and Reactome",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/pathway-0.1.0.json",
+      "manifestSha256": "15ec8e5788836e2982402114445c7fe87eb92e6f29f465955ce292a06d0b5ce8",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "pathways",
+        "statistics"
+      ],
+      "tags": [
+        "gsea",
+        "ora",
+        "pathway",
+        "enrichment",
+        "go",
+        "kegg"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/pathway",
+      "licence": "MIT",
+      "validation": "5 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Over-representation analysis with FDR",
+          "Preranked GSEA with leading-edge genes",
+          "Top pathways and text-mode plots"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "bubble_plot",
+          "fdr_filter",
+          "gsea_preranked",
+          "leading_edge",
+          "ora",
+          "plot_enrichment",
+          "top_pathways"
+        ],
+        "documented": 7,
+        "tests": {
+          "files": 1,
+          "functions": 5,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/popgen",
+      "name": "popgen",
+      "title": "Population genetics",
+      "summary": "Population genetics: HWE test, Fst, Tajima's D, LD (r²), allele frequency spectrum, nucleotide diversity",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/popgen-0.1.0.json",
+      "manifestSha256": "b5ff7c835cec13a3faabef652ab7c3f96e8b65034233c71ba9429c003467b662",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "genetics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/popgen",
+      "licence": "MIT",
+      "validation": "6 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Hardy-Weinberg tests",
+          "Fst, Tajima's D, Watterson's theta and nucleotide diversity",
+          "Linkage disequilibrium (r²) between sites and as a matrix",
+          "Allele frequency spectrum"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*",
+          "variants": "*"
+        },
+        "functions": [
+          "afs",
+          "fst",
+          "hwe",
+          "ld",
+          "ld_matrix",
+          "pi",
+          "tajima",
+          "watterson_theta"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 6,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/proteomics",
+      "name": "proteomics",
+      "title": "Mass spectrometry proteomics",
+      "summary": "Mass spectrometry proteomics: MaxQuant loading, normalization, imputation, differential abundance",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/proteomics-0.1.0.json",
+      "manifestSha256": "a478a9396c0360152d81eaea6e6c839bc398f2458aa2765bb0035faad029500c",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "proteomics",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/proteomics",
+      "licence": "MIT",
+      "validation": "14 tests in 2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read MaxQuant output",
+          "Log2 transform, quantile normalisation, imputation",
+          "Differential abundance with t-tests and volcano data",
+          "A full pipeline in one call"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "statistics": "*"
+        },
+        "functions": [
+          "full_pipeline",
+          "impute",
+          "intensities",
+          "load",
+          "log2_transform",
+          "preprocess",
+          "quantile_normalize",
+          "significant",
+          "ttest",
+          "volcano"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 2,
+          "functions": 14,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/qpcr",
+      "name": "qpcr",
+      "title": "RT-qPCR",
+      "summary": "RT-qPCR analysis: delta-delta Ct, efficiency, reference gene normalization, geNorm stability",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/qpcr-0.1.0.json",
+      "manifestSha256": "bd2647f7cd2509e9feca59afcaf66e75df36c13fb902754f1cccceebfc9fdbad",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "molecular-biology",
+        "statistics"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/qpcr",
+      "licence": "MIT",
+      "validation": "12 tests in 2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "ΔCt and ΔΔCt relative expression",
+          "Amplification efficiency from a dilution series",
+          "Normalise to reference genes",
+          "geNorm stability to choose the best reference"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "best_reference",
+          "dct",
+          "ddct",
+          "efficiency",
+          "normalize",
+          "stability"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 2,
+          "functions": 12,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/rstats",
+      "name": "rstats",
+      "title": "R-style statistics names",
+      "summary": "Optional R-style statistical names backed by independently implemented BioLang methods",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/rstats-0.1.0.json",
+      "manifestSha256": "40f41886b87bf50ed20d9d2b1cb3fcb41a2e92231cb2aef2bb3d5aff0e65bd17",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "statistics",
+        "teaching"
+      ],
+      "tags": [
+        "statistics",
+        "r",
+        "compatibility",
+        "biostatistics"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rstats",
+      "licence": "MIT",
+      "validation": "6 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "R names for BioLang's tests: t_test, wilcox_test, chisq_test, fisher_test, cor_test",
+          "ANOVA, Kruskal-Wallis, Tukey and Breslow-Day",
+          "lm_fit, survfit and p-value adjustment"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "adjust_p",
+          "aov",
+          "breslow_day",
+          "chisq_goodness",
+          "chisq_test",
+          "cor_test",
+          "fisher_test",
+          "kruskal_test",
+          "lm_fit",
+          "oneway_test",
+          "survfit",
+          "t_test",
+          "tukey_test",
+          "wilcox_test"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 6,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
       "id": "oriclabs/statdata",
       "name": "statdata",
       "title": "Statistics teaching datasets",
@@ -959,6 +1759,237 @@
       "sourceRepository": "https://github.com/oriclabs/biolang-statistics",
       "licence": "MIT code; source-specific data terms",
       "validation": "295 quantities cross-checked with R; generated examples and figures checked for drift"
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/statistics",
+      "name": "statistics",
+      "title": "Explainable statistics",
+      "summary": "Explainable exploratory statistics, visual guidance, tests, resampling, and multiple-testing correction",
+      "publisher": "oriclabs",
+      "version": "0.2.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/statistics-0.2.0.json",
+      "manifestSha256": "e1e51f4bc1f6b44d13f4b0227db981262760799d264217d7c059166b74a110af",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "statistics",
+        "teaching"
+      ],
+      "tags": [
+        "statistics",
+        "biostatistics",
+        "exploration",
+        "visualization"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics",
+      "licence": "MIT",
+      "validation": "49 tests in 4 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Explore data: profiles, missingness, distribution shape, ASCII and SVG plots",
+          "Compare groups and relationships, with a test chosen and explained",
+          "Diagnostics for linear, logistic, Cox and mixed models",
+          "Bayesian proportions and rates; meta-analysis summaries",
+          "Bootstrap, permutation tests, Bonferroni and Benjamini-Hochberg",
+          "Explanations of each result for learning"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "associations",
+          "bayes_compare_proportions",
+          "bayes_proportion",
+          "bayes_rate",
+          "bh",
+          "bonferroni",
+          "bootstrap",
+          "categorical",
+          "categorical_plot",
+          "chi2",
+          "cluster_diagnostics",
+          "compare",
+          "compare_groups",
+          "compare_many",
+          "count_association",
+          "cox_diagnostics",
+          "decision_map",
+          "design_check",
+          "distribution_ascii",
+          "distribution_clues",
+          "distribution_plot",
+          "dose_response",
+          "explain",
+          "explain_task",
+          "explore",
+          "facet_plot",
+          "fisher",
+          "glm_diagnostics",
+          "group_plot",
+          "guide",
+          "inflation",
+          "kappa",
+          "limits_of_agreement",
+          "linear_diagnostic_plot",
+          "linear_diagnostics",
+          "mean_ci",
+          "means",
+          "meta_summary",
+          "missingness",
+          "missingness_plot",
+          "multiple_linear_diagnostics",
+          "normal_diagram",
+          "normal_qq_plot",
+          "normalization_guide",
+          "numeric_relationship",
+          "omics_profile",
+          "overview_ascii",
+          "paired_change",
+          "pearson",
+          "permtest",
+          "prediction_interval",
+          "preprocessing",
+          "preview_transform",
+          "profile",
+          "proportion_ci",
+          "random_intercept_model",
+          "relationship",
+          "relationship_plot",
+          "report",
+          "risk_comparison",
+          "robust_linear_diagnostics",
+          "scan",
+          "shape",
+          "show",
+          "significant",
+          "stratified_association",
+          "survival_summary",
+          "task_catalog",
+          "time_series_diagnostics",
+          "uncertainty",
+          "visualize",
+          "weighted_summary"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 4,
+          "functions": 49,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/survival",
+      "name": "survival",
+      "title": "Survival analysis",
+      "summary": "Kaplan-Meier survival curves and Cox proportional hazards models",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/survival-0.1.0.json",
+      "manifestSha256": "c7649ac0bb5310ffd8e3bceef1e31d5db0ab70caf3db3debd3c072bbff95c6d4",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "clinical",
+        "statistics"
+      ],
+      "tags": [
+        "survival",
+        "kaplan-meier",
+        "cox",
+        "clinical"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/survival",
+      "licence": "MIT",
+      "validation": "7 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Kaplan-Meier curves with confidence intervals, overall and by group",
+          "Log-rank tests, median and restricted mean survival",
+          "Cox proportional hazards, one covariate or many, with hazard ratio tables",
+          "Harrell's C-index"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "c_index",
+          "cox",
+          "cox_univariate",
+          "hazard_ratio_table",
+          "km",
+          "km_by_group",
+          "km_compare",
+          "median_survival",
+          "restricted_mean"
+        ],
+        "documented": 9,
+        "tests": {
+          "files": 1,
+          "functions": 7,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
     }
   ]
 }

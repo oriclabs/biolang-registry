@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "category": {
+    "id": "integration",
+    "title": "Integration",
+    "count": 1,
+    "kinds": [
+      "package"
+    ]
+  },
+  "entries": [
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/multimodal",
+      "name": "multimodal",
+      "title": "Multimodal single-cell integration",
+      "summary": "Multi-modal single-cell integration: CITE-seq, Multiome, Weighted Nearest Neighbor",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/multimodal-0.1.0.json",
+      "manifestSha256": "4d8460d612cb9913eda700425ad2ba3550660e7d3a51572357f7a87e724a6f90",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "single-cell",
+        "integration"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/multimodal",
+      "licence": "MIT",
+      "validation": "8 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Build a CITE-seq object from RNA and antibody counts",
+          "Normalise antibody (ADT) counts",
+          "Weighted nearest neighbours for RNA+protein and RNA+ATAC",
+          "Cluster on the WNN graph"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "singlecell": "*"
+        },
+        "functions": [
+          "cluster_wnn",
+          "from_citeseq",
+          "get_wnn",
+          "normalize_adt",
+          "wnn",
+          "wnn_rna_atac"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 8,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/singlecell",
+  "version": "0.2.0",
+  "title": "Single-cell RNA-seq",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/README.md",
+      "bytes": 9240,
+      "sha256": "0db580f67e5260b238f2d3311e7f3fc0e2c8d6e192dd8ca03a1b1a9b4bfddf2c"
+    },
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/biolang.toml",
+      "bytes": 1052,
+      "sha256": "02fd14ba9e153d40a3948e663077bf8e969fcecba00ff4eabc79168fe524d714"
+    },
+    {
+      "path": "src/advanced.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/advanced.bl",
+      "bytes": 15191,
+      "sha256": "5a7f8269c82dded6cac339481e434669fa8ee62bae77f4fb7c789eab0d75b48d"
+    },
+    {
+      "path": "src/advanced_plots.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/advanced_plots.bl",
+      "bytes": 28541,
+      "sha256": "58de0ad85d67d0775473f54d4e7db583d75a2694a968b87779703950a3ac7802"
+    },
+    {
+      "path": "src/core.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/core.bl",
+      "bytes": 4820,
+      "sha256": "a3fdc8fe8cb1f75845be5d425acdbb862c6e04f4ed1dc587ca5ef080c4526114"
+    },
+    {
+      "path": "src/integration.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/integration.bl",
+      "bytes": 15818,
+      "sha256": "a6f5e7e068caf79735a6c80139a8f6f3ee7c9218dd107a56199a289568fce37a"
+    },
+    {
+      "path": "src/markers.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/markers.bl",
+      "bytes": 7178,
+      "sha256": "50c9f62cb2f083c95a98ade1dbaf6d2bcb20d573beaea54775cab9735dd6e9b0"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/mod.bl",
+      "bytes": 17531,
+      "sha256": "7f57adb46008038bd66ca9ce7a77dca9413c3d5556c2e1a880a986c8308816a0"
+    },
+    {
+      "path": "src/plots.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/plots.bl",
+      "bytes": 22562,
+      "sha256": "74682e2c230928cffa3b2c9914f4cae0b12e9e42885ff497ad88f9ae680b3bd6"
+    },
+    {
+      "path": "src/preprocess.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/preprocess.bl",
+      "bytes": 17500,
+      "sha256": "5ac8fc1b852c8003730a28ec89b55f8ad11aae3c80dcb8fcf4a58fa37f446a45"
+    },
+    {
+      "path": "src/standard.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/standard.bl",
+      "bytes": 8655,
+      "sha256": "086b525ef43f23bf55ef522a0f215552f1bb872f57802dd4862b4d791861752e"
+    },
+    {
+      "path": "src/trajectory.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/singlecell/src/trajectory.bl",
+      "bytes": 2450,
+      "sha256": "03afbf7e38a16d1af7714c1161e4aea513cec385eb91dd4263c6bd82b390ebc9"
+    }
+  ],
+  "package": {
+    "description": "Single-cell RNA-seq analysis, donor-aware statistics, diagnostics, and publication-ready visualization",
+    "features": [
+      "Read 10x data; QC, cell and gene filters, doublets",
+      "Normalise or SCTransform, variable genes, PCA, UMAP, neighbour graphs",
+      "Leiden and Louvain clustering with stability sweeps",
+      "Markers like Seurat's FindMarkers and FindAllMarkers; Harmony and anchor integration",
+      "Donor-aware pseudobulk DE and composition tests; pseudotime",
+      "Seurat-style plots as SVG: UMAP, feature, violin, dot, heatmaps, QC"
+    ],
+    "keywords": [
+      "scrna-seq",
+      "seurat",
+      "clustering",
+      "pseudotime",
+      "10x"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": "README.md",
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 4,
+      "functions": 0,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "assert_valid",
+        "signature": "assert_valid(obj) -> Record",
+        "summary": "Validate strictly and return obj, suitable for a pipeline boundary.",
+        "returns": "Record"
+      },
+      {
+        "name": "cell_cycle",
+        "signature": "cell_cycle(obj, s_genes, g2m_genes) -> Record",
+        "summary": "Score S-phase and G2M-phase gene sets per cell and assign a phase label.",
+        "returns": "Record"
+      },
+      {
+        "name": "center_batches",
+        "signature": "center_batches(obj, batch_ids) -> Record",
+        "summary": "Correct batch effects in PCA space by centering every batch on the global component means. This is a deterministic baseline for exploratory integration; use Harmony or fastMNN for complex batch structure.",
+        "returns": "Record"
+      },
+      {
+        "name": "cluster",
+        "signature": "cluster(obj, k = 0) -> Record",
+        "summary": "k-means on the same embedding `neighbors` uses. When k is 0 (the default) it is chosen from the cell count: 2 / 5 / 10 / 20 for <=20, <=100, <=400, and larger objects. That is a placeholder, not an estimate — pass k explicitly, or prefer cluster_leiden, which discovers the count from the graph.",
+        "returns": "Record"
+      },
+      {
+        "name": "cluster_diagnostics",
+        "signature": "cluster_diagnostics(obj)",
+        "summary": "Calculate per-cell and mean silhouette coefficients for current clusters.",
+        "returns": null
+      },
+      {
+        "name": "cluster_leiden",
+        "signature": "cluster_leiden(obj, k = 15, resolution = 1.0) -> Record",
+        "summary": "Community-detection clustering with the real Leiden algorithm (local moving + refinement + aggregation) on a symmetric kNN graph of the HVG embedding.",
+        "returns": "Record"
+      },
+      {
+        "name": "cluster_louvain",
+        "signature": "cluster_louvain(obj, k = 20, resolution = 0.8) -> Record",
+        "summary": "Community detection with Louvain — local moving and aggregation, without Leiden's refinement pass. Adds obj.clusters (List<Int>).",
+        "returns": "Record"
+      },
+      {
+        "name": "cluster_stability",
+        "signature": "cluster_stability(obj, resolutions = [0.2, 0.5, 0.8, 1.0, 1.5], k = 15) -> List<Record>",
+        "summary": "Sweep Leiden resolutions and report cluster count, silhouette, and ARI.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "composition_table",
+        "signature": "composition_table(donors, conditions, cell_types) -> List<Record>",
+        "summary": "Calculate cell-type counts and proportions for every donor-condition sample.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "dim_plot",
+        "signature": "dim_plot(obj, groups = nil, title = \"UMAP\", label = false) -> Str (SVG)",
+        "summary": "Seurat/ggplot-familiar plot names and visual defaults.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "do_heatmap",
+        "signature": "do_heatmap(obj, n_per_cluster = 5)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "donor_gene_table",
+        "signature": "donor_gene_table(obj, gene, donors, conditions, cell_types, target_type, condition_a, condition_b, min_cells = 10) -> List<Record>",
+        "summary": "Return paired donor log2-CPM values for one gene and two conditions.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "dot_plot",
+        "signature": "dot_plot(obj, genes, title = \"DotPlot\")",
+        "summary": "dot_plot and do_heatmap use the names familiar from Seurat documentation.",
+        "returns": null
+      },
+      {
+        "name": "doublets",
+        "signature": "doublets(obj, n_sim = 500) -> Record",
+        "summary": "Score each cell for likelihood of being a doublet.",
+        "returns": "Record"
+      },
+      {
+        "name": "expr_dotplot",
+        "signature": "expr_dotplot(obj, genes, title = \"expression dot plot\") -> Str (SVG)",
+        "summary": "Genes x clusters, circle area = fraction of cells expressing, circle colour = average expression standardized across clusters for that gene. These are Seurat DotPlot semantics; the `dotplot` builtin is a sequence dot-matrix and unrelated.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "feature_plot",
+        "signature": "feature_plot(obj, gene, title = nil) -> Str (SVG)",
+        "summary": "Seurat-style FeaturePlot: low expression is light grey and high expression is blue. The cell layer rasterises automatically for large datasets.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "filter_cells",
+        "signature": "filter_cells(obj, min_genes = 200, max_genes = 5000, max_pct_mito = 25.0) -> Record",
+        "summary": "Keep cells with gene counts in [min_genes, max_genes] and mitochondrial fraction ≤ max_pct_mito.",
+        "returns": "Record"
+      },
+      {
+        "name": "filter_genes",
+        "signature": "filter_genes(obj, min_cells = 3) -> Record",
+        "summary": "Keep genes expressed in at least min_cells cells.",
+        "returns": "Record"
+      },
+      {
+        "name": "find_all_markers",
+        "signature": "find_all_markers(obj, min_pct = 0.01, logfc_threshold = 0.1, only_pos = false)",
+        "summary": "One-vs-rest marker tests for every identity class. The native builtin is sparse-aware and receives gene names explicitly so output never depends on positional placeholders.",
+        "returns": null
+      },
+      {
+        "name": "find_integration_anchors",
+        "signature": "find_integration_anchors(obj_a, obj_b, reduction = \"cca\", n_features = 2000, dims = 30, k_anchor = 5, k_score = 30, k_filter = 200, max_features = 200, compatibility = nil) -> AnchorSet",
+        "summary": "Find mutual nearest-neighbour anchors in a shared CCA space (default), or in reciprocal PCA projections with reduction=\"rpca\". The matrices used for matching are log-normalized, VST-selected, and scaled independently.",
+        "returns": "AnchorSet"
+      },
+      {
+        "name": "find_markers",
+        "signature": "find_markers(obj, ident_1, ident_2, min_pct = 0.01, logfc_threshold = 0.1, only_pos = false)",
+        "summary": "Seurat-compatible pairwise marker entry point. The return schema retains the existing BioLang names while applying Seurat 5.5.1's public defaults.",
+        "returns": null
+      },
+      {
+        "name": "flag_doublets",
+        "signature": "flag_doublets(obj, threshold = 0.5) -> Record",
+        "summary": "Mark cells with doublet_score > threshold as doublets.",
+        "returns": "Record"
+      },
+      {
+        "name": "from_matrix",
+        "signature": "from_matrix(matrix, genes, barcodes) -> Record",
+        "summary": "Construct a single-cell object from an existing dense matrix (cells × genes). Accepts either a `matrix(...)` value or a List<List<Float>>.",
+        "returns": "Record"
+      },
+      {
+        "name": "gene_module_score",
+        "signature": "gene_module_score(obj, gene_indices) -> Record",
+        "summary": "Compute the mean expression of a gene module per cell.",
+        "returns": "Record"
+      },
+      {
+        "name": "get_barcodes",
+        "signature": "get_barcodes(obj) -> List<Str>",
+        "summary": null,
+        "returns": "List<Str>"
+      },
+      {
+        "name": "get_clusters",
+        "signature": "get_clusters(obj) -> List<Int>",
+        "summary": "Returns cluster assignment per cell (after cluster step).",
+        "returns": "List<Int>"
+      },
+      {
+        "name": "get_doublet_scores",
+        "signature": "get_doublet_scores(obj) -> List<Float>",
+        "summary": "Returns doublet scores per cell (after doublets step).",
+        "returns": "List<Float>"
+      },
+      {
+        "name": "get_genes",
+        "signature": "get_genes(obj) -> List<Str>",
+        "summary": null,
+        "returns": "List<Str>"
+      },
+      {
+        "name": "get_hvg_genes",
+        "signature": "get_hvg_genes(obj) -> List<Str>",
+        "summary": "Returns highly variable gene names (after variable_genes step).",
+        "returns": "List<Str>"
+      },
+      {
+        "name": "get_matrix",
+        "signature": "get_matrix(obj) -> List<List<Float>>",
+        "summary": "Returns the raw count matrix (cells × genes).",
+        "returns": "List<List<Float>>"
+      },
+      {
+        "name": "get_norm_matrix",
+        "signature": "get_norm_matrix(obj) -> List<List<Float>>",
+        "summary": "Returns the normalized matrix (after normalize or sctransform).",
+        "returns": "List<List<Float>>"
+      },
+      {
+        "name": "get_pseudotime",
+        "signature": "get_pseudotime(obj) -> List<Float>",
+        "summary": "Returns pseudotime per cell (after pseudotime step). -1.0 = unreachable.",
+        "returns": "List<Float>"
+      },
+      {
+        "name": "harmony",
+        "signature": "harmony(obj, batch_ids, theta = nil, n_clusters = nil) -> Record",
+        "summary": "Harmony (Korsunsky et al. 2019): soft-cluster the cells with a penalty that rewards clusters containing a mixture of batches, then regress the batch out within each cluster. Correcting per cluster is the point — a batch can shift T cells one way and monocytes another, and one global offset cannot remove both.",
+        "returns": "Record"
+      },
+      {
+        "name": "integrate",
+        "signature": "integrate(obj, batch_ids)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "integrate_data",
+        "signature": "integrate_data(anchor_set, k_weight = 100, sd_weight = 1.0, compatibility = nil) -> Record",
+        "summary": "Correct the query expression locally from nearby scored anchors, then merge it with the unmodified reference. The integrated expression assay contains integration features; the RNA assay/raw matrix remains available unchanged.",
+        "returns": "Record"
+      },
+      {
+        "name": "integrate_from_column",
+        "signature": "integrate_from_column(obj, batch_col) -> Record",
+        "summary": "Convenience wrapper when batch metadata is stored as a list in the object.",
+        "returns": "Record"
+      },
+      {
+        "name": "load",
+        "signature": "load(path) -> Record",
+        "summary": "Read a 10x Genomics MEX directory (barcodes.tsv, features.tsv, matrix.mtx, with optional .gz variants) and return a single-cell object.",
+        "returns": "Record"
+      },
+      {
+        "name": "marker_table",
+        "signature": "marker_table(obj, cluster_a, cluster_b) -> List<Record>",
+        "summary": "Marker genes for cluster_a relative to cluster_b, using a Wilcoxon rank-sum (Mann-Whitney U) test per gene with Benjamini-Hochberg FDR correction across all genes.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "merge",
+        "signature": "merge(obj_a, obj_b, batch_a = 0, batch_b = 1) -> Record",
+        "summary": "Merge two single-cell objects and assign batch labels.",
+        "returns": "Record"
+      },
+      {
+        "name": "n_cells",
+        "signature": "n_cells(obj) -> Int",
+        "summary": null,
+        "returns": "Int"
+      },
+      {
+        "name": "n_genes",
+        "signature": "n_genes(obj) -> Int",
+        "summary": null,
+        "returns": "Int"
+      },
+      {
+        "name": "neighbors",
+        "signature": "neighbors(obj, k = 20, snn = true, n_dims = 10) -> Record",
+        "summary": "Build the neighbour graph on the PCA scores, or on the integrated embedding when `integrate` has run. Runs run_pca first if needed.",
+        "returns": "Record"
+      },
+      {
+        "name": "normalize",
+        "signature": "normalize(obj, target = 10000.0) -> Record",
+        "summary": "Library-size normalisation (counts per target) followed by log1p.",
+        "returns": "Record"
+      },
+      {
+        "name": "order_by_pseudotime",
+        "signature": "order_by_pseudotime(obj) -> Record",
+        "summary": "Return a new object where cells are reordered by ascending pseudotime.",
+        "returns": "Record"
+      },
+      {
+        "name": "paired_composition_test",
+        "signature": "paired_composition_test(donors, conditions, cell_types, condition_a, condition_b, min_cells = 20) -> List<Record>",
+        "summary": "Test donor-paired changes in cell-type proportions between two conditions.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "paired_pseudobulk_de",
+        "signature": "paired_pseudobulk_de(obj, donors, conditions, cell_types, target_type, condition_a, condition_b, min_cells = 10) -> List<Record>",
+        "summary": "Test a condition effect within one cell type using paired donor profiles.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "plot_cluster_stability",
+        "signature": "plot_cluster_stability(stability, title = \"Cluster resolution stability\") -> Str (SVG)",
+        "summary": "Render silhouette across a Leiden resolution sweep.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_composition",
+        "signature": "plot_composition(donors, conditions, cell_types, title = \"Cell-type composition by sample\") -> Str (SVG)",
+        "summary": "Render stacked cell-type proportions for every donor-condition sample.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_de_overlap",
+        "signature": "plot_de_overlap(result_sets, names, title = \"Differential-expression set intersections\") -> Str (SVG)",
+        "summary": "Render UpSet-style intersections across significant DE gene sets.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_donor_expression",
+        "signature": "plot_donor_expression(obj, gene, donors, conditions, cell_types, target_type, condition_a, condition_b, min_cells = 10) -> Str (SVG)",
+        "summary": "Render paired per-donor expression trajectories for one gene.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_elbow",
+        "signature": "plot_elbow(obj, n_pcs = 15) -> Str (SVG)",
+        "summary": "Variance explained per principal component, in PC order, for choosing how many components to keep. Read where the curve flattens.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_embedding",
+        "signature": "plot_embedding(obj, groups, title = \"UMAP\") -> Str (SVG)",
+        "summary": "Render a UMAP coloured by arbitrary per-cell group labels.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_enrichment",
+        "signature": "plot_enrichment(results, title = \"Ranked gene-set enrichment\") -> Str (SVG)",
+        "summary": "Render signed enrichment scores as a labelled lollipop plot.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_feature",
+        "signature": "plot_feature(obj, gene, title = nil) -> Str (SVG)",
+        "summary": "UMAP coloured by one gene's expression on a continuous ramp — Seurat's FeaturePlot. Emits its own SVG because umap_plot colours by a categorical column and cannot express a gradient.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_feature_split",
+        "signature": "plot_feature_split(obj, gene, groups, title = nil) -> Str (SVG)",
+        "summary": "Render one gene on split UMAP panels sharing a common expression scale.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_group_heatmap",
+        "signature": "plot_group_heatmap(obj, genes, groups, title = \"Mean expression by group\") -> Str (SVG)",
+        "summary": "Render mean expression of selected genes across arbitrary cell groups.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_ma",
+        "signature": "plot_ma(results, title = \"MA plot\", fc_cutoff = 1.0, padj_cutoff = 0.05) -> Str (SVG)",
+        "summary": "Render mean expression against log2 fold change for a DE result table.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_markers",
+        "signature": "plot_markers(obj, n_per_cluster = 5) -> Str (SVG)",
+        "summary": "Heatmap of mean expression of the top markers of each cluster, genes x clusters. The analogue of Seurat's DoHeatmap.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_pca",
+        "signature": "plot_pca(obj, title = \"PCA\") -> Str (SVG)",
+        "summary": "First two principal components, coloured by cluster.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_proportions",
+        "signature": "plot_proportions(obj, groups = nil) -> Str (SVG)",
+        "summary": "Cells per cluster, or per supplied label when `groups` is given. Sorted by group name so repeated runs are comparable.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_pseudobulk_pca",
+        "signature": "plot_pseudobulk_pca(obj, donors, conditions, cell_types, target_type = nil, min_cells = 10) -> Str (SVG)",
+        "summary": "Render donor-labelled PCA of pseudobulk profiles, coloured by condition.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_qc_dashboard",
+        "signature": "plot_qc_dashboard(obj, title = \"Single-cell quality dashboard\") -> Str (SVG)",
+        "summary": "Render distributions and the counts-versus-genes relationship in one SVG.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_qc_scatter",
+        "signature": "plot_qc_scatter(obj, title = \"Counts, genes, and mitochondrial fraction\") -> Str (SVG)",
+        "summary": "Render counts versus detected genes, coloured by mitochondrial fraction.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_qc_violin",
+        "signature": "plot_qc_violin(obj, title = \"Cell quality distributions\") -> Str (SVG)",
+        "summary": "Render QC metric distributions as an SVG violin plot.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_silhouette",
+        "signature": "plot_silhouette(diagnostics, title = \"Cell silhouette coefficients\") -> Str (SVG)",
+        "summary": "Render per-cell silhouette coefficients grouped by cluster.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_umap",
+        "signature": "plot_umap(obj, title = \"UMAP\") -> Str (SVG)",
+        "summary": "UMAP of the HVG matrix, coloured by cluster. Equivalent to Seurat's DimPlot.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_violin",
+        "signature": "plot_violin(obj, gene) -> Str (SVG)",
+        "summary": "One gene's expression per cluster. Seurat's VlnPlot.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "plot_volcano",
+        "signature": "plot_volcano(results, title = \"Differential expression\", fc_cutoff = 1.0, padj_cutoff = 0.05) -> Str (SVG)",
+        "summary": "Render effect size against adjusted significance for a DE result table.",
+        "returns": "Str (SVG)"
+      },
+      {
+        "name": "pseudobulk",
+        "signature": "pseudobulk(obj, sample_ids) -> Table",
+        "summary": "Sum raw counts within each (cluster, sample) pair and return a Table whose columns are named \"<cluster>__<sample>\" and whose rows are genes, in obj.genes order.",
+        "returns": "Table"
+      },
+      {
+        "name": "pseudobulk_profiles",
+        "signature": "pseudobulk_profiles(obj, donors, conditions, cell_types, min_cells = 10) -> Record",
+        "summary": "Build raw and log-CPM donor-condition-cell-type pseudobulk profiles.",
+        "returns": "Record"
+      },
+      {
+        "name": "pseudotime",
+        "signature": "pseudotime(obj, start_cell) -> Record",
+        "summary": "Compute diffusion pseudotime from start_cell through the KNN graph.",
+        "returns": "Record"
+      },
+      {
+        "name": "pseudotime_bins",
+        "signature": "pseudotime_bins(pt, n_bins = 10) -> List<Int>",
+        "summary": "Assign each cell to a pseudotime bin (0-indexed). Cells with pt = -1 → -1.",
+        "returns": "List<Int>"
+      },
+      {
+        "name": "qc",
+        "signature": "qc(obj) -> Record",
+        "summary": "Compute per-cell and per-gene QC metrics, adding them to obj.",
+        "returns": "Record"
+      },
+      {
+        "name": "ranked_genes",
+        "signature": "ranked_genes(de_results) -> Table{gene, score}",
+        "summary": "Prepare a signed gene-ranking table for the core gsea() function.",
+        "returns": "Table{gene, score}"
+      },
+      {
+        "name": "run_pca",
+        "signature": "run_pca(obj, n_pcs = 50) -> Record",
+        "summary": "Compute PCA from HVGs, normalized values, or raw counts, in that order.",
+        "returns": "Record"
+      },
+      {
+        "name": "run_umap",
+        "signature": "run_umap(obj, n_dims = 10, n_neighbors = 30, min_dist = 0.3, seed = 42)",
+        "summary": "Compute and store a UMAP reduction with the defaults used by Seurat 5.5.1.",
+        "returns": null
+      },
+      {
+        "name": "scale",
+        "signature": "scale(obj, clip = 10.0) -> Record",
+        "summary": "Per-gene mean-centering and unit-variance scaling of norm_matrix. Adds obj.scaled_matrix (cells × genes).",
+        "returns": "Record"
+      },
+      {
+        "name": "sctransform",
+        "signature": "sctransform(obj, n_features = 0, covariates = nil) -> Record",
+        "summary": "Regularised negative-binomial regression (Pearson residuals), clipped at ±sqrt(n_cells / 30) before centering and optional covariate regression. Adds obj.norm_matrix.",
+        "returns": "Record"
+      },
+      {
+        "name": "select_integration_features",
+        "signature": "select_integration_features(obj_a, obj_b, n_features = 2000) -> List<Int>",
+        "summary": "Rank features by their appearance in either dataset's VST list. Both objects must describe the same genes in the same order; this explicit rule prevents positional feature mismatches from producing plausible nonsense.",
+        "returns": "List<Int>"
+      },
+      {
+        "name": "smooth_along_pseudotime",
+        "signature": "smooth_along_pseudotime(obj, gene_idx, n_bins = 20) -> List<Float>",
+        "summary": "Return the mean expression of gene_idx across n_bins pseudotime windows.",
+        "returns": "List<Float>"
+      },
+      {
+        "name": "standard",
+        "signature": "standard(obj, resolution = nil, n_hvg = nil, k = nil, min_genes = nil, max_genes = nil, max_pct_mito = nil, min_cells = nil, target = nil, quiet = false, profile = \"seurat_5_5_1\") -> Record",
+        "summary": "min_cells, target, quiet) -> Record",
+        "returns": "Record"
+      },
+      {
+        "name": "summary",
+        "signature": "summary(obj) -> Record",
+        "summary": "Returns a summary record with basic statistics about the object.",
+        "returns": "Record"
+      },
+      {
+        "name": "sweep",
+        "signature": "sweep(obj, resolutions = [0.1, 0.3, 0.5, 0.7, 1.0], n_hvg = nil, k = nil) -> List<Record>",
+        "summary": "Cluster at several resolutions and report how many clusters each gives.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "validate",
+        "signature": "validate(obj, strict = false) -> Record",
+        "summary": "Validate dimensions and cell/feature identity mappings; strict=true raises.",
+        "returns": "Record"
+      },
+      {
+        "name": "variable_genes",
+        "signature": "variable_genes(obj, n = 2000) -> Record",
+        "summary": "Select the top n highly variable genes using the VST method described by Stuart et al. 2019. The variance trend is fitted on raw counts; the selected columns are then taken from the normalized matrix used downstream.",
+        "returns": "Record"
+      },
+      {
+        "name": "vln_plot",
+        "signature": "vln_plot(obj, gene, title = nil) -> Str (SVG)",
+        "summary": "R-familiar VlnPlot with unpadded identity labels and a visible median.",
+        "returns": "Str (SVG)"
+      }
+    ]
+  }
+}

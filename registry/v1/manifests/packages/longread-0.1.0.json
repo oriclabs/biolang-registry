@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/longread",
+  "version": "0.1.0",
+  "title": "Long-read sequencing QC",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/longread/biolang.toml",
+      "bytes": 505,
+      "sha256": "3f46f3670ff6ae712c1a44f541dda6275dddaa73ae6d0f84ad7e07d54c788bb1"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/longread/src/mod.bl",
+      "bytes": 744,
+      "sha256": "41fab9e9dc8e843327619783ce0178c0e338d286dfc248ae0ef990758e0666c7"
+    },
+    {
+      "path": "src/qc.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/longread/src/qc.bl",
+      "bytes": 568,
+      "sha256": "126148270c11832ce96648ca94ce44c9b28b8b62b1a54c6e48c6ff66299966e6"
+    }
+  ],
+  "package": {
+    "description": "Long-read sequencing QC: Nanopore/PacBio FASTQ stats, N50, length histograms, quality filtering",
+    "features": [
+      "Nanopore and PacBio read statistics and N50",
+      "Read length histograms and quality distributions",
+      "Per-read GC content",
+      "Filter reads by length and quality"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 1,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "filter",
+        "signature": "filter(fastq_text, min_length=1000, min_quality=7.0)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "gc_per_read",
+        "signature": "gc_per_read(fastq_text)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "length_hist",
+        "signature": "length_hist(lengths, bins=20)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "n50",
+        "signature": "n50(lengths)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "quality_dist",
+        "signature": "quality_dist(fastq_text)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "stats",
+        "signature": "stats(fastq_text)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

@@ -3,93 +3,166 @@
   "category": {
     "id": "data-quality",
     "title": "Data Quality",
-    "count": 1,
+    "count": 2,
     "kinds": [
-      "lesson"
+      "package"
     ]
   },
   "entries": [
     {
       "schema": 1,
-      "kind": "lesson",
-      "id": "oriclabs/validate-cars-rules",
-      "name": "validate-cars-rules",
-      "title": "Data Validation Cookbook: Cars Rules",
-      "summary": "The exact R cars data, four original validation rules, published counts and violating rows, and byte-for-byte canonical result plot.",
+      "kind": "package",
+      "id": "oriclabs/longread",
+      "name": "longread",
+      "title": "Long-read sequencing QC",
+      "summary": "Long-read sequencing QC: Nanopore/PacBio FASTQ stats, N50, length histograms, quality filtering",
       "publisher": "oriclabs",
-      "version": "1.0.0",
-      "status": "stable",
-      "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/data-quality/validate-cars-rules/lesson.json",
-      "manifestSha256": "04bd9d6d71d2178b39a64bc3147235ee9fa89010ab60d1df1fb15229e00ab6ff",
-      "publishedAt": "2026-09-03",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/longread-0.1.0.json",
+      "manifestSha256": "eea791022acca1f71b0e60b85a5e940467b9b7b433bbd1c38931f3766ffca8b5",
+      "publishedAt": "2026-12-18",
       "compatibility": {
-        "biolang": ">=1.5.0",
-        "studio": ">=0.1.0",
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
         "runtimes": [
-          "browser",
-          "desktop",
-          "somer"
+          "cli",
+          "sdk",
+          "desktop"
         ]
       },
       "categories": [
-        "data-quality",
-        "statistics",
-        "data-analysis",
-        "reproducibility",
-        "teaching"
+        "sequencing",
+        "data-quality"
       ],
-      "tags": [
-        "data quality",
-        "validation",
-        "correlation",
-        "cars",
-        "CC BY-NC"
-      ],
-      "discoverability": {
-        "problems": [
-          "validate record-level data constraints",
-          "find rows violating data-quality rules"
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/longread",
+      "licence": "MIT",
+      "validation": "1 test in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Nanopore and PacBio read statistics and N50",
+          "Read length histograms and quality distributions",
+          "Per-read GC content",
+          "Filter reads by length and quality"
         ],
-        "methods": [
-          "data validation",
-          "record-wise rule",
-          "aggregate rule",
-          "correlation check"
-        ],
-        "plots": [
-          "validation result summary"
-        ],
-        "terms": [
-          "cars",
-          "speed",
-          "stopping distance",
-          "passes",
-          "fails",
-          "validation rule"
-        ],
-        "aliases": [
-          "validate cookbook",
-          "cars validation",
-          "data quality rules"
-        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
         "functions": [
-          "read_csv",
           "filter",
-          "cor",
-          "table",
-          "nrow"
+          "gc_per_read",
+          "length_hist",
+          "n50",
+          "quality_dist",
+          "stats"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 1,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/rnaseq",
+      "name": "rnaseq",
+      "title": "Bulk RNA-seq",
+      "summary": "Bulk RNA-seq: Salmon/featureCounts loading, normalization, QC, feeding into differential analysis",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/rnaseq-0.1.0.json",
+      "manifestSha256": "da71d76239b756259962eee47281b4eb9ae134fbc537f3c10faeff8be4d757fc",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
-      "licence": "CC BY-NC 4.0",
-      "validation": "Exact 50-row cars data, four published rule results, violating rows, and byte-for-byte canonical PNG",
-      "series": {
-        "id": "data-validation-cookbook",
-        "title": "The Data Validation Cookbook",
-        "url": "https://data-cleaning.github.io/validate/",
-        "order": 1,
-        "chapter": "Introduction - a quick example"
+      "categories": [
+        "transcriptomics",
+        "data-quality"
+      ],
+      "tags": [],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rnaseq",
+      "licence": "MIT",
+      "validation": "3 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "Read Salmon, featureCounts and CSV count tables",
+          "Filter low-count genes, library sizes",
+          "TPM and size-factor normalisation",
+          "Sample correlation"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {
+          "differential": "*"
+        },
+        "functions": [
+          "correlation",
+          "filter_genes",
+          "from_csv",
+          "from_featurecounts",
+          "from_salmon",
+          "library_sizes",
+          "normalize_sf",
+          "normalize_tpm",
+          "size_factors",
+          "tpm"
+        ],
+        "documented": 0,
+        "tests": {
+          "files": 1,
+          "functions": 3,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
       }
     }
   ]

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/pathway",
+  "version": "0.1.0",
+  "title": "Pathway enrichment",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/pathway/biolang.toml",
+      "bytes": 822,
+      "sha256": "6cf2ea90a43b55fdf11f11b7fb87e42bfd6a3ed6875e17409247aa9c1fc761b2"
+    },
+    {
+      "path": "src/gsea.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/pathway/src/gsea.bl",
+      "bytes": 4046,
+      "sha256": "76b2f744509c1475a88937a82c1b4f97c0d0668cec8483a1ad35526e210b7850"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/pathway/src/mod.bl",
+      "bytes": 1169,
+      "sha256": "54dca516e140195a375fb6d4bbef6bf200a9344430d9b67d08915dd90be76b48"
+    },
+    {
+      "path": "src/ora.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/pathway/src/ora.bl",
+      "bytes": 6476,
+      "sha256": "22c1e4c815b1731360edeac698815322381a14cddd36bb6dcc1eabc002184533"
+    }
+  ],
+  "package": {
+    "description": "Gene set enrichment analysis and over-representation using GO, KEGG, and Reactome",
+    "features": [
+      "Over-representation analysis with FDR",
+      "Preranked GSEA with leading-edge genes",
+      "Top pathways and text-mode plots"
+    ],
+    "keywords": [
+      "gsea",
+      "ora",
+      "pathway",
+      "enrichment",
+      "go",
+      "kegg"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 5,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "bubble_plot",
+        "signature": "bubble_plot(result, n = 15)",
+        "summary": "Visualizes ORA results as a text-mode bubble chart: x-axis: -log10(FDR) y-axis: pathway name \"bubble size\": overlap count shown numerically",
+        "returns": null
+      },
+      {
+        "name": "fdr_filter",
+        "signature": "fdr_filter(ora_result, threshold = 0.05) -> List<Record>",
+        "summary": "Filter ORA results to pathways passing the FDR threshold.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "gsea_preranked",
+        "signature": "gsea_preranked(ranked_genes, gene_sets) -> List<Record>",
+        "summary": "A gene set is tested when it has at least 10 genes and at least 5 of them appear in the ranked list. The others are returned with skipped values (es 0, pvalue 1) so nothing disappears silently.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "leading_edge",
+        "signature": "leading_edge(gsea_result, pathway_name) -> List<String>",
+        "summary": "Extract the leading edge gene set for a specific pathway from GSEA results.",
+        "returns": "List<String>"
+      },
+      {
+        "name": "ora",
+        "signature": "ora(gene_list, gene_sets, universe_size = 20000) -> List<Record>",
+        "summary": "Over-representation analysis for each gene set in gene_sets.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "plot_enrichment",
+        "signature": "plot_enrichment(gsea_result, pathway_name)",
+        "summary": "Prints the enrichment score, NES, adjusted p-value and leading-edge genes of one pathway from gsea_preranked(). It does not draw the running-sum curve: that needs the ranked list, which the result does not carry.",
+        "returns": null
+      },
+      {
+        "name": "top_pathways",
+        "signature": "top_pathways(result, n = 20) -> List<Record>",
+        "summary": "Return the top n most significant pathways from ORA or GSEA results.",
+        "returns": "List<Record>"
+      }
+    ]
+  }
+}

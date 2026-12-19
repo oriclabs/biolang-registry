@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/gwas",
+  "version": "0.1.0",
+  "title": "GWAS summary statistics",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/gwas/biolang.toml",
+      "bytes": 545,
+      "sha256": "cfed0ff417e8859e4a618888332f7c66fc2634e3f7eec59944b27b0dd2e40056"
+    },
+    {
+      "path": "src/loci.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/gwas/src/loci.bl",
+      "bytes": 329,
+      "sha256": "e3dd82966a77ccb0168298d13d29acee3628b50f40f87fb3643a945f17ffe10f"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/gwas/src/mod.bl",
+      "bytes": 666,
+      "sha256": "d0523f388cf3204681ffd0f846ac2fa5be5239a055da509d5c9fa25373e185d6"
+    }
+  ],
+  "package": {
+    "description": "GWAS analysis: summary stat loading, Manhattan/QQ plot data, LD clumping, genome-wide significant loci",
+    "features": [
+      "Read summary statistics",
+      "Genome-wide significant hits and LD clumping into loci",
+      "Manhattan and QQ plot data",
+      "Genomic inflation (lambda)"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 9,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "clump",
+        "signature": "clump(sumstats, p=5e-8, window=250)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "hits",
+        "signature": "hits(sumstats, p=5e-8)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "lambda",
+        "signature": "lambda(pvals)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load",
+        "signature": "load(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "manhattan",
+        "signature": "manhattan(sumstats)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "qq",
+        "signature": "qq(pvals)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

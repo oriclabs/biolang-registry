@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/notify",
+  "name": "notify",
+  "title": "Notifications",
+  "summary": "Send a message to Slack, Microsoft Teams, Discord or Telegram, or through the provider BIOLANG_NOTIFY names",
+  "publisher": "oriclabs",
+  "version": "1.10.0",
+  "status": "stable",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/notify-1.10.0.json",
+  "manifestSha256": "250d26382bff55ca6fbc1526092c5120561db71ad6c4d7dadc4bb1d05bacda59",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.10.0, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop",
+      "browser"
+    ]
+  },
+  "categories": [
+    "messaging",
+    "api"
+  ],
+  "tags": [
+    "notify",
+    "slack",
+    "teams",
+    "discord",
+    "telegram"
+  ],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/notify",
+  "licence": "MIT",
+  "validation": "Tested in BioLang's own test suite against local mock servers; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Post to Slack, Microsoft Teams, Discord or Telegram",
+      "Send a plain message or a record with title, status and fields",
+      "One notify() call, sent wherever BIOLANG_NOTIFY points",
+      "Webhook URLs and tokens can come from environment variables and never appear in errors"
+    ],
+    "bundled": true,
+    "capabilities": [
+      "net-read",
+      "net-write",
+      "env"
+    ],
+    "dependencies": {},
+    "functions": [
+      "discord",
+      "notify",
+      "slack",
+      "teams",
+      "telegram"
+    ],
+    "documented": 5,
+    "tests": {
+      "files": 0,
+      "functions": 0,
+      "passedOn": []
+    },
+    "sdk": {
+      "typedMethods": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "plainNames": true,
+      "dynamicUse": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "registerPackage": []
+    }
+  }
+}

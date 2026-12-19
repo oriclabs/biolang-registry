@@ -1,0 +1,555 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/statistics",
+  "version": "0.2.0",
+  "title": "Explainable statistics",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/README.md",
+      "bytes": 25164,
+      "sha256": "1c515352ac49914033e5d3c4a946c2f46ed2ac30fdbeec952aea8587f3239950"
+    },
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/biolang.toml",
+      "bytes": 953,
+      "sha256": "ed92224c1b359888641441f00791c0bdaa5845fcf2d725efb0c1a0b302b688a4"
+    },
+    {
+      "path": "src/bayes.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/src/bayes.bl",
+      "bytes": 5546,
+      "sha256": "0875d79833893e8395bc1beeb42e9e8488aae256e6d4fff2a43d1cf285f692df"
+    },
+    {
+      "path": "src/correction.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/src/correction.bl",
+      "bytes": 306,
+      "sha256": "9bea7897a93b83f31cfe182fe05ec21f3572b5549b19a68da073d8ae64d7c88b"
+    },
+    {
+      "path": "src/explore.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/src/explore.bl",
+      "bytes": 5433,
+      "sha256": "034d493f16492377971ccb004105440985849353f5be98b96c2e63fae124156d"
+    },
+    {
+      "path": "src/intervals.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/src/intervals.bl",
+      "bytes": 9565,
+      "sha256": "3e5a3a4a070744e3fb27f8a299c6b242d27992a98c620cef906aa1083dd3f617"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/src/mod.bl",
+      "bytes": 7964,
+      "sha256": "626121f9c47b481ff6790e07e1c7bb5d0f1ee83f02a9ba3efe3909a2aa7903bc"
+    },
+    {
+      "path": "src/tasks.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/src/tasks.bl",
+      "bytes": 18094,
+      "sha256": "2051679eaef32aecd15fccaf7c9c993c2432c68b9786428e43885666f84424bd"
+    },
+    {
+      "path": "src/tests.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/src/tests.bl",
+      "bytes": 338,
+      "sha256": "2a6a5aefacbe541d986e2f20de584ef4ca3e34dc6e147753d19bdde3dea407c9"
+    },
+    {
+      "path": "validation/README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/validation/README.md",
+      "bytes": 13511,
+      "sha256": "428fe763815139d60514d986c8f9ac8082490e44c38e2bc3dab5a757920037f7"
+    },
+    {
+      "path": "validation/builtins/README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/statistics/validation/builtins/README.md",
+      "bytes": 3882,
+      "sha256": "36d93f965cad43fe1fa635bfd9f27fcccb9db152290ff813c840f451f778e2e3"
+    }
+  ],
+  "package": {
+    "description": "Explainable exploratory statistics, visual guidance, tests, resampling, and multiple-testing correction",
+    "features": [
+      "Explore data: profiles, missingness, distribution shape, ASCII and SVG plots",
+      "Compare groups and relationships, with a test chosen and explained",
+      "Diagnostics for linear, logistic, Cox and mixed models",
+      "Bayesian proportions and rates; meta-analysis summaries",
+      "Bootstrap, permutation tests, Bonferroni and Benjamini-Hochberg",
+      "Explanations of each result for learning"
+    ],
+    "keywords": [
+      "statistics",
+      "biostatistics",
+      "exploration",
+      "visualization"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": "README.md",
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 4,
+      "functions": 49,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "associations",
+        "signature": "associations(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "bayes_compare_proportions",
+        "signature": "bayes_compare_proportions(successes_1, total_1, successes_2, total_2, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "bayes_proportion",
+        "signature": "bayes_proportion(successes, total, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "bayes_rate",
+        "signature": "bayes_rate(events, exposure, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "bh",
+        "signature": "bh(p_values)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "bonferroni",
+        "signature": "bonferroni(p_values)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "bootstrap",
+        "signature": "bootstrap(values, n=1000, conf=0.95)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "categorical",
+        "signature": "categorical(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "categorical_plot",
+        "signature": "categorical_plot(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "chi2",
+        "signature": "chi2(observed, expected)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "cluster_diagnostics",
+        "signature": "cluster_diagnostics(values, clusters, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "compare",
+        "signature": "compare(values, groups, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "compare_groups",
+        "signature": "compare_groups(group_a, group_b, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "compare_many",
+        "signature": "compare_many(groups, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "count_association",
+        "signature": "count_association(counts, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "cox_diagnostics",
+        "signature": "cox_diagnostics(time, event, predictors, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "decision_map",
+        "signature": "decision_map(options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "design_check",
+        "signature": "design_check(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "distribution_ascii",
+        "signature": "distribution_ascii(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "distribution_clues",
+        "signature": "distribution_clues(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "distribution_plot",
+        "signature": "distribution_plot(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "dose_response",
+        "signature": "dose_response(dose, outcome, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "explain",
+        "signature": "explain(report, detail = \"learning\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "explain_task",
+        "signature": "explain_task(result)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "explore",
+        "signature": "explore(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "facet_plot",
+        "signature": "facet_plot(values, facets, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "fisher",
+        "signature": "fisher(a, b, c, d)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "glm_diagnostics",
+        "signature": "glm_diagnostics(predictors, outcome, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "group_plot",
+        "signature": "group_plot(values, groups, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "guide",
+        "signature": "guide(report, context = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "inflation",
+        "signature": "inflation(p_values)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "kappa",
+        "signature": "kappa(counts, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "limits_of_agreement",
+        "signature": "limits_of_agreement(a, b, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "linear_diagnostic_plot",
+        "signature": "linear_diagnostic_plot(x, y, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "linear_diagnostics",
+        "signature": "linear_diagnostics(x, y, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "mean_ci",
+        "signature": "mean_ci(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "means",
+        "signature": "means(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "meta_summary",
+        "signature": "meta_summary(effects, variances, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "missingness",
+        "signature": "missingness(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "missingness_plot",
+        "signature": "missingness_plot(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "multiple_linear_diagnostics",
+        "signature": "multiple_linear_diagnostics(predictors, outcome, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normal_diagram",
+        "signature": "normal_diagram(values = [], options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normal_qq_plot",
+        "signature": "normal_qq_plot(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normalization_guide",
+        "signature": "normalization_guide(matrix, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "numeric_relationship",
+        "signature": "numeric_relationship(x, y, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "omics_profile",
+        "signature": "omics_profile(matrix, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "overview_ascii",
+        "signature": "overview_ascii(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "paired_change",
+        "signature": "paired_change(before, after, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "pearson",
+        "signature": "pearson(x, y)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "permtest",
+        "signature": "permtest(a, b, n=1000)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "prediction_interval",
+        "signature": "prediction_interval(effects, variances, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "preprocessing",
+        "signature": "preprocessing(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "preview_transform",
+        "signature": "preview_transform(values, method, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "profile",
+        "signature": "profile(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "proportion_ci",
+        "signature": "proportion_ci(successes, total, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "random_intercept_model",
+        "signature": "random_intercept_model(predictors, outcome, clusters, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "relationship",
+        "signature": "relationship(x, y, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "relationship_plot",
+        "signature": "relationship_plot(x, y, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "report",
+        "signature": "report(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "risk_comparison",
+        "signature": "risk_comparison(events_1, non_events_1, events_2, non_events_2, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "robust_linear_diagnostics",
+        "signature": "robust_linear_diagnostics(predictors, outcome, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "scan",
+        "signature": "scan(data, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "shape",
+        "signature": "shape(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "show",
+        "signature": "show(report, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "significant",
+        "signature": "significant(p_values, t=0.05)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "stratified_association",
+        "signature": "stratified_association(strata, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "survival_summary",
+        "signature": "survival_summary(time, event, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "task_catalog",
+        "signature": "task_catalog()",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "time_series_diagnostics",
+        "signature": "time_series_diagnostics(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "uncertainty",
+        "signature": "uncertainty(values, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "visualize",
+        "signature": "visualize(report, options = ({}))",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "weighted_summary",
+        "signature": "weighted_summary(values, weights, options = ({}))",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

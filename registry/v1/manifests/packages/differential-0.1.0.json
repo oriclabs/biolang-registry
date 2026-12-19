@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/differential",
+  "version": "0.1.0",
+  "title": "Differential expression",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential/biolang.toml",
+      "bytes": 947,
+      "sha256": "16d2dffe62eef13457ac4e0dd53de68748eff62409941c2617ddd99d17316ec3"
+    },
+    {
+      "path": "src/deseq.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential/src/deseq.bl",
+      "bytes": 7426,
+      "sha256": "8703a502d923e89ea05bfabdf2feb647922ae7e326533ca362f5061d0b080fb8"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential/src/mod.bl",
+      "bytes": 3279,
+      "sha256": "3d839251aede3ec11906a0eb28beec05567dd8dae61f554c41724a266f472819"
+    },
+    {
+      "path": "src/models.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential/src/models.bl",
+      "bytes": 4835,
+      "sha256": "3c865bc91f8522922975bb7ab2faae337274f17c3ed07f2fa1021c3e85e9ced7"
+    },
+    {
+      "path": "src/moderated.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential/src/moderated.bl",
+      "bytes": 4967,
+      "sha256": "8e8f39d0377d91a7ad1dc94119c6df0124f6e82d7e06b0af337c4d665164fbce"
+    },
+    {
+      "path": "src/wilcoxon.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential/src/wilcoxon.bl",
+      "bytes": 7325,
+      "sha256": "94553182685ed795d38479228c128add6efcd3e902f4652fdec04e14559bdc57"
+    }
+  ],
+  "package": {
+    "description": "Differential expression analysis for RNA-seq and single-cell data",
+    "features": [
+      "DESeq2-style size factors and normalisation",
+      "Count models from a design formula and contrast (rnaseq_de), and moderated tests for log data like limma",
+      "Welch and Wald-style tests per gene",
+      "Single-cell markers: Wilcoxon tests, AUROC, pseudo-bulk"
+    ],
+    "keywords": [
+      "rnaseq",
+      "differential",
+      "deseq",
+      "wilcoxon"
+    ],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 3,
+      "functions": 17,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "auroc",
+        "signature": "auroc(scores_a, scores_b) -> Float",
+        "summary": "Area under the ROC curve for a gene's ability to separate group A from group B.",
+        "returns": "Float"
+      },
+      {
+        "name": "de_moderated",
+        "signature": "de_moderated(log_expr, group_a_cols, group_b_cols) -> Record",
+        "summary": "Returns {genes, df_prior, s2_prior}. `genes` has one record per input gene, in input order: {gene, log2fc, ave_expr, t_stat, df, pvalue, padj, s2, s2_post}. log2fc is B minus A. df_prior is nil when the prior is infinite. Needs at least three genes and two samples in each group.",
+        "returns": "Record"
+      },
+      {
+        "name": "de_wald",
+        "signature": "de_wald(norm_counts, group_a_cols, group_b_cols) -> List<Record>",
+        "summary": "A two-group test for each gene: Welch's t-test on log2(normalised count + 0.5), which is what R's t.test() gives on the same values. The log2 fold change is the difference of the two group means on that log scale (B minus A). P-values are adjusted with Benjamini-Hochberg.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "de_welch",
+        "signature": "de_welch(norm_counts, group_a_cols, group_b_cols) -> List<Record>",
+        "summary": "A two-group test for each gene: Welch's t-test on log2(normalised count + 0.5), which is what R's t.test() gives on the same values. The log2 fold change is the difference of the two group means on that log scale (B minus A). P-values are adjusted with Benjamini-Hochberg.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "de_wilcoxon",
+        "signature": "de_wilcoxon(matrix, group_a_indices, group_b_indices, min_cells = 10) -> List<Record>",
+        "summary": "Per-gene Wilcoxon rank-sum test between two groups of cells.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "deseq2_norm",
+        "signature": "deseq2_norm(count_matrix) -> List<Record>",
+        "summary": "Apply DESeq2 median-of-ratios normalization to a raw count matrix.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "digamma",
+        "signature": "digamma(x)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "marker_genes",
+        "signature": "marker_genes(matrix, cluster_labels, top_n = 50) -> List<Record>",
+        "summary": "Identify top marker genes per cluster using one-vs-rest Wilcoxon rank-sum tests.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "moderated_de",
+        "signature": "moderated_de(log_expr, samples, formula, contrast, options = {}) -> Record",
+        "summary": "The same for log values (microarrays, log counts per million, protein intensities): a linear model with moderated variances. `contrast` is as in rnaseq_de, or a list of contrasts for an F test of all of them together.",
+        "returns": "Record"
+      },
+      {
+        "name": "pseudo_bulk",
+        "signature": "pseudo_bulk(matrix, cell_labels, sample_labels) -> List<Record>",
+        "summary": "Aggregate single-cell expression to pseudo-bulk samples by summing counts for each (sample, gene) combination. Returns a count matrix in the same format as a bulk RNA-seq count table.",
+        "returns": "List<Record>"
+      },
+      {
+        "name": "pseudobulk_de",
+        "signature": "pseudobulk_de(obj, sample_col)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "rnaseq_de",
+        "signature": "rnaseq_de(counts, samples, formula, contrast, options = {}) -> Record",
+        "summary": "Returns the record of nb_test (`results`, `summary`, `method`, ...) with `fit`, and `shrunk` when asked for.",
+        "returns": "Record"
+      },
+      {
+        "name": "size_factors",
+        "signature": "size_factors(count_matrix) -> List<Float>",
+        "summary": "Compute per-sample DESeq2 size factors via the median-of-ratios method.",
+        "returns": "List<Float>"
+      },
+      {
+        "name": "trigamma",
+        "signature": "trigamma(x)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "trigamma_inverse",
+        "signature": "trigamma_inverse(x) -> Float",
+        "summary": "The y for which trigamma(y) = x, by Newton's method on 1 / trigamma, as limma's trigammaInverse does.",
+        "returns": "Float"
+      }
+    ]
+  }
+}

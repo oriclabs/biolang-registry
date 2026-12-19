@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/chipseq",
+  "version": "0.1.0",
+  "title": "ChIP-seq and ATAC-seq peaks",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/chipseq/biolang.toml",
+      "bytes": 556,
+      "sha256": "c7568f3aa331aba04602492c81cf45780b399e8f4f5030626a2de320df4f3808"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/chipseq/src/mod.bl",
+      "bytes": 1628,
+      "sha256": "168e7d6847800b836a9be810a0ab386e5309306df6ee99ed68d5579fb685c7a3"
+    },
+    {
+      "path": "src/peaks.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/chipseq/src/peaks.bl",
+      "bytes": 1217,
+      "sha256": "30f4ac3b5f65e1b905b1f1211a6af00209f5b2012e1196be7dc303aa1b8cf9b5"
+    },
+    {
+      "path": "src/qc.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/chipseq/src/qc.bl",
+      "bytes": 575,
+      "sha256": "366835dcb02b39c68b0b2fee727c6a29ba254fd5f23e45f2c86fa35cc25fa7f8"
+    }
+  ],
+  "package": {
+    "description": "ChIP-seq and ATAC-seq: peak merging, consensus peaks, FRiP score, TSS enrichment, annotation",
+    "features": [
+      "Read BED and narrowPeak files",
+      "Merge peaks and build consensus peaks across samples",
+      "Remove blacklisted regions",
+      "FRiP, TSS enrichment and peak size QC in one report",
+      "Annotate peaks with nearby genes"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 10,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "annotate",
+        "signature": "annotate(peaks_table, genes)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "consensus",
+        "signature": "consensus(peak_list, min_samples=2)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "filter_blacklist",
+        "signature": "filter_blacklist(peaks_table, bl)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "frip",
+        "signature": "frip(reads_in_peaks, total_reads)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load_bed",
+        "signature": "load_bed(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "load_narrowpeak",
+        "signature": "load_narrowpeak(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "mean_peak_size",
+        "signature": "mean_peak_size(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "merge",
+        "signature": "merge(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "n_peaks",
+        "signature": "n_peaks(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "peak_sizes",
+        "signature": "peak_sizes(table)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "qc_report",
+        "signature": "qc_report(peaks_table, reads_in_peaks, total_reads)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "tss_score",
+        "signature": "tss_score(signal, flank=1000)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

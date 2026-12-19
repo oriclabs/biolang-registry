@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/atac",
+  "version": "0.1.0",
+  "title": "Single-cell ATAC-seq",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/atac/README.md",
+      "bytes": 8934,
+      "sha256": "b9daadaa1d5e6d6ec8e1c37ca2473682c83641626b61ee3885518f9a7c492d7c"
+    },
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/atac/biolang.toml",
+      "bytes": 673,
+      "sha256": "a89f7ba87e8185cf711889f926f857a0a32de255319f86e4e62e6c461327ab5b"
+    },
+    {
+      "path": "src/counts.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/atac/src/counts.bl",
+      "bytes": 2313,
+      "sha256": "bc842c2f8b75a6cf542233e4948400a586676e9943f1d3fd213adaed86de05f4"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/atac/src/mod.bl",
+      "bytes": 4136,
+      "sha256": "99728b199e3d47ed1e6ca8d8fa4f29690a97c13e6211c49343e86b3ee3771211"
+    },
+    {
+      "path": "src/preprocess.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/atac/src/preprocess.bl",
+      "bytes": 6613,
+      "sha256": "e0e9b04e46ad343b43d0c242cd3c1bac4e70a9d9695926de9f486f73c2555493"
+    },
+    {
+      "path": "src/qc.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/atac/src/qc.bl",
+      "bytes": 3010,
+      "sha256": "2d0c7d38c47cbaacac4cb7852e3437a1fcdc8acb493326e90c02c6b38757cb33"
+    }
+  ],
+  "package": {
+    "description": "Sparse scATAC-seq quantification, TF-IDF/LSI, Harmony integration, clustering inputs, and quality control",
+    "features": [
+      "Fragment, TSS enrichment, nucleosome signal and FRiP metrics per cell, matching Signac",
+      "Count fragments into peaks as a sparse matrix, merge samples on consensus peaks",
+      "TF-IDF and LSI, with checks of depth correlation",
+      "Harmony batch correction and a mixing score",
+      "Gene activity scores from fragments and a GTF"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": "README.md",
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 2,
+      "functions": 0,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "activity",
+        "signature": "activity(fragments, genes, upstream = 2000, downstream = 0, barcodes = nil) -> Record",
+        "summary": "Count fragments over each gene body, extended upstream of the TSS. This is the ATAC analogue of a gene expression matrix: chromatin accessibility over a gene is used as a proxy for its activity.",
+        "returns": "Record"
+      },
+      {
+        "name": "consensus",
+        "signature": "consensus(peak_tables, min_samples = 1) -> Table",
+        "summary": "Merge overlapping peaks across samples. min_samples=1 is the union used by the NGS101 workflow; larger values require support from multiple samples.",
+        "returns": "Table"
+      },
+      {
+        "name": "depth_cor",
+        "signature": "depth_cor(obj, n_components = 10) -> Record",
+        "summary": "Pearson correlation between each LSI component and per-cell total peak counts—the numbers plotted by Signac DepthCor.",
+        "returns": "Record"
+      },
+      {
+        "name": "detected_features",
+        "signature": "detected_features(matrix, min_cells) -> List<Int>",
+        "summary": "Indices of peaks detected (>0) in at least min_cells cells. NGS101 Part 2 uses max(10, ceil(0.005 * n_cells)) after cell and doublet filtering.",
+        "returns": "List<Int>"
+      },
+      {
+        "name": "filter_peaks",
+        "signature": "filter_peaks(peaks, min_width = 20, max_width = 10000, blacklist = nil, standard_chromosomes = true)",
+        "summary": "Retain widths strictly between the bounds, optionally remove any peak that overlaps a blacklist interval, and by default keep human chr1-22/X/Y/M only.",
+        "returns": null
+      },
+      {
+        "name": "fragment_metrics",
+        "signature": "fragment_metrics(fragments, barcodes = nil, max_lines = nil) -> Table",
+        "summary": "Per-cell fragment counts and Signac-compatible nucleosome signal. A fragment is nucleosome-free below 147 bp and mononucleosomal from 147 through 294 bp; the reported signal is mononucleosomal / nucleosome-free. Set max_lines to len(barcodes) * 5000 to reproduce NucleosomeSignal's default sampling.",
+        "returns": "Table"
+      },
+      {
+        "name": "frip",
+        "signature": "frip(peak_region_fragments, passed_filters) -> List<Number>",
+        "summary": "Cell Ranger/NGS101 percentage of fragments in peaks. Both input columns come from singlecell.csv; this is not nCount_peaks, because overlapping peak features can count one fragment more than once in the matrix.",
+        "returns": "List<Number>"
+      },
+      {
+        "name": "from_gtf",
+        "signature": "from_gtf(gtf_text) -> Table",
+        "summary": "Convenience: GTF/GFF3 text to the gene-body table activity() expects.",
+        "returns": "Table"
+      },
+      {
+        "name": "harmony",
+        "signature": "harmony(obj, batch_ids, theta = nil, n_clusters = nil) -> Record",
+        "summary": "Run native Harmony on the selected LSI embedding and make the corrected result the embedding consumed by sc.neighbors() and sc.run_umap().",
+        "returns": "Record"
+      },
+      {
+        "name": "lsi",
+        "signature": "lsi(obj, n_components = 50) -> Record",
+        "summary": "Partial uncentered SVD of the TF-IDF matrix followed by component-wise mean centering and sample-SD scaling without clipping, matching RunSVD defaults.",
+        "returns": "Record"
+      },
+      {
+        "name": "merge_samples",
+        "signature": "merge_samples(objects, sample_ids) -> Record",
+        "summary": "Merge any number of peak matrices that share the exact consensus-peak axis.",
+        "returns": "Record"
+      },
+      {
+        "name": "mixing_score",
+        "signature": "mixing_score(obj, batch_ids, k = 30) -> Record",
+        "summary": "Match the article's metric: for each cell, compute the fraction of its k-neighbour result belonging to another sample after dropping the self hit.",
+        "returns": "Record"
+      },
+      {
+        "name": "nfr",
+        "signature": "nfr(lengths)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "ngs101_part2_filter",
+        "signature": "ngs101_part2_filter(passed, tss, frip, nucleosome, blacklist) -> Record",
+        "summary": "Apply the article's six severe-PBMC thresholds and return retained indices plus an overlapping failure audit. This profile is intentionally named after the article because these thresholds are not universal ATAC defaults.",
+        "returns": "Record"
+      },
+      {
+        "name": "nucleosomes",
+        "signature": "nucleosomes(lengths)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "peak_metrics",
+        "signature": "peak_metrics(matrix, peaks, blacklist = nil) -> Table",
+        "summary": "Per-cell nCount_peaks, nFeature_peaks, and the Signac-style fraction of peak counts in features overlapping blacklist regions. Run this before removing blacklist peaks or the ratio will be zero by construction.",
+        "returns": "Table"
+      },
+      {
+        "name": "peaks",
+        "signature": "peaks(fragments, peak_table, barcodes = nil) -> Record",
+        "summary": "Count fragments per peak. Peaks need chrom/start/end; a name/peak/peak_id column is used for labels if present, otherwise labels are \"chrom:start-end\".",
+        "returns": "Record"
+      },
+      {
+        "name": "peaks_sparse",
+        "signature": "peaks_sparse(fragments, peak_table, barcodes = nil) -> Record",
+        "summary": "Count fragments into a CSR SparseMatrix. This is the genome-scale path: a 185,581 peak x 30,571 cell tutorial object stays proportional to observed fragment/peak overlaps instead of allocating 5.7 billion zeroes.",
+        "returns": "Record"
+      },
+      {
+        "name": "qc",
+        "signature": "qc(lengths)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "select_dimensions",
+        "signature": "select_dimensions(obj, dimensions) -> Record",
+        "summary": "Choose the zero-based LSI components used by UMAP/neighbours/integration.",
+        "returns": "Record"
+      },
+      {
+        "name": "signac_nucleosome",
+        "signature": "signac_nucleosome(fragments, barcodes) -> Table",
+        "summary": "Compatibility shortcut for the deprecated Signac NucleosomeSignal default used by the NGS101 Part 2 article.",
+        "returns": "Table"
+      },
+      {
+        "name": "sizes",
+        "signature": "sizes(lengths)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "tfidf",
+        "signature": "tfidf(obj, scale_factor = 10000) -> Record",
+        "summary": "Signac RunTFIDF method 1 on the sparse cell x peak count matrix: log1p((count / cell total) * (number of cells / peak total) * scale_factor).",
+        "returns": "Record"
+      },
+      {
+        "name": "top_features",
+        "signature": "top_features(obj, min_cutoff = 20) -> Record",
+        "summary": "Match FindTopFeatures(min.cutoff = n): retain peaks with total counts > n.",
+        "returns": "Record"
+      },
+      {
+        "name": "tss",
+        "signature": "tss(lengths, dists, flank=2000)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "tss_metrics",
+        "signature": "tss_metrics(fragments, tss_positions, barcodes, region_extension = 1000) -> Table",
+        "summary": "Per-cell Signac 1.17 TSSEnrichment metric matching the fast=FALSE path used by NGS101 Part 2. tss_positions needs chrom plus position/tss, or 1-based inclusive chrom/start/end/strand annotation columns.",
+        "returns": "Table"
+      }
+    ]
+  }
+}

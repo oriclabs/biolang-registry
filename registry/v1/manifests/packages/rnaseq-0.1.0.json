@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/rnaseq",
+  "version": "0.1.0",
+  "title": "Bulk RNA-seq",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rnaseq/biolang.toml",
+      "bytes": 550,
+      "sha256": "e45adbd6367890d7082f7047d269d35bcb9a3248f8af4dbb072eee400828ebfc"
+    },
+    {
+      "path": "src/load.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rnaseq/src/load.bl",
+      "bytes": 425,
+      "sha256": "12f0af67c42bb45e0ecb74f00b53a4b9ae3558ad351f3659dfa54c873d2151a5"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rnaseq/src/mod.bl",
+      "bytes": 1520,
+      "sha256": "475bf518b443f2cc7a26e97752cf90fbe9e31fc5a2aedc927b1c7d823f8fca95"
+    },
+    {
+      "path": "src/qc.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/rnaseq/src/qc.bl",
+      "bytes": 619,
+      "sha256": "77743dd7599b1a576dc055ed5007867d5be082cbc12d3a6f0aa593ff4a7ff0e8"
+    }
+  ],
+  "package": {
+    "description": "Bulk RNA-seq: Salmon/featureCounts loading, normalization, QC, feeding into differential analysis",
+    "features": [
+      "Read Salmon, featureCounts and CSV count tables",
+      "Filter low-count genes, library sizes",
+      "TPM and size-factor normalisation",
+      "Sample correlation"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "differential": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 3,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "correlation",
+        "signature": "correlation(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "filter_genes",
+        "signature": "filter_genes(matrix, min_count=10, min_samples=2)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "from_csv",
+        "signature": "from_csv(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "from_featurecounts",
+        "signature": "from_featurecounts(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "from_salmon",
+        "signature": "from_salmon(path)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "library_sizes",
+        "signature": "library_sizes(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normalize_sf",
+        "signature": "normalize_sf(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normalize_tpm",
+        "signature": "normalize_tpm(matrix, lengths)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "size_factors",
+        "signature": "size_factors(matrix)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "tpm",
+        "signature": "tpm(matrix, lengths)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

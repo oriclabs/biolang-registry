@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/proteomics",
+  "name": "proteomics",
+  "title": "Mass spectrometry proteomics",
+  "summary": "Mass spectrometry proteomics: MaxQuant loading, normalization, imputation, differential abundance",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/proteomics-0.1.0.json",
+  "manifestSha256": "a478a9396c0360152d81eaea6e6c839bc398f2458aa2765bb0035faad029500c",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "proteomics",
+    "statistics"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/proteomics",
+  "licence": "MIT",
+  "validation": "14 tests in 2 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Read MaxQuant output",
+      "Log2 transform, quantile normalisation, imputation",
+      "Differential abundance with t-tests and volcano data",
+      "A full pipeline in one call"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {
+      "statistics": "*"
+    },
+    "functions": [
+      "full_pipeline",
+      "impute",
+      "intensities",
+      "load",
+      "log2_transform",
+      "preprocess",
+      "quantile_normalize",
+      "significant",
+      "ttest",
+      "volcano"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 2,
+      "functions": 14,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

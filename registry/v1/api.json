@@ -6,6 +6,8 @@
     "categories": "categories.json",
     "datasets": "datasets.json",
     "providers": "providers.json",
+    "packages": "packages.json",
+    "packageManifest": "manifests/packages/{name}-{version}.json",
     "entry": "entries/{kind}/{publisher}/{name}/{version}.json",
     "category": "categories/{category}.json"
   }

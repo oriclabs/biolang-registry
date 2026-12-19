@@ -3,9 +3,10 @@
   "category": {
     "id": "machine-learning",
     "title": "Machine Learning",
-    "count": 3,
+    "count": 4,
     "kinds": [
-      "lesson"
+      "lesson",
+      "package"
     ]
   },
   "entries": [
@@ -313,6 +314,87 @@
         "url": "https://www.modernstatisticswithr.com/",
         "order": 8,
         "chapter": "Predictive modelling - extrapolation"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "package",
+      "id": "oriclabs/clustering",
+      "name": "clustering",
+      "title": "Clustering",
+      "summary": "Cell and sample clustering: k-means, hierarchical, and graph-based Leiden/Louvain",
+      "publisher": "oriclabs",
+      "version": "0.1.0",
+      "status": "preview",
+      "verified": true,
+      "manifest": "https://registry.biolang.dev/v1/manifests/packages/clustering-0.1.0.json",
+      "manifestSha256": "654d8c456453298ba56e6a3e39e4bf465e48ecfd03ebb754bd2dff9a3a137f11",
+      "publishedAt": "2026-12-18",
+      "compatibility": {
+        "biolang": ">=1.9.1, <2.0.0",
+        "studio": null,
+        "runtimes": [
+          "cli",
+          "sdk",
+          "desktop"
+        ]
+      },
+      "categories": [
+        "machine-learning",
+        "single-cell"
+      ],
+      "tags": [
+        "clustering",
+        "kmeans",
+        "leiden",
+        "scrna",
+        "single-cell"
+      ],
+      "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/clustering",
+      "licence": "MIT",
+      "validation": "4 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+      "package": {
+        "features": [
+          "k-means, with an elbow scan over k",
+          "Hierarchical clustering (Ward and other linkages) and tree cutting",
+          "Leiden community detection on a graph",
+          "Silhouette scores per sample"
+        ],
+        "bundled": false,
+        "capabilities": null,
+        "dependencies": {},
+        "functions": [
+          "cut_tree",
+          "hierarchical",
+          "kmeans",
+          "kmeans_elbow",
+          "leiden",
+          "silhouette"
+        ],
+        "documented": 6,
+        "tests": {
+          "files": 1,
+          "functions": 4,
+          "passedOn": [
+            "1.9.1",
+            "1.9.2"
+          ]
+        },
+        "sdk": {
+          "typedMethods": [],
+          "plainNames": false,
+          "dynamicUse": [
+            "python",
+            "r",
+            "dotnet",
+            "go",
+            "dart"
+          ],
+          "registerPackage": [
+            "javascript",
+            "react-native"
+          ]
+        }
       }
     }
   ]

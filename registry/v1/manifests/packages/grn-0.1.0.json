@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/grn",
+  "version": "0.1.0",
+  "title": "Gene regulatory networks",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/grn/biolang.toml",
+      "bytes": 533,
+      "sha256": "cd078723f01aabfd121aebdb2c6952a30024718799e77c7a84eef0bd71ee3e89"
+    },
+    {
+      "path": "src/activity.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/grn/src/activity.bl",
+      "bytes": 1682,
+      "sha256": "08aceb85de855a3da1e452d8ffd2a5699a2448a72e3a6fa5e5f8b539ab7dcc31"
+    },
+    {
+      "path": "src/coexpr.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/grn/src/coexpr.bl",
+      "bytes": 2127,
+      "sha256": "3d0a8b238d6eb10c452a2e356d9a246597619f8d8380a339e96f95f2c67ee5f9"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/grn/src/mod.bl",
+      "bytes": 1236,
+      "sha256": "79a7e47f0a63ea1bef72b2decb8b7cb0e4d1175d48a67d4d564f0aa01cbfbcdf"
+    }
+  ],
+  "package": {
+    "description": "Gene regulatory network inference: co-expression and TF activity scoring (SCENIC-lite)",
+    "features": [
+      "Co-expression networks from transcription factors to targets",
+      "Regulon activity per cell",
+      "Top targets of a factor and top factors per cluster"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 6,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "coexpression",
+        "signature": "coexpression(obj, tf_indices, min_corr = 0.3)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "score_activity",
+        "signature": "score_activity(obj, regulons)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top_targets",
+        "signature": "top_targets(network, tf_idx, n = 20)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top_tfs_per_cluster",
+        "signature": "top_tfs_per_cluster(obj, n = 5)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

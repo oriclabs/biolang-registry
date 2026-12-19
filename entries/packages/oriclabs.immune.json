@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/immune",
+  "name": "immune",
+  "title": "Immune repertoires",
+  "summary": "Immune repertoire analysis: TCR/BCR VDJ parsing, clonotype diversity, expansion, V/J usage",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/immune-0.1.0.json",
+  "manifestSha256": "7279d406bd36f216157121662b1dca63aa49c9f5ce9e4f47cd9ccff11a97ed34",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "immunology",
+    "sequence-analysis"
+  ],
+  "tags": [],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/immune",
+  "licence": "MIT",
+  "validation": "10 tests in 1 test file, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Read TCR/BCR VDJ tables",
+      "Clonotype diversity and expanded clones",
+      "V and J gene usage, CDR3 lengths",
+      "Clones shared between samples"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "cdr3_lengths",
+      "diversity",
+      "expansion",
+      "load",
+      "shared",
+      "top_clones",
+      "vj_usage"
+    ],
+    "documented": 0,
+    "tests": {
+      "files": 1,
+      "functions": 10,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

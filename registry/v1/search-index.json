@@ -1402,6 +1402,534 @@
       "text": "oriclabs/stats4nr-redpine-ols statistics in natural resources: red-pine ols a bounded one-to-one exercise 14.1 port using 450 real tree observations and exact correlation, ols, and aic results. oriclabs ecology statistics data-analysis teaching ecology forestry linear regression cc by-nc-sa predict tree height from diameter fit ordinary least squares to forestry data calculate pearson correlation for tree measurements pearson correlation simple linear regression akaike information criterion red pine cloquet forestry center diameter at breast height tree height ols aic stats4nr redpine red pine height diameter forestry ols exercise read_csv cor lm map sum log    statistics-in-natural-resources statistics in natural resources: applications with r chapter 14 - exercise 14.1 red-pine ordinary least squares"
     },
     {
+      "id": "oriclabs/annotation",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Genomic annotation",
+      "summary": "Genomic annotation: GTF/GFF3 parsing, gene bodies, promoters, interval overlap, peak annotation",
+      "categories": [
+        "genomics",
+        "annotation"
+      ],
+      "tags": [],
+      "text": "oriclabs/annotation genomic annotation genomic annotation: gtf/gff3 parsing, gene bodies, promoters, interval overlap, peak annotation oriclabs genomics annotation       read gtf and gff3 files into gene tables and an id map gene bodies and promoter regions with set upstream and downstream sizes interval overlap between any two region tables annotate peaks with their nearest genes annotate genes id_map load overlap promoters"
+    },
+    {
+      "id": "oriclabs/apis",
+      "version": "1.10.0",
+      "kind": "package",
+      "title": "Clients for public biological databases",
+      "summary": "Clients for public biological databases: NCBI, Ensembl, UniProt and more",
+      "categories": [
+        "databases",
+        "api"
+      ],
+      "tags": [
+        "ncbi",
+        "ensembl",
+        "uniprot",
+        "databases",
+        "web"
+      ],
+      "text": "oriclabs/apis clients for public biological databases clients for public biological databases: ncbi, ensembl, uniprot and more oriclabs databases api ncbi ensembl uniprot databases web       ncbi (entrez, datasets, pubmed, sra, geo), ensembl (genes, sequence, vep, liftover), uniprot and pdb variants: clinvar, gnomad frequencies and cosmic expression and pathways: gtex, kegg, reactome, go (quickgo), string, open targets cbioportal studies, mutations, clinical data and expression; biomart queries; remote blast workflow catalogues: nf-core pipelines and galaxy tools; citations from crossref calls the services directly over https; installing a newer copy brings fixes before the next biolang biomart_query blast_remote cbio_clinical cbio_expression cbio_mutations cbio_studies cite clinvar_gene clinvar_lookup clinvar_pathogenic clinvar_search clinvar_variant cosmic_gene datasets_gene ensembl_gene ensembl_sequence ensembl_symbol ensembl_vep fetch_sra galaxy_categories galaxy_popular galaxy_search galaxy_tool geo_platforms geo_samples geo_search geo_series gnomad_freq gnomad_gene gnomad_populations gnomad_variant go_ancestors go_annotations go_children go_descendants go_parents go_term gtex_eqtls gtex_expression gtex_tissues gtex_top_tissues kegg_find kegg_get kegg_link liftover ncbi_fetch ncbi_gene ncbi_pubmed ncbi_search ncbi_sequence ncbi_summary nfcore_info nfcore_list nfcore_params nfcore_releases nfcore_search ot_associations ot_drugs ot_safety ot_target paper_score pdb_chains pdb_entity pdb_entry pdb_search pdb_sequence pubmed_abstract pubmed_search reactome_pathways reactome_search resolve string_enrichment string_network ucsc_genomes ucsc_sequence ucsc_tracks uniprot_entry uniprot_fasta uniprot_features uniprot_go uniprot_search"
+    },
+    {
+      "id": "oriclabs/atac",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Single-cell ATAC-seq",
+      "summary": "Sparse scATAC-seq quantification, TF-IDF/LSI, Harmony integration, clustering inputs, and quality control",
+      "categories": [
+        "single-cell",
+        "epigenomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/atac single-cell atac-seq sparse scatac-seq quantification, tf-idf/lsi, harmony integration, clustering inputs, and quality control oriclabs single-cell epigenomics       fragment, tss enrichment, nucleosome signal and frip metrics per cell, matching signac count fragments into peaks as a sparse matrix, merge samples on consensus peaks tf-idf and lsi, with checks of depth correlation harmony batch correction and a mixing score gene activity scores from fragments and a gtf activity consensus depth_cor detected_features filter_peaks fragment_metrics frip from_gtf harmony lsi merge_samples mixing_score nfr ngs101_part2_filter nucleosomes peak_metrics peaks peaks_sparse qc select_dimensions signac_nucleosome sizes tfidf top_features tss tss_metrics"
+    },
+    {
+      "id": "oriclabs/cellchat",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Cell-cell communication",
+      "summary": "Cell-cell communication analysis via ligand-receptor scoring",
+      "categories": [
+        "single-cell",
+        "networks"
+      ],
+      "tags": [],
+      "text": "oriclabs/cellchat cell-cell communication cell-cell communication analysis via ligand-receptor scoring oriclabs single-cell networks       built-in ligand-receptor database, resolved against your genes score communication between every pair of cell types top senders, receivers and pathways interactions between one sender and one receiver between lr_database pathways receivers resolve score score_pairs senders summary top singlecell"
+    },
+    {
+      "id": "oriclabs/celltypes",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Cell type annotation",
+      "summary": "Automated cell type annotation via reference atlas label transfer",
+      "categories": [
+        "single-cell",
+        "annotation"
+      ],
+      "tags": [],
+      "text": "oriclabs/celltypes cell type annotation automated cell type annotation via reference atlas label transfer oriclabs single-cell annotation       transfer labels from a reference atlas score marker gene sets per cell per-cell confidence and a list of low-confidence cells cell type counts confidence_table from_reference get_labels low_confidence score_markers top_type_per_cell type_counts singlecell"
+    },
+    {
+      "id": "oriclabs/chipseq",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "ChIP-seq and ATAC-seq peaks",
+      "summary": "ChIP-seq and ATAC-seq: peak merging, consensus peaks, FRiP score, TSS enrichment, annotation",
+      "categories": [
+        "epigenomics",
+        "genomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/chipseq chip-seq and atac-seq peaks chip-seq and atac-seq: peak merging, consensus peaks, frip score, tss enrichment, annotation oriclabs epigenomics genomics       read bed and narrowpeak files merge peaks and build consensus peaks across samples remove blacklisted regions frip, tss enrichment and peak size qc in one report annotate peaks with nearby genes annotate consensus filter_blacklist frip load_bed load_narrowpeak mean_peak_size merge n_peaks peak_sizes qc_report tss_score"
+    },
+    {
+      "id": "oriclabs/clustering",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Clustering",
+      "summary": "Cell and sample clustering: k-means, hierarchical, and graph-based Leiden/Louvain",
+      "categories": [
+        "machine-learning",
+        "single-cell"
+      ],
+      "tags": [
+        "clustering",
+        "kmeans",
+        "leiden",
+        "scrna",
+        "single-cell"
+      ],
+      "text": "oriclabs/clustering clustering cell and sample clustering: k-means, hierarchical, and graph-based leiden/louvain oriclabs machine-learning single-cell clustering kmeans leiden scrna single-cell       k-means, with an elbow scan over k hierarchical clustering (ward and other linkages) and tree cutting leiden community detection on a graph silhouette scores per sample cut_tree hierarchical kmeans kmeans_elbow leiden silhouette"
+    },
+    {
+      "id": "oriclabs/cnv",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Copy number variation",
+      "summary": "Copy number variation analysis: log2 ratios, CBS segmentation, CN calls, allele-specific CNV",
+      "categories": [
+        "genomics",
+        "cancer"
+      ],
+      "tags": [],
+      "text": "oriclabs/cnv copy number variation copy number variation analysis: log2 ratios, cbs segmentation, cn calls, allele-specific cnv oriclabs genomics cancer       log2 tumour/normal ratios circular binary segmentation copy number calls for a chosen ploidy allele-specific copy number from b-allele frequencies allelic call ratios segment summary"
+    },
+    {
+      "id": "oriclabs/crispr",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "CRISPR screens",
+      "summary": "CRISPR screen analysis: guide counting, MAGeCK scoring, gene essentiality, QC",
+      "categories": [
+        "functional-genomics",
+        "statistics"
+      ],
+      "tags": [],
+      "text": "oriclabs/crispr crispr screens crispr screen analysis: guide counting, mageck scoring, gene essentiality, qc oriclabs functional-genomics statistics       read guide count tables and check their quality log fold changes and mageck-style gene scores top hits and essential genes guide gc content essential guide_gc hits lfc load qc score"
+    },
+    {
+      "id": "oriclabs/deconvolution",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Bulk RNA-seq deconvolution",
+      "summary": "Bulk RNA-seq cell type deconvolution: NNLS, marker scoring, purity estimation",
+      "categories": [
+        "transcriptomics",
+        "single-cell"
+      ],
+      "tags": [],
+      "text": "oriclabs/deconvolution bulk rna-seq deconvolution bulk rna-seq cell type deconvolution: nnls, marker scoring, purity estimation oriclabs transcriptomics single-cell       cell type fractions per sample by non-negative least squares marker-based scoring when there is no reference tumour purity from the fractions correlation between cell types across samples correlation markers nnls purity run rnaseq"
+    },
+    {
+      "id": "oriclabs/differential",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Differential expression",
+      "summary": "Differential expression analysis for RNA-seq and single-cell data",
+      "categories": [
+        "transcriptomics",
+        "statistics"
+      ],
+      "tags": [
+        "rnaseq",
+        "differential",
+        "deseq",
+        "wilcoxon"
+      ],
+      "text": "oriclabs/differential differential expression differential expression analysis for rna-seq and single-cell data oriclabs transcriptomics statistics rnaseq differential deseq wilcoxon       deseq2-style size factors and normalisation count models from a design formula and contrast (rnaseq_de), and moderated tests for log data like limma welch and wald-style tests per gene single-cell markers: wilcoxon tests, auroc, pseudo-bulk auroc de_moderated de_wald de_welch de_wilcoxon deseq2_norm digamma marker_genes moderated_de pseudo_bulk pseudobulk_de rnaseq_de size_factors trigamma trigamma_inverse"
+    },
+    {
+      "id": "oriclabs/drug",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Drug response and synergy",
+      "summary": "Drug response analysis: IC50 fitting (4PL), Bliss/Loewe synergy, AUC, dose-response curves",
+      "categories": [
+        "pharmacology",
+        "statistics"
+      ],
+      "tags": [],
+      "text": "oriclabs/drug drug response and synergy drug response analysis: ic50 fitting (4pl), bliss/loewe synergy, auc, dose-response curves oriclabs pharmacology statistics       fit four-parameter dose-response curves for ic50 area under the curve bliss and loewe synergy rank compounds by potency auc bliss curve fit loewe rank"
+    },
+    {
+      "id": "oriclabs/grn",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Gene regulatory networks",
+      "summary": "Gene regulatory network inference: co-expression and TF activity scoring (SCENIC-lite)",
+      "categories": [
+        "networks",
+        "transcriptomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/grn gene regulatory networks gene regulatory network inference: co-expression and tf activity scoring (scenic-lite) oriclabs networks transcriptomics       co-expression networks from transcription factors to targets regulon activity per cell top targets of a factor and top factors per cluster coexpression score_activity top_targets top_tfs_per_cluster singlecell"
+    },
+    {
+      "id": "oriclabs/gwas",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "GWAS summary statistics",
+      "summary": "GWAS analysis: summary stat loading, Manhattan/QQ plot data, LD clumping, genome-wide significant loci",
+      "categories": [
+        "genetics",
+        "statistics"
+      ],
+      "tags": [],
+      "text": "oriclabs/gwas gwas summary statistics gwas analysis: summary stat loading, manhattan/qq plot data, ld clumping, genome-wide significant loci oriclabs genetics statistics       read summary statistics genome-wide significant hits and ld clumping into loci manhattan and qq plot data genomic inflation (lambda) clump hits lambda load manhattan qq statistics"
+    },
+    {
+      "id": "oriclabs/hic",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Hi-C chromatin conformation",
+      "summary": "Hi-C chromatin conformation: ICE normalization, insulation score, TAD boundary calling, distance decay",
+      "categories": [
+        "epigenomics",
+        "genomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/hic hi-c chromatin conformation hi-c chromatin conformation: ice normalization, insulation score, tad boundary calling, distance decay oriclabs epigenomics genomics       ice normalisation of contact matrices insulation scores and tad boundaries distance decay, expected contacts and observed/expected boundaries contact_table decay expected insulation normalize obs_over_expected ordered_table"
+    },
+    {
+      "id": "oriclabs/immune",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Immune repertoires",
+      "summary": "Immune repertoire analysis: TCR/BCR VDJ parsing, clonotype diversity, expansion, V/J usage",
+      "categories": [
+        "immunology",
+        "sequence-analysis"
+      ],
+      "tags": [],
+      "text": "oriclabs/immune immune repertoires immune repertoire analysis: tcr/bcr vdj parsing, clonotype diversity, expansion, v/j usage oriclabs immunology sequence-analysis       read tcr/bcr vdj tables clonotype diversity and expanded clones v and j gene usage, cdr3 lengths clones shared between samples cdr3_lengths diversity expansion load shared top_clones vj_usage"
+    },
+    {
+      "id": "oriclabs/llm",
+      "version": "1.10.0",
+      "kind": "package",
+      "title": "Large language models",
+      "summary": "Ask a large language model (Anthropic, OpenAI, Ollama or any OpenAI-compatible server) from BioLang",
+      "categories": [
+        "ai",
+        "api"
+      ],
+      "tags": [
+        "llm",
+        "chat",
+        "anthropic",
+        "openai",
+        "ollama"
+      ],
+      "text": "oriclabs/llm large language models ask a large language model (anthropic, openai, ollama or any openai-compatible server) from biolang oriclabs ai api llm chat anthropic openai ollama       ask anthropic, openai, ollama or any openai-compatible server attach records, lists and tables as context have the model write biolang code shows which model setup was found chat chat_code llm_models"
+    },
+    {
+      "id": "oriclabs/longread",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Long-read sequencing QC",
+      "summary": "Long-read sequencing QC: Nanopore/PacBio FASTQ stats, N50, length histograms, quality filtering",
+      "categories": [
+        "sequencing",
+        "data-quality"
+      ],
+      "tags": [],
+      "text": "oriclabs/longread long-read sequencing qc long-read sequencing qc: nanopore/pacbio fastq stats, n50, length histograms, quality filtering oriclabs sequencing data-quality       nanopore and pacbio read statistics and n50 read length histograms and quality distributions per-read gc content filter reads by length and quality filter gc_per_read length_hist n50 quality_dist stats"
+    },
+    {
+      "id": "oriclabs/metabolomics",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "LC-MS metabolomics",
+      "summary": "LC-MS metabolomics: m/z matching, isotope correction, feature grouping, pathway enrichment",
+      "categories": [
+        "metabolomics",
+        "pathways"
+      ],
+      "tags": [],
+      "text": "oriclabs/metabolomics lc-ms metabolomics lc-ms metabolomics: m/z matching, isotope correction, feature grouping, pathway enrichment oriclabs metabolomics pathways       match m/z values to a database within ppm group features by m/z and retention time natural isotope correction normalise, log-transform and test pathway enrichment enrich group isotopes log_transform match_mz normalize statistics"
+    },
+    {
+      "id": "oriclabs/methylation",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "DNA methylation",
+      "summary": "DNA methylation: beta/M-value conversion, DMR calling, CpG density, epigenetic clocks",
+      "categories": [
+        "epigenomics",
+        "statistics"
+      ],
+      "tags": [],
+      "text": "oriclabs/methylation dna methylation dna methylation: beta/m-value conversion, dmr calling, cpg density, epigenetic clocks oriclabs epigenomics statistics       convert between beta and m-values differential cpgs and dmr calling cpg density epigenetic clock ages from coefficients clock_age density diff_cpgs find_dmrs significant_cpgs to_beta to_mvalue statistics"
+    },
+    {
+      "id": "oriclabs/microbiome",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Microbiome analysis",
+      "summary": "Microbiome analysis: 16S/shotgun diversity, taxonomic profiling, differential abundance",
+      "categories": [
+        "microbiology",
+        "ecology"
+      ],
+      "tags": [],
+      "text": "oriclabs/microbiome microbiome analysis microbiome analysis: 16s/shotgun diversity, taxonomic profiling, differential abundance oriclabs microbiology ecology       alpha diversity (shannon and others) and beta diversity (bray-curtis and others) rarefaction relative abundance, prevalence filters, collapsing to a taxonomic level top taxa alpha alpha_table beta collapse filter_taxa rarefy rarefy_matrix rel_abundance top_taxa"
+    },
+    {
+      "id": "oriclabs/motif",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Transcription factor motifs",
+      "summary": "Transcription factor motif analysis: IUPAC scanning, PWM construction, motif enrichment",
+      "categories": [
+        "sequence-analysis",
+        "genomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/motif transcription factor motifs transcription factor motif analysis: iupac scanning, pwm construction, motif enrichment oriclabs sequence-analysis genomics       scan sequences with iupac patterns or position weight matrices build pwms and consensus sequences from aligned sites motif enrichment against a background gc content in windows consensus enrich gc iupac pwm scan statistics"
+    },
+    {
+      "id": "oriclabs/multimodal",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Multimodal single-cell integration",
+      "summary": "Multi-modal single-cell integration: CITE-seq, Multiome, Weighted Nearest Neighbor",
+      "categories": [
+        "single-cell",
+        "integration"
+      ],
+      "tags": [],
+      "text": "oriclabs/multimodal multimodal single-cell integration multi-modal single-cell integration: cite-seq, multiome, weighted nearest neighbor oriclabs single-cell integration       build a cite-seq object from rna and antibody counts normalise antibody (adt) counts weighted nearest neighbours for rna+protein and rna+atac cluster on the wnn graph cluster_wnn from_citeseq get_wnn normalize_adt wnn wnn_rna_atac singlecell"
+    },
+    {
+      "id": "oriclabs/network",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Biological networks",
+      "summary": "Biological network analysis: PPI networks, centrality, shortest paths, community detection, disease modules",
+      "categories": [
+        "networks",
+        "systems-biology"
+      ],
+      "tags": [],
+      "text": "oriclabs/network biological networks biological network analysis: ppi networks, centrality, shortest paths, community detection, disease modules oriclabs networks systems-biology       read string and csv interaction networks, filter by score degree, betweenness and hub genes shortest paths, connected components, subnetworks network enrichment of a gene list betweenness components degree enrichment filter_score hub_genes largest_component load_csv load_string path subnetwork"
+    },
+    {
+      "id": "oriclabs/notify",
+      "version": "1.10.0",
+      "kind": "package",
+      "title": "Notifications",
+      "summary": "Send a message to Slack, Microsoft Teams, Discord or Telegram, or through the provider BIOLANG_NOTIFY names",
+      "categories": [
+        "messaging",
+        "api"
+      ],
+      "tags": [
+        "notify",
+        "slack",
+        "teams",
+        "discord",
+        "telegram"
+      ],
+      "text": "oriclabs/notify notifications send a message to slack, microsoft teams, discord or telegram, or through the provider biolang_notify names oriclabs messaging api notify slack teams discord telegram       post to slack, microsoft teams, discord or telegram send a plain message or a record with title, status and fields one notify() call, sent wherever biolang_notify points webhook urls and tokens can come from environment variables and never appear in errors discord notify slack teams telegram"
+    },
+    {
+      "id": "oriclabs/oric",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Origins of replication",
+      "summary": "Origin of replication prediction for bacterial genomes",
+      "categories": [
+        "genomics",
+        "microbiology"
+      ],
+      "tags": [
+        "oric",
+        "replication",
+        "dnaa",
+        "gc-skew",
+        "microbiology"
+      ],
+      "text": "oriclabs/oric origins of replication origin of replication prediction for bacterial genomes oriclabs genomics microbiology oric replication dnaa gc-skew microbiology       gc skew and cumulative skew along a bacterial genome find dnaa boxes on both strands, allowing mismatches predict the origin and terminus of replication skew tables and plots at_content find_dnaa_boxes find_skew_maximum find_skew_minimum gc_skew_profile plot_skew predict_oric scan_oric_table"
+    },
+    {
+      "id": "oriclabs/pathway",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Pathway enrichment",
+      "summary": "Gene set enrichment analysis and over-representation using GO, KEGG, and Reactome",
+      "categories": [
+        "pathways",
+        "statistics"
+      ],
+      "tags": [
+        "gsea",
+        "ora",
+        "pathway",
+        "enrichment",
+        "go",
+        "kegg"
+      ],
+      "text": "oriclabs/pathway pathway enrichment gene set enrichment analysis and over-representation using go, kegg, and reactome oriclabs pathways statistics gsea ora pathway enrichment go kegg       over-representation analysis with fdr preranked gsea with leading-edge genes top pathways and text-mode plots bubble_plot fdr_filter gsea_preranked leading_edge ora plot_enrichment top_pathways"
+    },
+    {
+      "id": "oriclabs/phylo",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Phylogenetics",
+      "summary": "Phylogenetics: Newick tree parsing, pairwise distances, UPGMA tree building",
+      "categories": [
+        "phylogenetics",
+        "sequence-analysis"
+      ],
+      "tags": [],
+      "text": "oriclabs/phylo phylogenetics phylogenetics: newick tree parsing, pairwise distances, upgma tree building oriclabs phylogenetics sequence-analysis       read and write newick and nexus trees build trees by neighbour joining and upgma reroot, midpoint-root, ladderize, prune and keep tips distances, mrca, faith's pd and tree comparison build_nj build_upgma compare distance distance_matrix faith_pd from_nexus from_string keep_tips ladderize leaves load load_nexus mean_pairwise_distance midpoint_root mrca n_leaves nearest_taxon_distance prune reroot save save_nexus"
+    },
+    {
+      "id": "oriclabs/popgen",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Population genetics",
+      "summary": "Population genetics: HWE test, Fst, Tajima's D, LD (r²), allele frequency spectrum, nucleotide diversity",
+      "categories": [
+        "genetics",
+        "statistics"
+      ],
+      "tags": [],
+      "text": "oriclabs/popgen population genetics population genetics: hwe test, fst, tajima's d, ld (r²), allele frequency spectrum, nucleotide diversity oriclabs genetics statistics       hardy-weinberg tests fst, tajima's d, watterson's theta and nucleotide diversity linkage disequilibrium (r²) between sites and as a matrix allele frequency spectrum afs fst hwe ld ld_matrix pi tajima watterson_theta statistics variants"
+    },
+    {
+      "id": "oriclabs/proteomics",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Mass spectrometry proteomics",
+      "summary": "Mass spectrometry proteomics: MaxQuant loading, normalization, imputation, differential abundance",
+      "categories": [
+        "proteomics",
+        "statistics"
+      ],
+      "tags": [],
+      "text": "oriclabs/proteomics mass spectrometry proteomics mass spectrometry proteomics: maxquant loading, normalization, imputation, differential abundance oriclabs proteomics statistics       read maxquant output log2 transform, quantile normalisation, imputation differential abundance with t-tests and volcano data a full pipeline in one call full_pipeline impute intensities load log2_transform preprocess quantile_normalize significant ttest volcano statistics"
+    },
+    {
+      "id": "oriclabs/qpcr",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "RT-qPCR",
+      "summary": "RT-qPCR analysis: delta-delta Ct, efficiency, reference gene normalization, geNorm stability",
+      "categories": [
+        "molecular-biology",
+        "statistics"
+      ],
+      "tags": [],
+      "text": "oriclabs/qpcr rt-qpcr rt-qpcr analysis: delta-delta ct, efficiency, reference gene normalization, genorm stability oriclabs molecular-biology statistics       δct and δδct relative expression amplification efficiency from a dilution series normalise to reference genes genorm stability to choose the best reference best_reference dct ddct efficiency normalize stability"
+    },
+    {
+      "id": "oriclabs/rnaseq",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Bulk RNA-seq",
+      "summary": "Bulk RNA-seq: Salmon/featureCounts loading, normalization, QC, feeding into differential analysis",
+      "categories": [
+        "transcriptomics",
+        "data-quality"
+      ],
+      "tags": [],
+      "text": "oriclabs/rnaseq bulk rna-seq bulk rna-seq: salmon/featurecounts loading, normalization, qc, feeding into differential analysis oriclabs transcriptomics data-quality       read salmon, featurecounts and csv count tables filter low-count genes, library sizes tpm and size-factor normalisation sample correlation correlation filter_genes from_csv from_featurecounts from_salmon library_sizes normalize_sf normalize_tpm size_factors tpm differential"
+    },
+    {
+      "id": "oriclabs/rstats",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "R-style statistics names",
+      "summary": "Optional R-style statistical names backed by independently implemented BioLang methods",
+      "categories": [
+        "statistics",
+        "teaching"
+      ],
+      "tags": [
+        "statistics",
+        "r",
+        "compatibility",
+        "biostatistics"
+      ],
+      "text": "oriclabs/rstats r-style statistics names optional r-style statistical names backed by independently implemented biolang methods oriclabs statistics teaching statistics r compatibility biostatistics       r names for biolang's tests: t_test, wilcox_test, chisq_test, fisher_test, cor_test anova, kruskal-wallis, tukey and breslow-day lm_fit, survfit and p-value adjustment adjust_p aov breslow_day chisq_goodness chisq_test cor_test fisher_test kruskal_test lm_fit oneway_test survfit t_test tukey_test wilcox_test"
+    },
+    {
+      "id": "oriclabs/scref",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Reference single-cell methods",
+      "summary": "Reference single-cell methods (scanpy/scvi-tools/leidenalg) run reproducibly in containers",
+      "categories": [
+        "single-cell",
+        "reproducibility"
+      ],
+      "tags": [
+        "scrna-seq",
+        "scanpy",
+        "scvi",
+        "leiden",
+        "container",
+        "reproducible"
+      ],
+      "text": "oriclabs/scref reference single-cell methods reference single-cell methods (scanpy/scvi-tools/leidenalg) run reproducibly in containers oriclabs single-cell reproducibility scrna-seq scanpy scvi leiden container reproducible       run scanpy, scvi-tools and leidenalg in containers for exact reference results leiden clustering as scanpy does it scvi latent spaces and solo doublets checks for a container runtime and pulls images ahead available leidenalg_cluster pull scvi_latent solo_doublets"
+    },
+    {
+      "id": "oriclabs/singlecell",
+      "version": "0.2.0",
+      "kind": "package",
+      "title": "Single-cell RNA-seq",
+      "summary": "Single-cell RNA-seq analysis, donor-aware statistics, diagnostics, and publication-ready visualization",
+      "categories": [
+        "single-cell",
+        "transcriptomics"
+      ],
+      "tags": [
+        "scrna-seq",
+        "seurat",
+        "clustering",
+        "pseudotime",
+        "10x"
+      ],
+      "text": "oriclabs/singlecell single-cell rna-seq single-cell rna-seq analysis, donor-aware statistics, diagnostics, and publication-ready visualization oriclabs single-cell transcriptomics scrna-seq seurat clustering pseudotime 10x       read 10x data; qc, cell and gene filters, doublets normalise or sctransform, variable genes, pca, umap, neighbour graphs leiden and louvain clustering with stability sweeps markers like seurat's findmarkers and findallmarkers; harmony and anchor integration donor-aware pseudobulk de and composition tests; pseudotime seurat-style plots as svg: umap, feature, violin, dot, heatmaps, qc assert_valid cell_cycle center_batches cluster cluster_diagnostics cluster_leiden cluster_louvain cluster_stability composition_table dim_plot do_heatmap donor_gene_table dot_plot doublets expr_dotplot feature_plot filter_cells filter_genes find_all_markers find_integration_anchors find_markers flag_doublets from_matrix gene_module_score get_barcodes get_clusters get_doublet_scores get_genes get_hvg_genes get_matrix get_norm_matrix get_pseudotime harmony integrate integrate_data integrate_from_column load marker_table merge n_cells n_genes neighbors normalize order_by_pseudotime paired_composition_test paired_pseudobulk_de plot_cluster_stability plot_composition plot_de_overlap plot_donor_expression plot_elbow plot_embedding plot_enrichment plot_feature plot_feature_split plot_group_heatmap plot_ma plot_markers plot_pca plot_proportions plot_pseudobulk_pca plot_qc_dashboard plot_qc_scatter plot_qc_violin plot_silhouette plot_umap plot_violin plot_volcano pseudobulk pseudobulk_profiles pseudotime pseudotime_bins qc ranked_genes run_pca run_umap scale sctransform select_integration_features smooth_along_pseudotime standard summary sweep validate variable_genes vln_plot"
+    },
+    {
+      "id": "oriclabs/spatial",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Spatial transcriptomics",
+      "summary": "Spatial transcriptomics analysis: spatially variable genes, neighborhood enrichment, ligand-receptor overlay",
+      "categories": [
+        "spatial",
+        "transcriptomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/spatial spatial transcriptomics spatial transcriptomics analysis: spatially variable genes, neighborhood enrichment, ligand-receptor overlay oriclabs spatial transcriptomics       attach spot or cell coordinates spatial neighbour graphs spatially variable genes niche enrichment between clusters get_coords load_coords neighbors niche_enrichment set_coords top_neighbors_of top_svg variable_genes singlecell cellchat"
+    },
+    {
       "id": "oriclabs/statdata",
       "version": "0.1.0",
       "kind": "package",
@@ -1420,6 +1948,81 @@
         "regression"
       ],
       "text": "oriclabs/statdata statistics teaching datasets versioned real-world datasets used by statistics, plainly, with source and transformation provenance. oriclabs statistics teaching datasets real data provenance epidemiology survival regression      "
+    },
+    {
+      "id": "oriclabs/statistics",
+      "version": "0.2.0",
+      "kind": "package",
+      "title": "Explainable statistics",
+      "summary": "Explainable exploratory statistics, visual guidance, tests, resampling, and multiple-testing correction",
+      "categories": [
+        "statistics",
+        "teaching"
+      ],
+      "tags": [
+        "statistics",
+        "biostatistics",
+        "exploration",
+        "visualization"
+      ],
+      "text": "oriclabs/statistics explainable statistics explainable exploratory statistics, visual guidance, tests, resampling, and multiple-testing correction oriclabs statistics teaching statistics biostatistics exploration visualization       explore data: profiles, missingness, distribution shape, ascii and svg plots compare groups and relationships, with a test chosen and explained diagnostics for linear, logistic, cox and mixed models bayesian proportions and rates; meta-analysis summaries bootstrap, permutation tests, bonferroni and benjamini-hochberg explanations of each result for learning associations bayes_compare_proportions bayes_proportion bayes_rate bh bonferroni bootstrap categorical categorical_plot chi2 cluster_diagnostics compare compare_groups compare_many count_association cox_diagnostics decision_map design_check distribution_ascii distribution_clues distribution_plot dose_response explain explain_task explore facet_plot fisher glm_diagnostics group_plot guide inflation kappa limits_of_agreement linear_diagnostic_plot linear_diagnostics mean_ci means meta_summary missingness missingness_plot multiple_linear_diagnostics normal_diagram normal_qq_plot normalization_guide numeric_relationship omics_profile overview_ascii paired_change pearson permtest prediction_interval preprocessing preview_transform profile proportion_ci random_intercept_model relationship relationship_plot report risk_comparison robust_linear_diagnostics scan shape show significant stratified_association survival_summary task_catalog time_series_diagnostics uncertainty visualize weighted_summary"
+    },
+    {
+      "id": "oriclabs/structure",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Protein structure",
+      "summary": "Protein structure analysis: PDB and mmCIF files, RMSD and superposition, contact maps, secondary structure, torsion angles, solvent-accessible surface, AlphaFold confidence",
+      "categories": [
+        "structural-biology",
+        "proteomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/structure protein structure protein structure analysis: pdb and mmcif files, rmsd and superposition, contact maps, secondary structure, torsion angles, solvent-accessible surface, alphafold confidence oriclabs structural-biology proteomics       read pdb and mmcif files chains, residues, backbone and c-alpha atoms rmsd and superposition contact maps, torsions and ramachandran data secondary structure, surface and alphafold confidence backbone ca_atoms chain confidence contacts coords load ramachandran residues rmsd ss ss_composition superposed surface torsions"
+    },
+    {
+      "id": "oriclabs/survival",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "Survival analysis",
+      "summary": "Kaplan-Meier survival curves and Cox proportional hazards models",
+      "categories": [
+        "clinical",
+        "statistics"
+      ],
+      "tags": [
+        "survival",
+        "kaplan-meier",
+        "cox",
+        "clinical"
+      ],
+      "text": "oriclabs/survival survival analysis kaplan-meier survival curves and cox proportional hazards models oriclabs clinical statistics survival kaplan-meier cox clinical       kaplan-meier curves with confidence intervals, overall and by group log-rank tests, median and restricted mean survival cox proportional hazards, one covariate or many, with hazard ratio tables harrell's c-index c_index cox cox_univariate hazard_ratio_table km km_by_group km_compare median_survival restricted_mean"
+    },
+    {
+      "id": "oriclabs/variants",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "VCF variants",
+      "summary": "VCF variant analysis: parsing, filtering, annotation, Ti/Tv ratio, allele frequencies",
+      "categories": [
+        "genetics",
+        "genomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/variants vcf variants vcf variant analysis: parsing, filtering, annotation, ti/tv ratio, allele frequencies oriclabs genetics genomics       read vcf files, filtered by quality and pass snps, indels, regions and chromosomes common and rare variants by allele frequency ti/tv ratio, allele frequency spectrum and qc report afs by_chrom common filter in_region indels_only info_value load load_filtered qc_report rare snps_only summary titv"
+    },
+    {
+      "id": "oriclabs/velocity",
+      "version": "0.1.0",
+      "kind": "package",
+      "title": "RNA velocity",
+      "summary": "RNA velocity: infer transcriptional dynamics from spliced/unspliced counts",
+      "categories": [
+        "single-cell",
+        "transcriptomics"
+      ],
+      "tags": [],
+      "text": "oriclabs/velocity rna velocity rna velocity: infer transcriptional dynamics from spliced/unspliced counts oriclabs single-cell transcriptomics       add spliced and unspliced layers estimate rna velocity per cell project velocities onto an embedding as arrows estimate get_arrows get_velocity project with_layers singlecell"
     },
     {
       "id": "oriclabs/direct-https",

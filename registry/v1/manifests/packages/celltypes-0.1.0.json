@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/celltypes",
+  "version": "0.1.0",
+  "title": "Cell type annotation",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/celltypes/biolang.toml",
+      "bytes": 523,
+      "sha256": "4c0fa25715ebe51b577558ca7b220c92c09339070740a81a1174126f283fe1d5"
+    },
+    {
+      "path": "src/classify.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/celltypes/src/classify.bl",
+      "bytes": 1946,
+      "sha256": "5f24cd3e33fd9e20a4f0e4c73536e105a489a231041bea0789c2f1d5f6a202c8"
+    },
+    {
+      "path": "src/markers.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/celltypes/src/markers.bl",
+      "bytes": 1711,
+      "sha256": "e80606c3f7aa9c7a179d92967d71c6808372c056278c69c57a7cdcddba90d6a1"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/celltypes/src/mod.bl",
+      "bytes": 1114,
+      "sha256": "b5701cab0927f8192881656251d5d87b4a44fa761c1a936eee88585bf45f38ff"
+    }
+  ],
+  "package": {
+    "description": "Automated cell type annotation via reference atlas label transfer",
+    "features": [
+      "Transfer labels from a reference atlas",
+      "Score marker gene sets per cell",
+      "Per-cell confidence and a list of low-confidence cells",
+      "Cell type counts"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 7,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "confidence_table",
+        "signature": "confidence_table(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "from_reference",
+        "signature": "from_reference(obj, ref_matrix, ref_labels)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "get_labels",
+        "signature": "get_labels(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "low_confidence",
+        "signature": "low_confidence(obj, t = 0.6)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "score_markers",
+        "signature": "score_markers(obj, marker_sets)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top_type_per_cell",
+        "signature": "top_type_per_cell(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "type_counts",
+        "signature": "type_counts(obj)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

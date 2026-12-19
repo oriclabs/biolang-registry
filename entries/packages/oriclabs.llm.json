@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/llm",
+  "name": "llm",
+  "title": "Large language models",
+  "summary": "Ask a large language model (Anthropic, OpenAI, Ollama or any OpenAI-compatible server) from BioLang",
+  "publisher": "oriclabs",
+  "version": "1.10.0",
+  "status": "stable",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/llm-1.10.0.json",
+  "manifestSha256": "f0f5ba7b29559ebafdea7dddf9253c44d4ecd0c79c65ffdb933bcba7269ca312",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.10.0, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop",
+      "browser"
+    ]
+  },
+  "categories": [
+    "ai",
+    "api"
+  ],
+  "tags": [
+    "llm",
+    "chat",
+    "anthropic",
+    "openai",
+    "ollama"
+  ],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/llm",
+  "licence": "MIT",
+  "validation": "Tested in BioLang's own test suite against local mock servers; CI runs them on every commit",
+  "package": {
+    "features": [
+      "Ask Anthropic, OpenAI, Ollama or any OpenAI-compatible server",
+      "Attach records, lists and tables as context",
+      "Have the model write BioLang code",
+      "Shows which model setup was found"
+    ],
+    "bundled": true,
+    "capabilities": [
+      "net-read",
+      "net-write",
+      "env"
+    ],
+    "dependencies": {},
+    "functions": [
+      "chat",
+      "chat_code",
+      "llm_models"
+    ],
+    "documented": 3,
+    "tests": {
+      "files": 0,
+      "functions": 0,
+      "passedOn": []
+    },
+    "sdk": {
+      "typedMethods": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "plainNames": true,
+      "dynamicUse": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "registerPackage": []
+    }
+  }
+}

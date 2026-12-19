@@ -1,0 +1,726 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/apis",
+  "version": "1.10.0",
+  "title": "Clients for public biological databases",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/biolang.toml",
+      "bytes": 1427,
+      "sha256": "c7ce1eb42567408931cc354221cacc7934c173d860f4a5fbc340ec2acfa0d291"
+    },
+    {
+      "path": "src/biomart.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/biomart.bl",
+      "bytes": 2669,
+      "sha256": "d40367f0105dca2f9782e431e7d6a340a5582b3d17c369b82a0c3287d387bbd2"
+    },
+    {
+      "path": "src/blast.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/blast.bl",
+      "bytes": 2744,
+      "sha256": "c054d54ca214507647b12fd3d8b79b46daa1ac17f6155c61c7ce25023a2d5d2a"
+    },
+    {
+      "path": "src/cbioportal.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/cbioportal.bl",
+      "bytes": 5177,
+      "sha256": "de5f301aa47cd139140666a3b11f1781dc1ecb35ca86b3799de369406ac5d97e"
+    },
+    {
+      "path": "src/clinvar.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/clinvar.bl",
+      "bytes": 7731,
+      "sha256": "8a624000b9922e99b525d0c0c0fd1b44378c2ede096a4fd3d6db57e436f16d68"
+    },
+    {
+      "path": "src/common.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/common.bl",
+      "bytes": 1527,
+      "sha256": "9b5af004af4afe69b9d4730dbd8a3aa05343120781fd5928d016a25dd46491aa"
+    },
+    {
+      "path": "src/cosmic.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/cosmic.bl",
+      "bytes": 2336,
+      "sha256": "3a9abf553aecc0ca044a28d35e4526a552e137c47b00fe0f4168f46ef2c85631"
+    },
+    {
+      "path": "src/crossref.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/crossref.bl",
+      "bytes": 4204,
+      "sha256": "870580917682a3d0c58c9d4f6fdebf5923f7b08ac6f8d534d81a164f0ebb022a"
+    },
+    {
+      "path": "src/ensembl.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/ensembl.bl",
+      "bytes": 7764,
+      "sha256": "7bcbf860e1b47478a02692ff450378c4b5d1b9699c69aaacc3e166e3ee9ddf6f"
+    },
+    {
+      "path": "src/galaxy.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/galaxy.bl",
+      "bytes": 6372,
+      "sha256": "eb8d4ca52b8d15f7990f688b3b4eeee3e37a26ed4282ee344dc7a477350a9c70"
+    },
+    {
+      "path": "src/geo.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/geo.bl",
+      "bytes": 6025,
+      "sha256": "324cea51f60da37cb4d58dce2aae4a69735e73dac4ec1c7fa35f1a38c5f757e7"
+    },
+    {
+      "path": "src/gnomad.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/gnomad.bl",
+      "bytes": 10964,
+      "sha256": "550b68be6dcbd29eece78766df37877e8d0eb54dbb42a1ed1185b67b5f52e541"
+    },
+    {
+      "path": "src/go.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/go.bl",
+      "bytes": 6191,
+      "sha256": "6f2fcbb67c18b2bb43b881ca8820dece7ca421c29933a38405e8394f3680aa02"
+    },
+    {
+      "path": "src/gtex.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/gtex.bl",
+      "bytes": 10037,
+      "sha256": "78d9766b0e6b42a31ef83d2db69bc2d4d20c54355db8930b44a92258dcd9fb86"
+    },
+    {
+      "path": "src/kegg.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/kegg.bl",
+      "bytes": 1763,
+      "sha256": "52c3752b04934e2e8fc0358306f4b70112a6fe6fb6617fe16df0ad36626c1696"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/mod.bl",
+      "bytes": 27983,
+      "sha256": "ae06432386eb6cbe5f29a0442af61882615393c5a676b3175f9d30bff1e618af"
+    },
+    {
+      "path": "src/ncbi.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/ncbi.bl",
+      "bytes": 4030,
+      "sha256": "899bd6af34ba44f37f29d31e256e76ff9c74aec145fdf1e3efd2e4e4a4a05596"
+    },
+    {
+      "path": "src/ncbi_datasets.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/ncbi_datasets.bl",
+      "bytes": 1990,
+      "sha256": "aff625a53f2ca073e2599e2a69cd9d7df18952425b9f4ecdc02e59f8fb199606"
+    },
+    {
+      "path": "src/nfcore.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/nfcore.bl",
+      "bytes": 9380,
+      "sha256": "178919acf665a0fc9e677c3e132062b18de3220a27cacca864f4280bb067772a"
+    },
+    {
+      "path": "src/opentargets.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/opentargets.bl",
+      "bytes": 8717,
+      "sha256": "2bd27c929d0705ce283fb5d86f683de4b803ee6b2229f6a098183315c2cf1334"
+    },
+    {
+      "path": "src/paper_score.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/paper_score.bl",
+      "bytes": 3504,
+      "sha256": "42579c2ec81aa4c38088a994dd295ad74d1c37fdc99b68118871b7fd767fd77f"
+    },
+    {
+      "path": "src/pdb.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/pdb.bl",
+      "bytes": 6185,
+      "sha256": "b0831be5e320221cd81963f189204088b62d56452c04284820721ead7d2b8bcd"
+    },
+    {
+      "path": "src/pubmed.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/pubmed.bl",
+      "bytes": 1572,
+      "sha256": "862609224313922f0d08e1b3263da42ebcf3fb825bc7ff94fecc8629f2dfdaa4"
+    },
+    {
+      "path": "src/reactome.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/reactome.bl",
+      "bytes": 3952,
+      "sha256": "bdefcc62046aecdf0a0522c265b9db9cd4d7eda984a36c26916b8dbc396a5f22"
+    },
+    {
+      "path": "src/resolve.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/resolve.bl",
+      "bytes": 7054,
+      "sha256": "33d4714fd5d7235fdd1ec4f5802ab901cfadc7c1dcb5b080e070ff90ec98ee86"
+    },
+    {
+      "path": "src/sra.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/sra.bl",
+      "bytes": 5020,
+      "sha256": "33586a15c4af7145bf73296298c2f60debb4cc135a8964a1dd54a0a6af2c2ac3"
+    },
+    {
+      "path": "src/string_db.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/string_db.bl",
+      "bytes": 2802,
+      "sha256": "5d18169768724ea781bf37f197441f7868ab96900c6ae4ef5918ea9db4440ea1"
+    },
+    {
+      "path": "src/ucsc.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/ucsc.bl",
+      "bytes": 2774,
+      "sha256": "560739a39f1c8056f52bc536ce24619b11599c5a82a89e00b9544abbfd845c9e"
+    },
+    {
+      "path": "src/uniprot.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/apis/src/uniprot.bl",
+      "bytes": 4912,
+      "sha256": "45bb208c684b6831673bd164ead7292d278dd47ed67a76259272a6c73bd5e2cc"
+    }
+  ],
+  "package": {
+    "description": "Clients for public biological databases: NCBI, Ensembl, UniProt and more",
+    "features": [
+      "NCBI (Entrez, Datasets, PubMed, SRA, GEO), Ensembl (genes, sequence, VEP, liftover), UniProt and PDB",
+      "Variants: ClinVar, gnomAD frequencies and COSMIC",
+      "Expression and pathways: GTEx, KEGG, Reactome, GO (QuickGO), STRING, Open Targets",
+      "cBioPortal studies, mutations, clinical data and expression; BioMart queries; remote BLAST",
+      "Workflow catalogues: nf-core pipelines and Galaxy tools; citations from Crossref",
+      "Calls the services directly over HTTPS; installing a newer copy brings fixes before the next BioLang"
+    ],
+    "keywords": [
+      "ncbi",
+      "ensembl",
+      "uniprot",
+      "databases",
+      "web"
+    ],
+    "biolang": ">=1.10.0, <2.0.0",
+    "capabilities": [
+      "net-read",
+      "net-write",
+      "env"
+    ],
+    "dependencies": {},
+    "bundled": true,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "plainNames": true,
+      "dynamicUse": [
+        "python",
+        "r",
+        "javascript",
+        "dotnet",
+        "go",
+        "dart",
+        "react-native"
+      ],
+      "registerPackage": []
+    },
+    "tests": {
+      "files": 27,
+      "functions": 195,
+      "passedOn": []
+    },
+    "exports": [
+      {
+        "name": "biomart_query",
+        "signature": "biomart_query(dataset, attributes, filters) -> List[List[Str]]",
+        "summary": "Runs an Ensembl BioMart query on a dataset (e.g. hsapiens_gene_ensembl) with a list of attribute names and a list of [filter, value] pairs, returning each result row as a list of strings.",
+        "returns": "List[List[Str]]"
+      },
+      {
+        "name": "blast_remote",
+        "signature": "blast_remote(sequence, database = nil) -> Record",
+        "summary": "Submits a sequence to NCBI BLAST (blastn for nucleotides, else blastp) and returns {program, database, query_length, rid, submitted, status_url, results_url} or an error field; results are not waited for.",
+        "returns": "Record"
+      },
+      {
+        "name": "cbio_clinical",
+        "signature": "cbio_clinical(study_id) -> List[Record]",
+        "summary": "Returns the clinical data of every sample in a cBioPortal study as records {sample_id, patient_id, attribute, value}, one record per attribute.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "cbio_expression",
+        "signature": "cbio_expression(study_id, gene, max = 500) -> List[Record]",
+        "summary": "Returns mRNA expression of a gene across samples of a cBioPortal study (its <study>_rna_seq_v2_mrna profile) as up to `max` (default 500) records {sample_id, gene, value}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "cbio_mutations",
+        "signature": "cbio_mutations(study_id, gene) -> List[Record]",
+        "summary": "Returns the mutations in a gene for a cBioPortal study as records {sample_id, gene, protein_change, mutation_type, chromosome, start_position, ref_allele, alt_allele, variant_classification}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "cbio_studies",
+        "signature": "cbio_studies(keyword = nil) -> List[Record]",
+        "summary": "Lists up to 50 cBioPortal cancer studies, optionally filtered by keyword, as records {study_id, name, description, cancer_type, reference_genome, n_samples}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "cite",
+        "signature": "cite(doi, style = \"all\") -> Str|Record",
+        "summary": "Fetches a DOI's metadata from Crossref and returns the citation in one style (apa, vancouver, harvard, bibtex or bib, ris) as a Str, or with no style a record {title, authors, year, journal, doi, apa, vancouver, harvard, bibtex, ris}.",
+        "returns": "Str|Record"
+      },
+      {
+        "name": "clinvar_gene",
+        "signature": "clinvar_gene(gene, max = 20) -> List[Record]",
+        "summary": "Returns up to `max` (default 20) ClinVar variants in a gene (symbol) as records {uid, variation_name, gene, clinical_significance, review_status, conditions, accessions}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "clinvar_lookup",
+        "signature": "clinvar_lookup(query) -> Record",
+        "summary": "Searches ClinVar and returns the first hit as {id, title, clinical_significance, review_status, gene, conditions, variation_type}, or an error field when nothing matches.",
+        "returns": "Record"
+      },
+      {
+        "name": "clinvar_pathogenic",
+        "signature": "clinvar_pathogenic(gene, max = 20) -> List[Record]",
+        "summary": "Returns up to `max` (default 20) pathogenic or likely pathogenic ClinVar variants in a gene (symbol), as records like clinvar_search's.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "clinvar_search",
+        "signature": "clinvar_search(query, max = 20) -> List[Record]",
+        "summary": "Searches ClinVar with an Entrez query and returns up to `max` (default 20) variants as records {uid, variation_name, gene, clinical_significance, review_status, conditions, accessions}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "clinvar_variant",
+        "signature": "clinvar_variant(variation_id) -> Record",
+        "summary": "Fetches one ClinVar variant by variation ID and returns {uid, variation_name, gene, clinical_significance, review_status, conditions, accessions}; errors if ClinVar has no such record.",
+        "returns": "Record"
+      },
+      {
+        "name": "cosmic_gene",
+        "signature": "cosmic_gene(gene) -> List[Record]",
+        "summary": "Returns COSMIC mutations in a gene as records {id, gene, cds, aa, primary_site, mutation_type, count}; needs the COSMIC_API_KEY environment variable.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "datasets_gene",
+        "signature": "datasets_gene(symbol, taxon = \"human\") -> List[Record]",
+        "summary": "Looks up a gene symbol in NCBI Datasets for a taxon (default human) and returns records {gene_id, symbol, description, taxname, chromosome, gene_type}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "ensembl_gene",
+        "signature": "ensembl_gene(id) -> Record",
+        "summary": "Looks up an Ensembl gene ID (e.g. ENSG00000141510) and returns its symbol, description, species, biotype, chromosome, 1-based start and end, strand and canonical transcript.",
+        "returns": "Record"
+      },
+      {
+        "name": "ensembl_sequence",
+        "signature": "ensembl_sequence(id, type = \"genomic\") -> Record{id, seq, molecule}",
+        "summary": "Fetches the sequence of an Ensembl ID; type is genomic (default), cdna, cds or protein (cds and protein need a transcript ID), returned as {id, seq, molecule} with seq a Str.",
+        "returns": "Record{id, seq, molecule}"
+      },
+      {
+        "name": "ensembl_symbol",
+        "signature": "ensembl_symbol(species, symbol) -> Record{id, symbol, description, species, biotype, chromosome, start, end, strand, canonical_transcript}",
+        "summary": "Looks up a gene by species (e.g. homo_sapiens) and symbol in Ensembl and returns the same record as ensembl_gene, with 1-based start and end.",
+        "returns": "Record{id, symbol, description, species, biotype, chromosome, start, end, strand, canonical_transcript}"
+      },
+      {
+        "name": "ensembl_vep",
+        "signature": "ensembl_vep(hgvs) -> List[Record]",
+        "summary": "Runs the Ensembl Variant Effect Predictor on a human HGVS notation and returns records {allele_string, most_severe_consequence, transcript_consequences}, each consequence {gene_id, transcript_id, impact, consequences}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "fetch_sra",
+        "signature": "fetch_sra(accession) -> Record",
+        "summary": "Looks up an SRA accession through NCBI E-utilities and returns {accession, title, platform, strategy, source, organism, total_runs, total_bases, download_cmd}, or an error field when nothing is found.",
+        "returns": "Record"
+      },
+      {
+        "name": "galaxy_categories",
+        "signature": "galaxy_categories() -> List[Record]",
+        "summary": "Lists the Galaxy ToolShed tool categories as records {name, description}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "galaxy_popular",
+        "signature": "galaxy_popular(limit = 20) -> List[Record]",
+        "summary": "Returns the `limit` (default 20) most-downloaded Galaxy ToolShed repositories as records {name, owner, description, downloads, approved, last_updated, url}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "galaxy_search",
+        "signature": "galaxy_search(query, limit = 25) -> List[Record]",
+        "summary": "Searches Galaxy ToolShed repositories and returns up to `limit` (default 25) records {name, owner, description, downloads, approved, last_updated, url}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "galaxy_tool",
+        "signature": "galaxy_tool(owner, name) -> Record{name, owner, description, downloads, approved, url, created, last_updated}",
+        "summary": "Fetches one Galaxy ToolShed repository by owner and name and returns its description, download count, approval, URL and creation and update times.",
+        "returns": "Record{name, owner, description, downloads, approved, url, created, last_updated}"
+      },
+      {
+        "name": "geo_platforms",
+        "signature": "geo_platforms(organism, max = 20) -> List[Record]",
+        "summary": "Lists up to `max` (default 20) GEO platforms for an organism as records {accession, title, organism, technology, n_samples}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "geo_samples",
+        "signature": "geo_samples(series, max = 50) -> List[Record]",
+        "summary": "Lists up to `max` (default 50) samples of a GEO series as records {accession, title, source, organism, characteristics}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "geo_search",
+        "signature": "geo_search(query, max = 20) -> List[Record]",
+        "summary": "Searches GEO DataSets with a text query and returns up to `max` (default 20) records {accession, title, summary, organism, n_samples, platform, pubmed_ids}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "geo_series",
+        "signature": "geo_series(accession) -> Record",
+        "summary": "Fetches a GEO series by accession (e.g. GSE2553) and returns {accession, title, summary, organism, n_samples, platform, pubmed_ids}; platform lists GPL IDs separated by \";\".",
+        "returns": "Record"
+      },
+      {
+        "name": "gnomad_freq",
+        "signature": "gnomad_freq(rsid) -> Record{rsid, gene, ref, alt, genome_af, exome_af}",
+        "summary": "Queries myvariant.info for a variant ID and returns its gene, ref and alt alleles and gnomAD genome and exome allele frequencies; fields are nil when there is no hit.",
+        "returns": "Record{rsid, gene, ref, alt, genome_af, exome_af}"
+      },
+      {
+        "name": "gnomad_gene",
+        "signature": "gnomad_gene(gene, dataset = \"gnomad_r4\") -> Record{gene_id, gene_name, variants}",
+        "summary": "Returns every gnomAD variant in a gene symbol (GRCh38) for a dataset (default gnomad_r4) as {gene_id, gene_name, variants}, each variant the record gnomad_variant returns.",
+        "returns": "Record{gene_id, gene_name, variants}"
+      },
+      {
+        "name": "gnomad_populations",
+        "signature": "gnomad_populations(variant_id, dataset = \"gnomad_r4\") -> List[Record]",
+        "summary": "Returns per-population allele frequencies of a gnomAD variant (chrom-pos-ref-alt, e.g. 1-55516888-G-GA) as records {population, af, ac, an, n_homozygotes}; dataset defaults to gnomad_r4.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "gnomad_variant",
+        "signature": "gnomad_variant(variant_id, dataset = \"gnomad_r4\") -> Record{variant_id, chrom, pos, ref, alt, af, ac, an, n_homozygotes, consequence, lof, gene, dataset}",
+        "summary": "Fetches a gnomAD variant by chrom-pos-ref-alt ID (e.g. 1-55516888-G-GA) and returns its allele frequency, counts, homozygote count, consequence and LoF call; dataset defaults to gnomad_r4.",
+        "returns": "Record{variant_id, chrom, pos, ref, alt, af, ac, an, n_homozygotes, consequence, lof, gene, dataset}"
+      },
+      {
+        "name": "go_ancestors",
+        "signature": "go_ancestors(go_id) -> List[Record]",
+        "summary": "Returns every ancestor of a GO term from QuickGO as records {id, name, aspect, definition, is_obsolete}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "go_annotations",
+        "signature": "go_annotations(gene, limit = 25) -> List[Record]",
+        "summary": "Returns up to `limit` (default 25) QuickGO annotations for a gene product (UniProt accession, or a human symbol resolved to its reviewed UniProt entry) as records {go_id, go_name, aspect, evidence, gene_product_id}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "go_children",
+        "signature": "go_children(go_id) -> List[Record]",
+        "summary": "Returns the direct children of a GO term from QuickGO as records {id, name, aspect, definition, is_obsolete}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "go_descendants",
+        "signature": "go_descendants(go_id) -> List[Record]",
+        "summary": "Returns every descendant of a GO term from QuickGO as records {id, name, aspect, definition, is_obsolete}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "go_parents",
+        "signature": "go_parents(go_id) -> List[Record]",
+        "summary": "Returns the direct parents of a GO term from QuickGO as records {id, name, aspect, definition, is_obsolete}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "go_term",
+        "signature": "go_term(go_id) -> Record",
+        "summary": "Looks up a GO term by ID (e.g. GO:0008150) in QuickGO and returns its name, aspect, definition and whether it is obsolete.",
+        "returns": "Record"
+      },
+      {
+        "name": "gtex_eqtls",
+        "signature": "gtex_eqtls(gencode_id, tissue) -> List[Record]",
+        "summary": "Returns every significant GTEx single-tissue eQTL for a gene (versioned GENCODE ID; a symbol or unversioned Ensembl ID is resolved first, and an unknown one is an error) in a tissue (e.g. Whole_Blood) as records {gencode_id, gene_symbol, tissue_id, variant_id, rs_id, chr, pos, nes, p_value, q_value}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "gtex_expression",
+        "signature": "gtex_expression(gene) -> List[Record]",
+        "summary": "Returns the median TPM of a gene in every GTEx tissue as records {gencode_id, gene_symbol, tissue_id, median, unit, dataset_id}; a symbol or unversioned Ensembl ID is resolved to its GENCODE ID first, and a gene or version GTEx does not have is an error.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "gtex_tissues",
+        "signature": "gtex_tissues() -> List[Record]",
+        "summary": "Lists the GTEx tissues as records {tissue_id, tissue_name, tissue_site, sample_count, color_hex}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "gtex_top_tissues",
+        "signature": "gtex_top_tissues(gene, n = 10) -> List[Record]",
+        "summary": "Returns the `n` (default 10) GTEx tissues with the highest median TPM for a gene, highest first, as records {gencode_id, gene_symbol, tissue_id, median, unit, dataset_id}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "kegg_find",
+        "signature": "kegg_find(db, query) -> List[Record]",
+        "summary": "Searches a KEGG database (e.g. genes, pathway, compound) for a keyword and returns records {id, description}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "kegg_get",
+        "signature": "kegg_get(entry) -> Str",
+        "summary": "Fetches a KEGG entry (e.g. hsa:7157 or hsa05200) and returns its flat-file text.",
+        "returns": "Str"
+      },
+      {
+        "name": "kegg_link",
+        "signature": "kegg_link(target_db, source) -> List[Record]",
+        "summary": "Returns KEGG cross-references from a source entry or database (e.g. hsa:7157) to a target database (e.g. pathway) as records {source, target}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "liftover",
+        "signature": "liftover(chrom, start, stop, from_build = \"GRCh37\", to_build = \"GRCh38\") -> Record",
+        "summary": "Maps a human region between assemblies with the Ensembl REST map endpoint (1-based coordinates) and returns {input_chrom, input_start, input_end, mapped_chrom, mapped_start, mapped_end, strand, from_build, to_build}, or an error field.",
+        "returns": "Record"
+      },
+      {
+        "name": "ncbi_fetch",
+        "signature": "ncbi_fetch(ids, db, rettype = nil) -> Str",
+        "summary": "Fetches NCBI records by ID (Str, Int or list) from a database with efetch and returns the raw text; rettype defaults to fasta for nucleotide and protein, abstract for pubmed, xml otherwise.",
+        "returns": "Str"
+      },
+      {
+        "name": "ncbi_gene",
+        "signature": "ncbi_gene(query, max = 10) -> Record|List[Str]",
+        "summary": "Searches NCBI Gene (a bare symbol is tried as a human symbol first); one hit gives {id, symbol, name, description, organism, chromosome, location, summary}, otherwise a list of up to `max` (default 10) Gene IDs.",
+        "returns": "Record|List[Str]"
+      },
+      {
+        "name": "ncbi_pubmed",
+        "signature": "ncbi_pubmed(query, max = 10) -> List[Str]",
+        "summary": "Searches PubMed and returns up to `max` (default 10) matching PMIDs as strings.",
+        "returns": "List[Str]"
+      },
+      {
+        "name": "ncbi_search",
+        "signature": "ncbi_search(db, query, max = 20) -> List[Str]",
+        "summary": "Runs an NCBI E-utilities esearch on a database (gene, nucleotide, pubmed, ...) and returns up to `max` (default 20) matching IDs as strings.",
+        "returns": "List[Str]"
+      },
+      {
+        "name": "ncbi_sequence",
+        "signature": "ncbi_sequence(accession) -> Str",
+        "summary": "Fetches a nucleotide record by accession or ID from NCBI and returns it as FASTA text.",
+        "returns": "Str"
+      },
+      {
+        "name": "ncbi_summary",
+        "signature": "ncbi_summary(ids, db) -> List[Record]",
+        "summary": "Returns NCBI esummary document summaries for one ID or a list of IDs in a database, one record per ID holding uid and every field NCBI sends.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "nfcore_info",
+        "signature": "nfcore_info(name) -> Record{name, full_name, description, stars, url, license, topics, open_issues, created, updated}",
+        "summary": "Fetches an nf-core pipeline's GitHub repository details: description, stars, URL, SPDX license, topics, open issue count and creation and update times.",
+        "returns": "Record{name, full_name, description, stars, url, license, topics, open_issues, created, updated}"
+      },
+      {
+        "name": "nfcore_list",
+        "signature": "nfcore_list(sort_by = \"stars\", limit = 0) -> List[Record]",
+        "summary": "Lists the non-archived nf-core pipelines sorted by stars (default), name or release (newest first) as records {name, description, stars, topics, latest_release}; limit 0 (default) returns all.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "nfcore_params",
+        "signature": "nfcore_params(name) -> Record",
+        "summary": "Reads an nf-core pipeline's nextflow_schema.json and returns a record mapping each parameter group to a list of {name, type, description, default}, or the raw schema if it has no definitions.",
+        "returns": "Record"
+      },
+      {
+        "name": "nfcore_releases",
+        "signature": "nfcore_releases(name) -> List[Record]",
+        "summary": "Returns every GitHub release of an nf-core pipeline, newest first, as records {tag, published_at}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "nfcore_search",
+        "signature": "nfcore_search(query, limit = 0) -> List[Record]",
+        "summary": "Returns nf-core pipelines whose name, description or topics contain the query (case-insensitive), most stars first, as records {name, description, stars, topics, latest_release}; limit 0 (default) returns all.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "ot_associations",
+        "signature": "ot_associations(ensembl_id, max = 20) -> List[Record]",
+        "summary": "Returns up to `max` (default 20) Open Targets disease associations for a target (Ensembl gene ID), highest score first, as records {disease_id, disease_name, score, datatypes_score}, the last the highest of its per-datatype scores.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "ot_drugs",
+        "signature": "ot_drugs(ensembl_id) -> List[Record]",
+        "summary": "Returns known drugs for an Open Targets target (Ensembl gene ID) as records {id, name, molecule_type, max_phase, max_stage, indication}; max_phase is 0-4 with approval counted as 4.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "ot_safety",
+        "signature": "ot_safety(ensembl_id) -> List[Record]",
+        "summary": "Returns the Open Targets safety liabilities of a target (Ensembl gene ID) as records {event, effects, sources}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "ot_target",
+        "signature": "ot_target(ensembl_id) -> Record{id, approved_symbol, approved_name, biotype, chromosome, description}",
+        "summary": "Fetches an Open Targets target by Ensembl gene ID (e.g. ENSG00000141510) and returns its approved symbol and name, biotype, chromosome and description.",
+        "returns": "Record{id, approved_symbol, approved_name, biotype, chromosome, description}"
+      },
+      {
+        "name": "paper_score",
+        "signature": "paper_score(query, db = \"pubmed\") -> Record",
+        "summary": "Looks up a paper by PMID (Int or digits) or by the top hit of a search in `db` (default pubmed) and returns {pmid, title, journal, pub_date, doi, authors, pub_types, quality_indicators}, the last listing study-design words found in the title and publication types.",
+        "returns": "Record"
+      },
+      {
+        "name": "pdb_chains",
+        "signature": "pdb_chains(pdb_id) -> List[Record]",
+        "summary": "Returns one record per polymer entity of a PDB entry, {entity_id, description, entity_type, polymer_type, chains, sequence}, where chains lists the author chain IDs that are copies of it.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "pdb_entity",
+        "signature": "pdb_entity(pdb_id, entity_id) -> Record{entity_id, description, entity_type, polymer_type, chains, sequence}",
+        "summary": "Fetches one polymer entity of a PDB entry by number and returns its description, entity and polymer type, author chain IDs and one-letter sequence.",
+        "returns": "Record{entity_id, description, entity_type, polymer_type, chains, sequence}"
+      },
+      {
+        "name": "pdb_entry",
+        "signature": "pdb_entry(pdb_id) -> Record",
+        "summary": "Fetches an RCSB PDB entry (e.g. 4HHB) and returns its title, experimental method, resolution in angstroms (nil if none), release date and source organism.",
+        "returns": "Record"
+      },
+      {
+        "name": "pdb_search",
+        "signature": "pdb_search(query) -> List[Str]",
+        "summary": "Runs an RCSB full-text search over experimental structures and returns up to 25 matching PDB IDs; an empty list when nothing matches.",
+        "returns": "List[Str]"
+      },
+      {
+        "name": "pdb_sequence",
+        "signature": "pdb_sequence(pdb_id, entity_id) -> Protein|DNA|RNA|Str",
+        "summary": "Returns the sequence of a PDB polymer entity typed by its polymer: Protein, DNA or RNA, or a Str for a DNA/RNA hybrid; errors if the entity has no sequence.",
+        "returns": "Protein|DNA|RNA|Str"
+      },
+      {
+        "name": "pubmed_abstract",
+        "signature": "pubmed_abstract(pmid) -> Str",
+        "summary": "Fetches a PubMed record with efetch (rettype abstract) and returns it as plain text: citation, title, authors and abstract; a PMID PubMed does not have is an error.",
+        "returns": "Str"
+      },
+      {
+        "name": "pubmed_search",
+        "signature": "pubmed_search(query, max = 10) -> Record{count, ids}",
+        "summary": "Searches PubMed and returns {count, ids}: the total number of hits and up to `max` (default 10) PMIDs as strings.",
+        "returns": "Record{count, ids}"
+      },
+      {
+        "name": "reactome_pathways",
+        "signature": "reactome_pathways(gene, species = \"Homo sapiens\") -> List[Record]",
+        "summary": "Returns the lowest-level Reactome pathways a gene (symbol, UniProt accession or Ensembl gene ID) maps to in a species (default Homo sapiens) as records {id, name, species}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "reactome_search",
+        "signature": "reactome_search(query) -> List[Record]",
+        "summary": "Searches Reactome by text and returns records {id, name, schema_class, species}, with the highlight markup stripped from names.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "resolve",
+        "signature": "resolve(id, database = nil) -> Record",
+        "summary": "Says what a gene or protein identifier stands for: Ensembl IDs are looked up in Ensembl, UniProt accessions in UniProt, symbols, Gene IDs and RefSeq accessions in NCBI Gene; `db` (ncbi, ensembl or uniprot) picks the database. Returns a record that starts {input, type, ...}.",
+        "returns": "Record"
+      },
+      {
+        "name": "string_enrichment",
+        "signature": "string_enrichment(identifiers, species) -> List[Record]",
+        "summary": "Runs STRING functional enrichment on a list of protein identifiers for an NCBI taxon ID (e.g. 9606) and returns records {category, term, description, gene_count, p_value, fdr}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "string_network",
+        "signature": "string_network(identifiers, species) -> List[Record]",
+        "summary": "Returns the STRING interactions among a list of protein identifiers for an NCBI taxon ID (e.g. 9606) as records {protein_a, protein_b, score}, score being the combined score from 0 to 1.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "ucsc_genomes",
+        "signature": "ucsc_genomes() -> List[Record]",
+        "summary": "Lists the UCSC Genome Browser assemblies as records {name, description, organism}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "ucsc_sequence",
+        "signature": "ucsc_sequence(genome, chrom, start, stop) -> Str",
+        "summary": "Returns the DNA of a region (e.g. hg38, chr1, 1000000, 1000100) from the UCSC API as a Str; start is 0-based and end exclusive, the UCSC convention.",
+        "returns": "Str"
+      },
+      {
+        "name": "ucsc_tracks",
+        "signature": "ucsc_tracks(genome) -> List[Record]",
+        "summary": "Lists the annotation tracks of a UCSC assembly, sorted by name, as records {name, short_label, long_label, type}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "uniprot_entry",
+        "signature": "uniprot_entry(accession) -> Record",
+        "summary": "Fetches a UniProtKB entry by accession (e.g. P04637) and returns its protein name, organism, sequence length, gene names and function text.",
+        "returns": "Record"
+      },
+      {
+        "name": "uniprot_fasta",
+        "signature": "uniprot_fasta(accession) -> Str",
+        "summary": "Fetches a UniProtKB entry by accession and returns it as FASTA text.",
+        "returns": "Str"
+      },
+      {
+        "name": "uniprot_features",
+        "signature": "uniprot_features(accession) -> List[Record]",
+        "summary": "Returns the sequence features (domains, sites, regions, ...) of a UniProtKB entry as records {type, location, description}, location being a 1-based start..end string.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "uniprot_go",
+        "signature": "uniprot_go(accession) -> List[Record]",
+        "summary": "Returns the GO cross-references of a UniProtKB entry as records {id, term, aspect}.",
+        "returns": "List[Record]"
+      },
+      {
+        "name": "uniprot_search",
+        "signature": "uniprot_search(query, limit = 10) -> List[Record]",
+        "summary": "Searches UniProtKB with a query (e.g. gene:TP53 AND organism_id:9606) and returns up to `limit` (default 10) records {accession, name, organism, sequence_length, gene_names, function}.",
+        "returns": "List[Record]"
+      }
+    ]
+  }
+}

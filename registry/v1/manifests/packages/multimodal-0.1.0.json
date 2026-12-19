@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/multimodal",
+  "version": "0.1.0",
+  "title": "Multimodal single-cell integration",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/multimodal/biolang.toml",
+      "bytes": 580,
+      "sha256": "5da10e1cfcd9a264fa227bf9c9c949f8b23dbb464f3c4e3029205621ff2281b6"
+    },
+    {
+      "path": "src/citeseq.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/multimodal/src/citeseq.bl",
+      "bytes": 1937,
+      "sha256": "92bd8a19c61f6d349649c8c648d43379ed3756cd55b62c8fb7cb64661eb1979a"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/multimodal/src/mod.bl",
+      "bytes": 1680,
+      "sha256": "6a0faabbc5972cdbaf767e3193803525a93418c8cf3b6c04d6ed23e891568443"
+    },
+    {
+      "path": "src/wnn.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/multimodal/src/wnn.bl",
+      "bytes": 1676,
+      "sha256": "8b3e3f913d2358dc44c0d2f55cff77d0a9a312551cfad3d891fa65de4feb0151"
+    }
+  ],
+  "package": {
+    "description": "Multi-modal single-cell integration: CITE-seq, Multiome, Weighted Nearest Neighbor",
+    "features": [
+      "Build a CITE-seq object from RNA and antibody counts",
+      "Normalise antibody (ADT) counts",
+      "Weighted nearest neighbours for RNA+protein and RNA+ATAC",
+      "Cluster on the WNN graph"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 8,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "cluster_wnn",
+        "signature": "cluster_wnn(obj, resolution = 0.5)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "from_citeseq",
+        "signature": "from_citeseq(rna, adt, genes, proteins, barcodes)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "get_wnn",
+        "signature": "get_wnn(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "normalize_adt",
+        "signature": "normalize_adt(obj, target = 10000.0)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "wnn",
+        "signature": "wnn(obj, k = 20)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "wnn_rna_atac",
+        "signature": "wnn_rna_atac(obj, k = 20)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

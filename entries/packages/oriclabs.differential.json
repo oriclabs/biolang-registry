@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/differential",
+  "name": "differential",
+  "title": "Differential expression",
+  "summary": "Differential expression analysis for RNA-seq and single-cell data",
+  "publisher": "oriclabs",
+  "version": "0.1.0",
+  "status": "preview",
+  "verified": true,
+  "manifest": "https://registry.biolang.dev/v1/manifests/packages/differential-0.1.0.json",
+  "manifestSha256": "6dcc694f80651a8934ec8d47bbb10cdfa5eeebfe62ec90a70b8798b1a0a79828",
+  "publishedAt": "2026-12-18",
+  "compatibility": {
+    "biolang": ">=1.9.1, <2.0.0",
+    "studio": null,
+    "runtimes": [
+      "cli",
+      "sdk",
+      "desktop"
+    ]
+  },
+  "categories": [
+    "transcriptomics",
+    "statistics"
+  ],
+  "tags": [
+    "rnaseq",
+    "differential",
+    "deseq",
+    "wilcoxon"
+  ],
+  "sourceRepository": "https://github.com/oriclabs/biolang/tree/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/differential",
+  "licence": "MIT",
+  "validation": "17 tests in 3 test files, passing on BioLang 1.9.1, 1.9.2; CI runs them on every commit",
+  "package": {
+    "features": [
+      "DESeq2-style size factors and normalisation",
+      "Count models from a design formula and contrast (rnaseq_de), and moderated tests for log data like limma",
+      "Welch and Wald-style tests per gene",
+      "Single-cell markers: Wilcoxon tests, AUROC, pseudo-bulk"
+    ],
+    "bundled": false,
+    "capabilities": null,
+    "dependencies": {},
+    "functions": [
+      "auroc",
+      "de_moderated",
+      "de_wald",
+      "de_welch",
+      "de_wilcoxon",
+      "deseq2_norm",
+      "digamma",
+      "marker_genes",
+      "moderated_de",
+      "pseudo_bulk",
+      "pseudobulk_de",
+      "rnaseq_de",
+      "size_factors",
+      "trigamma",
+      "trigamma_inverse"
+    ],
+    "documented": 12,
+    "tests": {
+      "files": 3,
+      "functions": 17,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    }
+  }
+}

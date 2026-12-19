@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/microbiome",
+  "version": "0.1.0",
+  "title": "Microbiome analysis",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/microbiome/biolang.toml",
+      "bytes": 518,
+      "sha256": "9fb67aba4b07a5e987e8f7044627d5e5c63698bb3ea622af0c585e4654d6082f"
+    },
+    {
+      "path": "src/diversity.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/microbiome/src/diversity.bl",
+      "bytes": 960,
+      "sha256": "6f69640a8ae7cdfde0e0eafd4bebdddb77ac8d244cb2b09b9fff3225d2185eec"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/microbiome/src/mod.bl",
+      "bytes": 1221,
+      "sha256": "bbfb19add6b502999690da14702f3c0d0633dcd88e2e948ff11dcc638cd1b12d"
+    },
+    {
+      "path": "src/taxonomy.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/microbiome/src/taxonomy.bl",
+      "bytes": 584,
+      "sha256": "cb4aaa23a3d2bd08123f7189204fb78f1028a66aac6d7f3f3ef5168e7abe1987"
+    }
+  ],
+  "package": {
+    "description": "Microbiome analysis: 16S/shotgun diversity, taxonomic profiling, differential abundance",
+    "features": [
+      "Alpha diversity (Shannon and others) and beta diversity (Bray-Curtis and others)",
+      "Rarefaction",
+      "Relative abundance, prevalence filters, collapsing to a taxonomic level",
+      "Top taxa"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {},
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 3,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "alpha",
+        "signature": "alpha(counts, method=\"shannon\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "alpha_table",
+        "signature": "alpha_table(matrix, method=\"shannon\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "beta",
+        "signature": "beta(matrix, method=\"bray_curtis\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "collapse",
+        "signature": "collapse(table, level=\"genus\")",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "filter_taxa",
+        "signature": "filter_taxa(table, min_prev=0.1, min_abund=0.001)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "rarefy",
+        "signature": "rarefy(counts, depth)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "rarefy_matrix",
+        "signature": "rarefy_matrix(matrix, depth)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "rel_abundance",
+        "signature": "rel_abundance(counts)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "top_taxa",
+        "signature": "top_taxa(table, n=10, level=\"genus\")",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}

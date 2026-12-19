@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "kind": "package",
+  "id": "oriclabs/velocity",
+  "version": "0.1.0",
+  "title": "RNA velocity",
+  "files": [
+    {
+      "path": "biolang.toml",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/velocity/biolang.toml",
+      "bytes": 489,
+      "sha256": "62274e71be26a132b8d713d2bda4eb6cd2541f1792b12a46615a0dad2d38ce60"
+    },
+    {
+      "path": "src/core.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/velocity/src/core.bl",
+      "bytes": 4459,
+      "sha256": "d6a7a9f89bafc6d1c7e596cdb44f9e8a2dd5a9643b0126e7d9bee6f2fcc9b550"
+    },
+    {
+      "path": "src/mod.bl",
+      "url": "https://raw.githubusercontent.com/oriclabs/biolang/fb178c8f8de85ba54174ab15b67c4a8445fcd8ea/packages/velocity/src/mod.bl",
+      "bytes": 1089,
+      "sha256": "4aa0c8d7af76bf4aee7ed7d1a64a6c109ba178d03386ab639d4e63aa2eeb7137"
+    }
+  ],
+  "package": {
+    "description": "RNA velocity: infer transcriptional dynamics from spliced/unspliced counts",
+    "features": [
+      "Add spliced and unspliced layers",
+      "Estimate RNA velocity per cell",
+      "Project velocities onto an embedding as arrows"
+    ],
+    "keywords": [],
+    "biolang": ">=1.9.1, <2.0.0",
+    "capabilities": null,
+    "dependencies": {
+      "singlecell": "*"
+    },
+    "bundled": false,
+    "entry": "src/mod.bl",
+    "readme": null,
+    "sdk": {
+      "typedMethods": [],
+      "plainNames": false,
+      "dynamicUse": [
+        "python",
+        "r",
+        "dotnet",
+        "go",
+        "dart"
+      ],
+      "registerPackage": [
+        "javascript",
+        "react-native"
+      ]
+    },
+    "tests": {
+      "files": 1,
+      "functions": 7,
+      "passedOn": [
+        "1.9.1",
+        "1.9.2"
+      ]
+    },
+    "exports": [
+      {
+        "name": "estimate",
+        "signature": "estimate(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "get_arrows",
+        "signature": "get_arrows(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "get_velocity",
+        "signature": "get_velocity(obj)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "project",
+        "signature": "project(obj, k = 10)",
+        "summary": null,
+        "returns": null
+      },
+      {
+        "name": "with_layers",
+        "signature": "with_layers(obj, spliced, unspliced)",
+        "summary": null,
+        "returns": null
+      }
+    ]
+  }
+}
