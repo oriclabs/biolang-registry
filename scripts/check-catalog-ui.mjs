@@ -21,4 +21,7 @@ if (/<script[^>]+src="(?:[a-z]+:)?\/\//i.test(html)) throw new Error("registry c
 const moduleScript = /<script type="module">([\s\S]*?)<\/script>/.exec(html)?.[1];
 if (!moduleScript) throw new Error("registry catalogue module script is missing");
 new Function(moduleScript);
+// Without a 404 page, Cloudflare Pages answers every unknown address with the
+// catalogue and status 200, so a client asking for a missing document gets HTML.
+if (!readFileSync(path.join(root, "registry", "404.html"), "utf8").includes("Not in the registry")) throw new Error("registry/404.html is missing");
 console.log("registry catalogue structure and script checked");
