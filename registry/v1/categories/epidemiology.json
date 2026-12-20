@@ -76,7 +76,7 @@
       "version": "1.1.1",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-essential-statistics-extended/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-essential-statistics-extended/lesson/lesson.json",
       "manifestSha256": "bbfa7a459404a11b726cbeb45f398522593a48da46ffa16e441419ca6d978004",
       "publishedAt": "2026-09-05",
       "compatibility": {
@@ -203,7 +203,7 @@
           "stats_relationship_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "Exact source-hosted NHANES calculations, White-reference logistic models, R-default power convention, and four BioLang runtime figures; both mosaic plots use exact source geometry with distinct categorical response colours",
       "series": {
@@ -225,7 +225,7 @@
       "version": "2.0.2",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-eda/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-eda/lesson/lesson.json",
       "manifestSha256": "f848734a68cf8cc5e1506dd0de61a41fbf9f78f881026d6547adda27710b8009",
       "publishedAt": "2026-09-05",
       "compatibility": {
@@ -349,7 +349,7 @@
           "power_prop_test"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "Complete source-ordered BDSR Chapter 8 coverage over the exact checksum-pinned 5,000-row NHANES table; all computations and figures execute in BioLang; mosaic areas/order/labels match the source analysis with distinct categorical response colours",
       "series": {
@@ -371,7 +371,7 @@
       "version": "1.1.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-group-tests/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-group-tests/lesson/lesson.json",
       "manifestSha256": "9716b55c44d5fb35c4110ae680091232bcd660fc178ee3f0431bc135ec1936b2",
       "publishedAt": "2026-09-04",
       "compatibility": {
@@ -434,7 +434,7 @@
           "stats_group_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "All three source Welch questions, exact ANOVA and Tukey results, and source-matched BioLang smoking-BMI boxplot",
       "series": {
@@ -456,7 +456,7 @@
       "version": "1.0.2",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-regression/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-regression/lesson/lesson.json",
       "manifestSha256": "7f9d77778b46763819e02178154ae32dcb31a17cc3a5451b6deb533d48b359a5",
       "publishedAt": "2026-09-04",
       "compatibility": {
@@ -515,7 +515,7 @@
           "stats_relationship_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "Exact official-data model coefficients, restored interpretation guidance, and two source-matched BioLang figures",
       "series": {
@@ -537,7 +537,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/epidemiology/beyondmlr-birdkeeping/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/beyondmlr-birdkeeping/lesson/lesson.json",
       "manifestSha256": "1687a5c338e943a8e4f4df178e7d2449d604a9c7e2f8cfd1c45b78e485c448ce",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -595,7 +595,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Exact source CSV, exact 2x2 counts and odds ratio, and source model 4 coefficients; source exercise has no canonical answer figure",
       "series": {
@@ -617,7 +617,7 @@
       "version": "0.2.0",
       "status": "preview",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/little-book-biomedical/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-biomedical-statistics/lesson/lesson.json",
       "manifestSha256": "e8418effaaedd86dec18b9de398a14ccd2149dd9df8b6ee2c5e01289796c341e",
       "publishedAt": "2026-08-30",
       "compatibility": {
@@ -813,7 +813,7 @@
           "map"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 3.0",
       "validation": "Eight selectable sections execute in BioLang; adjacent in-notebook Previous/Next links are structurally checked; source example metrics are pinned in collection tests."
     }

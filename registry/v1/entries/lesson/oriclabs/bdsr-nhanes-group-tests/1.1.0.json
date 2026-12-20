@@ -9,7 +9,7 @@
   "version": "1.1.0",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-group-tests/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-group-tests/lesson/lesson.json",
   "manifestSha256": "9716b55c44d5fb35c4110ae680091232bcd660fc178ee3f0431bc135ec1936b2",
   "publishedAt": "2026-09-04",
   "compatibility": {
@@ -72,7 +72,7 @@
       "stats_group_plot"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC 4.0",
   "validation": "All three source Welch questions, exact ANOVA and Tukey results, and source-matched BioLang smoking-BMI boxplot",
   "series": {

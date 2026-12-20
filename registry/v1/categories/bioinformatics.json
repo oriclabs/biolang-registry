@@ -20,7 +20,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/machine-learning/aml4td-cell-tabularization/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/aml4td-cell-tabularization/lesson/lesson.json",
       "manifestSha256": "62bd20b3c33bb84ed0401466d046a7673b5a8ce18a0a26ba8934ee2be55fd753",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -82,7 +82,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Mechanical serialization of the exact four-row table and two byte-for-byte canonical source images",
       "series": {
@@ -104,7 +104,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/genomics/computational-genomics-refseq-tss/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/computational-genomics-refseq-tss/lesson/lesson.json",
       "manifestSha256": "3a41e037d390e3322ef0d8a47308be44a5b9c13bda048b0654df37186387c795",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -162,7 +162,7 @@
           "filter"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0; data GPL-3",
       "validation": "Exact 571-row official BED, strand counts, and 378 unique TSS ranges",
       "series": {
@@ -184,7 +184,7 @@
       "version": "1.0.6",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/c316fc0/lessons/biostatistics/little-book-r-multivariate/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-r-multivariate-analysis/lesson/lesson.json",
       "manifestSha256": "9928ca2ef496b9d64ac518885a5bce0f24de984daca46b9d037549742ff48cc8",
       "publishedAt": "2026-09-04",
       "compatibility": {
@@ -309,7 +309,7 @@
           "stats_relationship_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 3.0; data CC BY 4.0",
       "validation": "Exact 178-row source data; source-matching summaries, PCA, discriminant scores and allocations; all nine analytical figures generated at runtime by BioLang with no copied figure assets; scree, PCA scores, LDA histograms, and LDA scores reproduce the source markers, labels, axes, grouping, and orientation; all four sections pass native BioLang"
     },
@@ -324,7 +324,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/msmb-celegans-mitochondrial-composition/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/msmb-celegans-mitochondrial-composition/lesson/lesson.json",
       "manifestSha256": "d50c4acce9a09fea1036a80f7b6975a4fe9ca559f976cd56e46fc38754dfc158",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -380,7 +380,7 @@
           "len"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA",
       "validation": "Exact UCSC ce2 chrM sequence; published length, four nucleotide counts, proportions, and observed-equal statistic reproduced without simulation",
       "series": {

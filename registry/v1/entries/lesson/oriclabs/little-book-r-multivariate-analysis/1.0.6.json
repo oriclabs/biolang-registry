@@ -9,7 +9,7 @@
   "version": "1.0.6",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/c316fc0/lessons/biostatistics/little-book-r-multivariate/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-r-multivariate-analysis/lesson/lesson.json",
   "manifestSha256": "9928ca2ef496b9d64ac518885a5bce0f24de984daca46b9d037549742ff48cc8",
   "publishedAt": "2026-09-04",
   "compatibility": {
@@ -134,7 +134,7 @@
       "stats_relationship_plot"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY 3.0; data CC BY 4.0",
   "validation": "Exact 178-row source data; source-matching summaries, PCA, discriminant scores and allocations; all nine analytical figures generated at runtime by BioLang with no copied figure assets; scree, PCA scores, LDA histograms, and LDA scores reproduce the source markers, labels, axes, grouping, and orientation; all four sections pass native BioLang"
 }

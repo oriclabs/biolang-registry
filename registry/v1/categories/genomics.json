@@ -21,7 +21,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/genomics/computational-genomics-refseq-tss/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/computational-genomics-refseq-tss/lesson/lesson.json",
       "manifestSha256": "3a41e037d390e3322ef0d8a47308be44a5b9c13bda048b0654df37186387c795",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -79,7 +79,7 @@
           "filter"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0; data GPL-3",
       "validation": "Exact 571-row official BED, strand counts, and 378 unique TSS ranges",
       "series": {
@@ -101,7 +101,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/msmb-celegans-mitochondrial-composition/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/msmb-celegans-mitochondrial-composition/lesson/lesson.json",
       "manifestSha256": "d50c4acce9a09fea1036a80f7b6975a4fe9ca559f976cd56e46fc38754dfc158",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -157,7 +157,7 @@
           "len"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA",
       "validation": "Exact UCSC ce2 chrM sequence; published length, four nucleotide counts, proportions, and observed-equal statistic reproduced without simulation",
       "series": {

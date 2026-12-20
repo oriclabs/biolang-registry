@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "withdrawn",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/visualization/dataviz-protocols/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/dataviz-protocols/lesson/lesson.json",
   "manifestSha256": "38e2fa933442df36cd96996f5599acc53d37d219e547f801aa1b52ede58c3574",
   "publishedAt": "2026-09-03",
   "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
@@ -23,7 +23,7 @@
     "aliases": ["DataViz Protocol 1", "fluorescent protein spectra", "FP spectra", "DataViz Protocol 14", "differential gene volcano", "omics hit plot", "DataViz Protocol 16", "fluorescent protein correlation", "coexpression scatterplots"],
     "functions": ["read_csv", "filter", "col", "min", "max", "mutate", "arrange", "abs", "cor", "table"]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC-SA 4.0",
   "validation": "Three exact source CSVs, exact thresholds and panel correlations, three byte-for-byte canonical PNGs, and Previous/Next navigation",
   "series": {"id": "dataviz-protocols", "title": "DataViz protocols", "url": "https://joachimgoedhart.github.io/DataViz-protocols/", "order": 1, "chapter": "Selected Protocols 1, 14, and 16"}

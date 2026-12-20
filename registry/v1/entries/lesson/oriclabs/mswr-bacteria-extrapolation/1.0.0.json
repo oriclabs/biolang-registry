@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/microbiology/mswr-bacteria-extrapolation/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/mswr-bacteria-extrapolation/lesson/lesson.json",
   "manifestSha256": "ff2dc6986e24baa95d1e4d11052d98d9f2a68d06b992eb993f2007b4782cbc05",
   "publishedAt": "2026-09-03",
   "compatibility": {
@@ -69,7 +69,7 @@
       "table"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC-SA 4.0",
   "validation": "Exact 241-row source CSV, exact observations 45–90 model window and fitted geometry; selected source section has no rendered canonical figure",
   "series": {

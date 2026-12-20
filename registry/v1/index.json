@@ -67,7 +67,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/machine-learning/aml4td-cell-tabularization/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/aml4td-cell-tabularization/lesson/lesson.json",
       "manifestSha256": "62bd20b3c33bb84ed0401466d046a7673b5a8ce18a0a26ba8934ee2be55fd753",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -129,7 +129,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Mechanical serialization of the exact four-row table and two byte-for-byte canonical source images",
       "series": {
@@ -151,7 +151,7 @@
       "version": "1.1.1",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-essential-statistics-extended/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-essential-statistics-extended/lesson/lesson.json",
       "manifestSha256": "bbfa7a459404a11b726cbeb45f398522593a48da46ffa16e441419ca6d978004",
       "publishedAt": "2026-09-05",
       "compatibility": {
@@ -278,7 +278,7 @@
           "stats_relationship_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "Exact source-hosted NHANES calculations, White-reference logistic models, R-default power convention, and four BioLang runtime figures; both mosaic plots use exact source geometry with distinct categorical response colours",
       "series": {
@@ -300,7 +300,7 @@
       "version": "2.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-lung-survival/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-lung-survival/lesson/lesson.json",
       "manifestSha256": "143a355a1023b52f8260c50a98c265fcbcf5cb608d7086bf6ae13eb09db4ef50",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -404,7 +404,7 @@
           "read_csv"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0; data LGPL (>= 2) and GPL-2",
       "validation": "R 4.5.2 numeric oracle over exact source-derived data; all sections through 9.3.2, Exercises 1-13, and source plot calls executed in BioLang",
       "series": {
@@ -426,7 +426,7 @@
       "version": "2.0.2",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-eda/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-eda/lesson/lesson.json",
       "manifestSha256": "f848734a68cf8cc5e1506dd0de61a41fbf9f78f881026d6547adda27710b8009",
       "publishedAt": "2026-09-05",
       "compatibility": {
@@ -550,7 +550,7 @@
           "power_prop_test"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "Complete source-ordered BDSR Chapter 8 coverage over the exact checksum-pinned 5,000-row NHANES table; all computations and figures execute in BioLang; mosaic areas/order/labels match the source analysis with distinct categorical response colours",
       "series": {
@@ -572,7 +572,7 @@
       "version": "1.1.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-group-tests/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-group-tests/lesson/lesson.json",
       "manifestSha256": "9716b55c44d5fb35c4110ae680091232bcd660fc178ee3f0431bc135ec1936b2",
       "publishedAt": "2026-09-04",
       "compatibility": {
@@ -635,7 +635,7 @@
           "stats_group_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "All three source Welch questions, exact ANOVA and Tukey results, and source-matched BioLang smoking-BMI boxplot",
       "series": {
@@ -657,7 +657,7 @@
       "version": "1.0.2",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-regression/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-regression/lesson/lesson.json",
       "manifestSha256": "7f9d77778b46763819e02178154ae32dcb31a17cc3a5451b6deb533d48b359a5",
       "publishedAt": "2026-09-04",
       "compatibility": {
@@ -716,7 +716,7 @@
           "stats_relationship_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "Exact official-data model coefficients, restored interpretation guidance, and two source-matched BioLang figures",
       "series": {
@@ -738,7 +738,7 @@
       "version": "1.0.1",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/transcriptomics/bdsr-rnaseq/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-rnaseq/lesson/lesson.json",
       "manifestSha256": "19fa85172926883889f93bd8a526927de4234fc9e99c9d4277ce106fc73b209f",
       "publishedAt": "2026-09-06",
       "compatibility": {
@@ -836,7 +836,7 @@
           "clustered_heatmap"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0; airway data LGPL; annotation GPL-3",
       "validation": "Exact real airway inputs; R 4.5.2 and historical DESeq2 1.44.0 numeric oracle; 14/14 exercises; full BioLang notebook and analytical-plot contract rerun",
       "series": {
@@ -858,7 +858,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/epidemiology/beyondmlr-birdkeeping/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/beyondmlr-birdkeeping/lesson/lesson.json",
       "manifestSha256": "1687a5c338e943a8e4f4df178e7d2449d604a9c7e2f8cfd1c45b78e485c448ce",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -916,7 +916,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Exact source CSV, exact 2x2 counts and odds ratio, and source model 4 coefficients; source exercise has no canonical answer figure",
       "series": {
@@ -938,7 +938,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/genomics/computational-genomics-intervals/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/computational-genomics-intervals/lesson/lesson.json",
       "manifestSha256": "55d652bb04d89f6fd8afa8b6304501c3b4f4e0b1c00dc95ef84da5c1b4180318",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -993,7 +993,7 @@
           "filter"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Exact source rows, metadata, exercise coordinates, strand filters, and closed-coordinate widths against revision 212119889edfeaebc7449e0aeb4fce29a574011d",
       "series": {
@@ -1015,7 +1015,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/genomics/computational-genomics-refseq-tss/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/computational-genomics-refseq-tss/lesson/lesson.json",
       "manifestSha256": "3a41e037d390e3322ef0d8a47308be44a5b9c13bda048b0654df37186387c795",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -1073,7 +1073,7 @@
           "filter"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0; data GPL-3",
       "validation": "Exact 571-row official BED, strand counts, and 378 unique TSS ranges",
       "series": {
@@ -1095,7 +1095,7 @@
       "version": "1.0.1",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/data-carpentry-daily-counts/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/data-carpentry-daily-counts/lesson/lesson.json",
       "manifestSha256": "a6e4e467833fc8b4c98ebc8b9542b47d9483f101374acf6d5b1564d35ac5efe8",
       "publishedAt": "2026-09-06",
       "compatibility": {
@@ -1154,7 +1154,7 @@
           "arrange"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 4.0; code MIT",
       "validation": "Exact 16,878-row Portal data, 927 daily-sex groups, maximum count 116, and byte-for-byte source plot Portal download verified as 1,206,176 LF bytes against the pinned upstream HTTPS response; no observation or plot changes.",
       "series": {
@@ -1176,7 +1176,7 @@
       "version": "1.2.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/data-carpentry-ecology/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/data-carpentry-ecology/lesson/lesson.json",
       "manifestSha256": "bad0ad7884a894f0420ae5f7e580597e24eec5ab8435b4512a88fcf4b4cadbc0",
       "publishedAt": "2026-09-06",
       "compatibility": {
@@ -1265,7 +1265,7 @@
           "arrange"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 4.0",
       "validation": "40 notebook cells and all 32 source plotting stages pass in native BioLang and Studio WASM. Original CSV unchanged; point counts, all 20 boxplots, and 2,560 density positions checked against R. See validation.json for unseeded-jitter and KDE numerical differences. Portal download verified as 1,206,176 LF bytes against the pinned upstream HTTPS response; no observation or plot changes.",
       "series": {
@@ -1287,7 +1287,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/visualization/dataviz-protocols/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/dataviz-protocols/lesson/lesson.json",
       "manifestSha256": "38e2fa933442df36cd96996f5599acc53d37d219e547f801aa1b52ede58c3574",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -1380,7 +1380,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Three exact source CSVs, exact thresholds and panel correlations, three byte-for-byte canonical PNGs, and Previous/Next navigation",
       "series": {
@@ -1402,7 +1402,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/fish-forecast-anchovy/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/fish-forecast-anchovy/lesson/lesson.json",
       "manifestSha256": "b60a63492c884554a348545dc7e96e2901138e226bfcddab1b165ec20ae68c12",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -1464,7 +1464,7 @@
           "exp"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "Public domain / Unlicense",
       "validation": "Exact 44-row source table, source regression and forecast, and two byte-for-byte canonical PNGs",
       "series": {
@@ -1486,7 +1486,7 @@
       "version": "0.2.0",
       "status": "preview",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/little-book-biomedical/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-biomedical-statistics/lesson/lesson.json",
       "manifestSha256": "e8418effaaedd86dec18b9de398a14ccd2149dd9df8b6ee2c5e01289796c341e",
       "publishedAt": "2026-08-30",
       "compatibility": {
@@ -1682,7 +1682,7 @@
           "map"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 3.0",
       "validation": "Eight selectable sections execute in BioLang; adjacent in-notebook Previous/Next links are structurally checked; source example metrics are pinned in collection tests."
     },
@@ -1697,7 +1697,7 @@
       "version": "0.1.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/sequence-analysis/little-book-r-bioinformatics/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-r-bioinformatics/lesson/lesson.json",
       "manifestSha256": "1170d965f461cd586a0dc81c1dfaa0a4d889240c5b7cce9cbb219881870fb338",
       "publishedAt": "2026-09-02",
       "compatibility": {
@@ -1787,7 +1787,7 @@
           "motif_count"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 3.0",
       "validation": "Exact chapter exercise answers against pinned NCBI accession versions; all eighteen displayed chapter and answer figures copied byte-for-byte; adjacent in-notebook navigation links structurally checked; full BioLang notebooks rerun",
       "series": {
@@ -1809,7 +1809,7 @@
       "version": "0.1.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/sequence-analysis/little-book-r-gene-finding/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-r-gene-finding/lesson/lesson.json",
       "manifestSha256": "a0135b3426106ff9fa58bda41f62cebb97d56f54b625aacdf9cd730343e5ccad",
       "publishedAt": "2026-09-02",
       "compatibility": {
@@ -1897,7 +1897,7 @@
           "sort_by"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 3.0",
       "validation": "Exercise answers checked against the source chapter using pinned NCBI accessions; four displayed source figures copied byte-for-byte; the source-reported 99% threshold is retained without inventing a replacement random dataset. Full notebook rerun with `bl notebook`.",
       "series": {
@@ -1919,7 +1919,7 @@
       "version": "1.0.6",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/c316fc0/lessons/biostatistics/little-book-r-multivariate/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-r-multivariate-analysis/lesson/lesson.json",
       "manifestSha256": "9928ca2ef496b9d64ac518885a5bce0f24de984daca46b9d037549742ff48cc8",
       "publishedAt": "2026-09-04",
       "compatibility": {
@@ -2044,7 +2044,7 @@
           "stats_relationship_plot"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY 3.0; data CC BY 4.0",
       "validation": "Exact 178-row source data; source-matching summaries, PCA, discriminant scores and allocations; all nine analytical figures generated at runtime by BioLang with no copied figure assets; scree, PCA scores, LDA histograms, and LDA scores reproduce the source markers, labels, axes, grouping, and orientation; all four sections pass native BioLang"
     },
@@ -2059,7 +2059,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/msmb-celegans-mitochondrial-composition/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/msmb-celegans-mitochondrial-composition/lesson/lesson.json",
       "manifestSha256": "d50c4acce9a09fea1036a80f7b6975a4fe9ca559f976cd56e46fc38754dfc158",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2115,7 +2115,7 @@
           "len"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA",
       "validation": "Exact UCSC ce2 chrM sequence; published length, four nucleotide counts, proportions, and observed-equal statistic reproduced without simulation",
       "series": {
@@ -2137,7 +2137,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/msmb-discrete-models/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/msmb-discrete-models/lesson/lesson.json",
       "manifestSha256": "321407bc1d7de523007d475862b9b674f972b49e102082f2dcf8d310598c14ac",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2196,7 +2196,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Published R probabilities reproduced within 1e-11; both PNGs are byte-for-byte copies of the published chapter assets",
       "series": {
@@ -2218,7 +2218,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/microbiology/mswr-bacteria-extrapolation/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/mswr-bacteria-extrapolation/lesson/lesson.json",
       "manifestSha256": "ff2dc6986e24baa95d1e4d11052d98d9f2a68d06b992eb993f2007b4782cbc05",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2278,7 +2278,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Exact 241-row source CSV, exact observations 45–90 model window and fitted geometry; selected source section has no rendered canonical figure",
       "series": {
@@ -2300,7 +2300,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-blood-storage-columns/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/rmrwr-blood-storage-columns/lesson/lesson.json",
       "manifestSha256": "d3897ecd0f9d73d2b82d25e714e4ccdf593c2bbc17fb14ec5d4fd1a3d467a426",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2357,7 +2357,7 @@
           "nrow"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC0-1.0; data package MIT",
       "validation": "Exact 316x20 medicaldata object and exact ten-column source order with first rows reproduced",
       "series": {
@@ -2379,7 +2379,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-sample-size/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/rmrwr-sample-size/lesson/lesson.json",
       "manifestSha256": "99391c70d48e22c89cec4f1057553a94818bf318b60fcff1ac6c89734fcaada1",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2433,7 +2433,7 @@
           "abs"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "MIT",
       "validation": "BioLang sample size and achieved power checked against the source pwr.t.test inputs; the published 45-per-arm/90-total attrition result is reproduced exactly and its arithmetic inconsistency is disclosed",
       "series": {
@@ -2455,7 +2455,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-fishing-dispersion/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/stats4nr-fishing-dispersion/lesson/lesson.json",
       "manifestSha256": "643c997083487fc8b5cbb70fdbf89534d0580ffd6304a6b56c06e7c73a78de6c",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2513,7 +2513,7 @@
           "nrow"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0; package data CC0",
       "validation": "Exact official 250-row fishing object and byte-for-byte source histogram; mean 3.296, sample variance 135.373879518072, and 56.8% zero catches reproduced",
       "series": {
@@ -2535,7 +2535,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-redpine-ols/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/stats4nr-redpine-ols/lesson/lesson.json",
       "manifestSha256": "a89d77c8222e8bee1b96bdc1397072a49511757edde0d80752a8507cce675378",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2593,7 +2593,7 @@
           "log"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0; package data CC0",
       "validation": "Exact 450-row field dataset, Pearson correlation, OLS coefficients, R squared, and AIC; source table intercept typo disclosed",
       "series": {
@@ -2615,7 +2615,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-metadata-attachment/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/treedata-metadata-attachment/lesson/lesson.json",
       "manifestSha256": "65983f9e5921f4f52e20e58a2ae81151b1a5c05755fa1c894a50c5922247ca53",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2672,7 +2672,7 @@
           "summary"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0; data package Artistic-2.0",
       "validation": "Exact TDbook objects, mechanical exports, and byte-for-byte published Figure 7.1 SVG",
       "series": {
@@ -2694,7 +2694,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-snp-traits/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/treedata-snp-traits/lesson/lesson.json",
       "manifestSha256": "56d71b3bcdf7b08ed702f520f5b3789d750d635f73415f7fc9163bde58e358b8",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2755,7 +2755,7 @@
           "unique"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0; TDbook data Artistic-2.0",
       "validation": "Exact official TDbook objects and byte-for-byte source figure; 230 tree tips, 386 metadata and trait records, full plotted-tip coverage, and exact 6,482-row published SNP transformation",
       "series": {
@@ -2777,7 +2777,7 @@
       "version": "1.0.0",
       "status": "withdrawn",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/data-quality/validate-cars-rules/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/validate-cars-rules/lesson/lesson.json",
       "manifestSha256": "04bd9d6d71d2178b39a64bc3147235ee9fa89010ab60d1df1fb15229e00ab6ff",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -2838,7 +2838,7 @@
           "nrow"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0",
       "validation": "Exact 50-row cars data, four published rule results, violating rows, and byte-for-byte canonical PNG",
       "series": {

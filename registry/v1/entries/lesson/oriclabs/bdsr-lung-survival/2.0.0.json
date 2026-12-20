@@ -9,7 +9,7 @@
   "version": "2.0.0",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-lung-survival/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-lung-survival/lesson/lesson.json",
   "manifestSha256": "143a355a1023b52f8260c50a98c265fcbcf5cb608d7086bf6ae13eb09db4ef50",
   "publishedAt": "2026-09-03",
   "compatibility": {
@@ -113,7 +113,7 @@
       "read_csv"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC 4.0; data LGPL (>= 2) and GPL-2",
   "validation": "R 4.5.2 numeric oracle over exact source-derived data; all sections through 9.3.2, Exercises 1-13, and source plot calls executed in BioLang",
   "series": {

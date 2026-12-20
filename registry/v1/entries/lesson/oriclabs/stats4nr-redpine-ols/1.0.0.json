@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/ecology/stats4nr-redpine-ols/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/stats4nr-redpine-ols/lesson/lesson.json",
   "manifestSha256": "a89d77c8222e8bee1b96bdc1397072a49511757edde0d80752a8507cce675378",
   "publishedAt": "2026-09-03",
   "compatibility": {
@@ -67,7 +67,7 @@
       "log"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC-SA 4.0; package data CC0",
   "validation": "Exact 450-row field dataset, Pearson correlation, OLS coefficients, R squared, and AIC; source table intercept typo disclosed",
   "series": {
