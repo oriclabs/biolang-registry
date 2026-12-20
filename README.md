@@ -33,8 +33,9 @@ The raw GitHub document remains an emergency fallback:
 https://raw.githubusercontent.com/oriclabs/biolang-registry/main/registry/v1/index.json
 ```
 
-OriClabs teaching manifests and notebooks live in the separate
-[`biolang-lessons`](https://github.com/oriclabs/biolang-lessons) repository.
+OriClabs teaching manifests and notebooks live on BioLang Learn, in the
+[`biolang-learn`](https://github.com/oriclabs/biolang-learn) repository under
+`notebooks/`; each entry pins its manifest to a commit there.
 One registry entry represents either one notebook or an ordered multi-notebook
 collection; subject discovery comes from its categories and tags.
 

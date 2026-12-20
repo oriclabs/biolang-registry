@@ -9,7 +9,7 @@
   "version": "0.2.0",
   "status": "preview",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/little-book-biomedical/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-biomedical-statistics/lesson/lesson.json",
   "manifestSha256": "e8418effaaedd86dec18b9de398a14ccd2149dd9df8b6ee2c5e01289796c341e",
   "publishedAt": "2026-08-30",
   "compatibility": {
@@ -27,7 +27,7 @@
     "aliases": ["RR", "OR", "two by two table", "chi squared test", "MH estimate", "paired proportions", "trend test", "RCT planning", "evidence synthesis", "RCT", "observational study", "prospective study", "retrospective study", "risk ratio", "cross-product ratio", "test of independence", "exact test", "categorical association", "adjusted odds ratio", "heterogeneity test", "subgroup analysis", "paired proportions test", "matched 2x2 table", "McNemar chi-square", "exposure-response", "dose effect", "linear trend", "trial size", "power analysis", "required participants", "dropout adjustment", "pooled odds ratio", "inverse variance model", "meta analytic model"],
     "functions": ["fisher_exact", "chi_square_contingency", "breslow_day_test", "stats_relationship_plot", "lm", "forest_plot", "meta_analysis", "qnorm", "pnorm", "table", "sqrt", "exp", "log", "ceil", "abs", "map"]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY 3.0",
   "validation": "Eight selectable sections execute in BioLang; adjacent in-notebook Previous/Next links are structurally checked; source example metrics are pinned in collection tests."
 }

@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-blood-storage-columns/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/rmrwr-blood-storage-columns/lesson/lesson.json",
   "manifestSha256": "d3897ecd0f9d73d2b82d25e714e4ccdf593c2bbc17fb14ec5d4fd1a3d467a426",
   "publishedAt": "2026-09-03",
   "compatibility": {
@@ -66,7 +66,7 @@
       "nrow"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC0-1.0; data package MIT",
   "validation": "Exact 316x20 medicaldata object and exact ten-column source order with first rows reproduced",
   "series": {

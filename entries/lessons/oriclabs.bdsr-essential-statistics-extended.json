@@ -9,7 +9,7 @@
   "version": "1.1.1",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-essential-statistics-extended/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-essential-statistics-extended/lesson/lesson.json",
   "manifestSha256": "bbfa7a459404a11b726cbeb45f398522593a48da46ffa16e441419ca6d978004",
   "publishedAt": "2026-09-05",
   "compatibility": {
@@ -136,7 +136,7 @@
       "stats_relationship_plot"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC 4.0",
   "validation": "Exact source-hosted NHANES calculations, White-reference logistic models, R-default power convention, and four BioLang runtime figures; both mosaic plots use exact source geometry with distinct categorical response colours",
   "series": {

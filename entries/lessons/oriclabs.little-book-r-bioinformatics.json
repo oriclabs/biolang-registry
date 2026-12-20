@@ -9,7 +9,7 @@
   "version": "0.1.0",
   "status": "withdrawn",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/sequence-analysis/little-book-r-bioinformatics/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/little-book-r-bioinformatics/lesson/lesson.json",
   "manifestSha256": "1170d965f461cd586a0dc81c1dfaa0a4d889240c5b7cce9cbb219881870fb338",
   "publishedAt": "2026-09-02",
   "compatibility": {
@@ -83,7 +83,7 @@
       "motif_count"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY 3.0",
   "validation": "Exact chapter exercise answers against pinned NCBI accession versions; all eighteen displayed chapter and answer figures copied byte-for-byte; adjacent in-notebook navigation links structurally checked; full BioLang notebooks rerun",
   "series": {

@@ -20,7 +20,7 @@
       "version": "2.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-lung-survival/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-lung-survival/lesson/lesson.json",
       "manifestSha256": "143a355a1023b52f8260c50a98c265fcbcf5cb608d7086bf6ae13eb09db4ef50",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -124,7 +124,7 @@
           "read_csv"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC 4.0; data LGPL (>= 2) and GPL-2",
       "validation": "R 4.5.2 numeric oracle over exact source-derived data; all sections through 9.3.2, Exercises 1-13, and source plot calls executed in BioLang",
       "series": {
@@ -146,7 +146,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/epidemiology/beyondmlr-birdkeeping/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/beyondmlr-birdkeeping/lesson/lesson.json",
       "manifestSha256": "1687a5c338e943a8e4f4df178e7d2449d604a9c7e2f8cfd1c45b78e485c448ce",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -204,7 +204,7 @@
           "table"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC BY-NC-SA 4.0",
       "validation": "Exact source CSV, exact 2x2 counts and odds ratio, and source model 4 coefficients; source exercise has no canonical answer figure",
       "series": {
@@ -226,7 +226,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-blood-storage-columns/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/rmrwr-blood-storage-columns/lesson/lesson.json",
       "manifestSha256": "d3897ecd0f9d73d2b82d25e714e4ccdf593c2bbc17fb14ec5d4fd1a3d467a426",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -283,7 +283,7 @@
           "nrow"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "CC0-1.0; data package MIT",
       "validation": "Exact 316x20 medicaldata object and exact ten-column source order with first rows reproduced",
       "series": {
@@ -305,7 +305,7 @@
       "version": "1.0.0",
       "status": "stable",
       "verified": false,
-      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-sample-size/lesson.json",
+      "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/rmrwr-sample-size/lesson/lesson.json",
       "manifestSha256": "99391c70d48e22c89cec4f1057553a94818bf318b60fcff1ac6c89734fcaada1",
       "publishedAt": "2026-09-03",
       "compatibility": {
@@ -359,7 +359,7 @@
           "abs"
         ]
       },
-      "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+      "sourceRepository": "https://github.com/oriclabs/biolang-learn",
       "licence": "MIT",
       "validation": "BioLang sample size and achieved power checked against the source pwr.t.test inputs; the published 45-per-arm/90-total attrition result is reproduced exactly and its arithmetic inconsistency is disclosed",
       "series": {

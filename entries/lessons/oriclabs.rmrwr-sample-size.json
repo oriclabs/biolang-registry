@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/rmrwr-sample-size/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/rmrwr-sample-size/lesson/lesson.json",
   "manifestSha256": "99391c70d48e22c89cec4f1057553a94818bf318b60fcff1ac6c89734fcaada1",
   "publishedAt": "2026-09-03",
   "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
@@ -23,7 +23,7 @@
     "aliases": ["clinical trial planning", "pwr t test", "A1c study example"],
     "functions": ["power_t_test", "abs"]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "MIT",
   "validation": "BioLang sample size and achieved power checked against the source pwr.t.test inputs; the published 45-per-arm/90-total attrition result is reproduced exactly and its arithmetic inconsistency is disclosed",
   "series": {"id": "reproducible-medical-research-with-r", "title": "Reproducible Medical Research with R", "url": "https://peter-higgins-rmrwr.share.connect.posit.cloud/", "order": 69, "chapter": "Sample Size Calculations - opening continuous endpoint example"}

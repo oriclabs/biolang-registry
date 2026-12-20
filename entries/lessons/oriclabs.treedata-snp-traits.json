@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "withdrawn",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-snp-traits/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/treedata-snp-traits/lesson/lesson.json",
   "manifestSha256": "56d71b3bcdf7b08ed702f520f5b3789d750d635f73415f7fc9163bde58e358b8",
   "publishedAt": "2026-09-03",
   "compatibility": {"biolang": ">=1.5.0", "studio": ">=0.1.0", "runtimes": ["browser", "desktop", "somer"]},
@@ -23,7 +23,7 @@
     "aliases": ["treedata book figure 7.2", "ggtree facet plot", "tree SNP trait example"],
     "functions": ["read_text", "nw_parse", "tree_leaves", "read_csv", "filter", "unique"]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC-SA 4.0; TDbook data Artistic-2.0",
   "validation": "Exact official TDbook objects and byte-for-byte source figure; 230 tree tips, 386 metadata and trait records, full plotted-tip coverage, and exact 6,482-row published SNP transformation",
   "series": {"id": "treedata-book", "title": "Data Integration, Manipulation and Visualization of Phylogenetic Trees", "url": "https://yulab-smu.top/treedata-book/", "order": 7, "chapter": "Chapter 7 - Figure 7.2"}

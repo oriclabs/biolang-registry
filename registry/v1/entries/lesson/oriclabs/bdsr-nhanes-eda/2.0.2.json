@@ -9,7 +9,7 @@
   "version": "2.0.2",
   "status": "stable",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/biostatistics/bdsr-nhanes-eda/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/bdsr-nhanes-eda/lesson/lesson.json",
   "manifestSha256": "f848734a68cf8cc5e1506dd0de61a41fbf9f78f881026d6547adda27710b8009",
   "publishedAt": "2026-09-05",
   "compatibility": {
@@ -133,7 +133,7 @@
       "power_prop_test"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC 4.0",
   "validation": "Complete source-ordered BDSR Chapter 8 coverage over the exact checksum-pinned 5,000-row NHANES table; all computations and figures execute in BioLang; mosaic areas/order/labels match the source analysis with distinct categorical response colours",
   "series": {

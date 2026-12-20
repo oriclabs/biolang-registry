@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "withdrawn",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/visualization/dataviz-protocols/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/dataviz-protocols/lesson/lesson.json",
   "manifestSha256": "38e2fa933442df36cd96996f5599acc53d37d219e547f801aa1b52ede58c3574",
   "publishedAt": "2026-09-03",
   "compatibility": {
@@ -102,7 +102,7 @@
       "table"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC-SA 4.0",
   "validation": "Three exact source CSVs, exact thresholds and panel correlations, three byte-for-byte canonical PNGs, and Previous/Next navigation",
   "series": {

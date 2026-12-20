@@ -9,7 +9,7 @@
   "version": "1.0.0",
   "status": "withdrawn",
   "verified": false,
-  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-lessons/main/lessons/phylogenetics/treedata-metadata-attachment/lesson.json",
+  "manifest": "https://raw.githubusercontent.com/oriclabs/biolang-learn/694730702c6b03f08792c3b379690281aa4e0cb1/notebooks/treedata-metadata-attachment/lesson/lesson.json",
   "manifestSha256": "65983f9e5921f4f52e20e58a2ae81151b1a5c05755fa1c894a50c5922247ca53",
   "publishedAt": "2026-09-03",
   "compatibility": {
@@ -66,7 +66,7 @@
       "summary"
     ]
   },
-  "sourceRepository": "https://github.com/oriclabs/biolang-lessons",
+  "sourceRepository": "https://github.com/oriclabs/biolang-learn",
   "licence": "CC BY-NC-SA 4.0; data package Artistic-2.0",
   "validation": "Exact TDbook objects, mechanical exports, and byte-for-byte published Figure 7.1 SVG",
   "series": {
