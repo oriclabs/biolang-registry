@@ -6,7 +6,7 @@ Entry IDs use `publisher/name`. Versions use semantic versioning. A publisher ma
 
 Kinds are:
 
-- `lesson`: a Studio-compatible notebook lesson manifest;
+- `lesson`: older entries only; new lessons go to BioLang Learn;
 - `package`: a BioLang importable package manifest;
 - `workflow`: a reproducible workflow manifest;
 - `tool`: an optional external executable/plugin manifest.

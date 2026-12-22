@@ -1,6 +1,6 @@
 # BioLang Registry
 
-The BioLang Registry is the shared discovery index for BioLang lessons, packages, workflows, tools, datasets, and data providers. It behaves like a small, static package index: clients can list, search, filter, inspect, and then explicitly install or download an immutable version. It stores metadata and checksummed manifest links only. Source code, notebooks, validation tests, and dataset bytes remain in their owning repositories or data banks.
+The BioLang Registry is the shared discovery index for BioLang packages, workflows, tools, datasets, and data providers. It behaves like a small, static package index: clients can list, search, filter, inspect, and then explicitly install or download an immutable version. It stores metadata and checksummed manifest links only. Source code, notebooks, validation tests, and dataset bytes remain in their owning repositories or data banks.
 
 ```text
 entries/                  reviewed source entries
@@ -21,11 +21,11 @@ After publication, clients use:
 https://registry.biolang.dev/v1/index.json
 ```
 
-The complete endpoint map is `registry/v1/api.json`. Every document is static JSON, so it can be served from GitHub Pages or a CDN at `registry.biolang.dev` without a registry application server. Studio may also accept custom registry URLs and direct manifests. Lesson catalogue actions link to the exact `publisher/name@version`; Studio reviews and verifies that manifest before offering an explicit **Install, prepare & run all** action. Merely opening the link never installs content, downloads data, or executes code.
+The complete endpoint map is `registry/v1/api.json`. Every document is static JSON, so it can be served from GitHub Pages or a CDN at `registry.biolang.dev` without a registry application server.
 
-Opening `https://registry.biolang.dev/` in a browser shows the searchable human-facing catalogue. Clients and other user interfaces consume the stable `/v1/` JSON endpoints. Catalogue links reuse one named Studio browser tab; selecting other lessons returns to that Studio workspace, where each lesson opens as its own notebook tab. Studio focuses an already-open notebook for the same verified lesson revision and keeps changed revisions separate so edited work is not overwritten.
+Opening `https://registry.biolang.dev/` in a browser shows the same index as a site: a list to search and narrow by type and topic, and a page for each entry, at `/?entry=publisher/name@version` (or the name alone, for the newest). The site is `registry/index.html`, `site.js` and `site.css`; `scripts/check-catalog-ui.mjs` makes every page from the real index.
 
-The public catalogue and Studio deliberately remain two views of one contract. The website is the detailed, shareable discovery surface; Studio adds device-local states and actions such as Available, Installed, Open, Update available, Locally modified and Prepared. Content-kind colours, checksum wording, trust labels, version identity and search text are kept aligned by tests. No account service or dynamic registry backend is required.
+Lessons are on [BioLang Learn](https://learn.biolang.dev/). Older lesson entries stay in the `/v1/` documents for the clients that read them, but the site does not list them, and links to them lead to Learn.
 
 The raw GitHub document remains an emergency fallback:
 

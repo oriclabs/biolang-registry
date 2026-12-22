@@ -1,0 +1,50 @@
+/* The colours and typefaces are the shared BioLang design (design/). */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bl-bg); color: var(--bl-text); font: 16px/1.55 var(--bl-font-text); }
+a { color: var(--bl-accent); text-underline-offset: 0.15em; } code, pre { font-family: var(--bl-font-code); }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; } h2 { font-size: 1.2rem; line-height: 1.3; margin: 0; } h3 { font-size: 1rem; margin: 1.2rem 0 0.3rem; } p { margin: 0.5rem 0; }
+.skip { position: absolute; left: -99rem; } .skip:focus { left: 0.5rem; top: 0.5rem; z-index: 9; padding: 0.5rem 0.8rem; background: var(--bl-panel); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+button, .button { display: inline-block; font: inherit; font-size: 0.9rem; line-height: 1.4; color: var(--bl-text); background: var(--bl-panel); border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 0.3rem 0.8rem; cursor: pointer; text-decoration: none; }
+button:hover, .button:hover { border-color: var(--bl-accent); color: var(--bl-accent); }
+.button.primary { background: var(--bl-accent-solid); border-color: var(--bl-accent-solid); color: var(--bl-on-accent); font-weight: 600; }
+
+.top { display: flex; align-items: center; gap: 1.3rem; padding: 0.55rem 1rem; background: var(--bl-panel); border-bottom: 1px solid var(--bl-border); }
+.top a { color: var(--bl-text); text-decoration: none; font-weight: 500; } .top a:hover { color: var(--bl-accent); }
+.top .brand { display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.08rem; margin-right: auto; } .top nav { display: flex; gap: 1.3rem; }
+main { max-width: 72rem; margin: auto; padding: 2rem 1.5rem 4rem; min-height: 75vh; outline: none; }
+footer { border-top: 1px solid var(--bl-border); } footer nav { max-width: 72rem; margin: auto; padding: 1rem 1.5rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; font-size: 0.95rem; } footer a { color: var(--bl-dim); }
+
+.intro p { color: var(--bl-dim); max-width: 44rem; }
+#q { width: 100%; margin-top: 0.7rem; font: inherit; font-size: 1.05rem; color: var(--bl-text); background: var(--bl-panel); border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 0.65rem 0.9rem; } #q::placeholder { color: var(--bl-muted); opacity: 1; }
+.catalogue { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); gap: 2rem; margin-top: 1.5rem; align-items: start; }
+#filters { position: sticky; top: 1rem; } #filters h2 { font-size: 0.95rem; color: var(--bl-dim); margin: 0 0 0.3rem 0.7rem; } #filters ul { list-style: none; margin: 0 0 1.3rem; padding: 0; }
+#filters a { display: flex; justify-content: space-between; gap: 0.6rem; padding: 0.28rem 0.7rem; border-radius: var(--bl-radius); color: var(--bl-text); text-decoration: none; } #filters a:hover { background: var(--bl-panel-soft); }
+#filters [aria-current] { background: var(--bl-panel-soft); color: var(--bl-accent); font-weight: 600; box-shadow: inset 3px 0 var(--bl-accent); } #filters small { color: var(--bl-dim); font-size: 0.88rem; font-weight: 400; } .topic-choice { display: none; }
+#count { margin: 0 0 0.5rem; color: var(--bl-dim); } #results section { margin-bottom: 1.8rem; } #results h2 { margin-bottom: 0.5rem; }
+
+.entries { list-style: none; margin: 0; padding: 0; background: var(--bl-panel); border: 1px solid var(--bl-border); border-radius: var(--bl-radius-panel); overflow: hidden; } .entries li + li { border-top: 1px solid var(--bl-border); }
+.entries a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.1rem 1.2rem; padding: 0.65rem 1rem; color: inherit; text-decoration: none; } .entries a:hover { background: var(--bl-panel-soft); } .entries a:hover b { text-decoration: underline; } .entries a:focus-visible { outline-offset: -2px; }
+.entries b { color: var(--bl-accent); font-weight: 600; margin-right: 0.5rem; } .entries code { font-size: 0.9rem; color: var(--bl-dim); } .about { grid-column: 1; color: var(--bl-dim); font-size: 0.95rem; }
+.extra { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-direction: column; align-items: flex-end; color: var(--bl-dim); font-size: 0.88rem; white-space: nowrap; }
+.none { padding: 1rem; background: var(--bl-panel); border: 1px solid var(--bl-border); border-radius: var(--bl-radius-panel); }
+
+.back { margin: 0 0 1rem; } .back a { display: inline-block; padding: 0.2rem 0; text-decoration: none; } .back a:hover { text-decoration: underline; }
+.entry { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: 1.5rem 3rem; align-items: start; } .entry > header { grid-column: 1 / -1; } .entry .id { color: var(--bl-dim); margin: 0.2rem 0; } .id code { color: var(--bl-text); margin-right: 0.5rem; } .lead { font-size: 1.1rem; max-width: 46rem; }
+.main section { margin-bottom: 2rem; } .main h2 { margin-bottom: 0.5rem; } .main p, .main ul { max-width: 46rem; } .main ul { margin: 0; padding-left: 1.2rem; } .main li { margin: 0.25rem 0; }
+.code { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.6rem; margin: 0.5rem 0; padding: 0.5rem 0.5rem 0.5rem 0.9rem; background: var(--bl-panel); border: 1px solid var(--bl-border); border-radius: var(--bl-radius-panel); } .code pre { margin: 0; padding: 0.25rem 0; min-width: 0; overflow-x: auto; font-size: 0.95rem; line-height: 1.6; } .code button { flex: none; }
+table { border-collapse: collapse; } td, .moved h1, .entry h1, p code { overflow-wrap: anywhere; } th, td { text-align: left; padding: 0.35rem 1.6rem 0.35rem 0; border-bottom: 1px solid var(--bl-border); } th { font-weight: 500; }
+.functions { margin: 0; background: var(--bl-panel); border: 1px solid var(--bl-border); border-radius: var(--bl-radius-panel); } .functions > div { padding: 0.45rem 0.9rem; } .functions > div + div { border-top: 1px solid var(--bl-border); } .functions code { font-size: 0.92rem; overflow-wrap: anywhere; } .functions dd { margin: 0; color: var(--bl-dim); font-size: 0.95rem; }
+.facts { margin: 0; } .facts div { padding: 0.45rem 0; border-top: 1px solid var(--bl-border); } .facts dt { color: var(--bl-dim); font-size: 0.88rem; } .facts dd { margin: 0; overflow-wrap: anywhere; }
+.links { list-style: none; margin: 0; padding: 0.6rem 0; border-block: 1px solid var(--bl-border); } .links a { display: inline-block; padding: 0.15rem 0; } aside details { margin-top: 0.7rem; font-size: 0.92rem; } aside summary { cursor: pointer; } aside details code { overflow-wrap: anywhere; }
+.moved { max-width: 44rem; } .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+
+@media (max-width: 56rem) {
+  main { padding: 1.3rem 1rem 3rem; } h1 { font-size: 1.6rem; } .top nav { display: none; }
+  /* Types in one row that scrolls sideways, and topics in a list to choose from. */
+  .catalogue { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 0.9rem; } #filters { position: static; min-width: 0; } #filters h2, .topics { display: none; }
+  #filters ul { display: flex; gap: 0.4rem; margin: 0 -1rem 0.8rem; padding: 0 1rem 0.2rem; overflow-x: auto; scrollbar-width: none; } #filters a { align-items: center; min-height: 2.75rem; padding: 0.3rem 0.9rem; white-space: nowrap; background: var(--bl-panel); border: 1px solid var(--bl-border-strong); } #filters [aria-current] { box-shadow: none; background: var(--bl-accent-soft); border-color: var(--bl-accent); }
+  .topic-choice { display: flex; align-items: center; gap: 0.7rem; } .topic-choice select { flex: 1; min-width: 0; min-height: 2.75rem; font: inherit; color: var(--bl-text); background: var(--bl-panel); border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 0 0.6rem; }
+  .entries a { grid-template-columns: minmax(0, 1fr); padding: 0.75rem 0.9rem; } .extra { grid-column: 1; grid-row: auto; flex-direction: row; flex-wrap: wrap; gap: 0 0.9rem; }
+  .entry { grid-template-columns: minmax(0, 1fr); gap: 1rem; } .code button, .button, #theme { min-height: 2.75rem; padding-inline: 1rem; } .button { display: inline-flex; align-items: center; } .code { align-items: center; } .back a, .links a, footer a { padding: 0.5rem 0; }
+}

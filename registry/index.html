@@ -3,199 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Search verified BioLang datasets, providers, lessons, packages, workflows, and tools.">
-  <meta name="theme-color" content="#f3f5f4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#101623" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="BioLang packages, with datasets and workflows: what each does, its functions, and how it was tested.">
   <title>BioLang Registry</title>
-  <script src="design/theme.js"></script>
-  <link rel="stylesheet" href="design/tokens.css">
-  <link rel="stylesheet" href="design/base.css">
-  <style>
-    body { margin: 0; background: var(--bl-bg); color: var(--bl-text); font: 16px/1.5 var(--bl-font-text); }
-    * { box-sizing: border-box; }
-    button, input { font: inherit; }
-    button { cursor: pointer; }
-    a { color: var(--bl-accent); text-underline-offset: 3px; }
-    code { font-family: var(--bl-font-code); }
-
-    .top { max-width: 1200px; margin: auto; padding: 16px 22px 14px; display: flex; align-items: baseline; gap: 22px; }
-    .brand { font-weight: 700; font-size: 19px; margin-right: auto; }
-    .top nav { display: flex; gap: 20px; font-size: 15px; }
-    .top nav a { color: var(--bl-dim); text-decoration: none; }
-    .top nav a:hover { color: var(--bl-text); text-decoration: underline; }
-    .mode { font-size: 14px; background: none; color: var(--bl-dim); border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 3px 10px; }
-
-    main { max-width: 1200px; margin: auto; padding: var(--bl-gap-section) 22px var(--bl-space-8); }
-    .hero { margin-bottom: var(--bl-gap-block); }
-    .hero h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 10px; }
-    .hero p { margin: 0; color: var(--bl-dim); max-width: 40em; font-size: 17px; }
-
-    .search { width: 100%; height: 46px; border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 0 14px; background: var(--bl-panel); color: var(--bl-text); }
-    .search::placeholder { color: var(--bl-muted); opacity: 1; }
-    .search:focus { outline: 2px solid var(--bl-accent); outline-offset: 1px; }
-    .tabs { display: flex; gap: 4px; overflow: auto; padding-top: 12px; border-bottom: 1px solid var(--bl-border); }
-    .tabs button { border: 0; border-bottom: 3px solid transparent; background: none; padding: 6px 12px 7px; color: var(--bl-dim); font-size: 15px; white-space: nowrap; }
-    .tabs button:hover { color: var(--bl-text); }
-    .tabs button.active { color: var(--bl-accent); border-bottom-color: var(--bl-accent); font-weight: 600; }
-    .tabs span { margin-left: 5px; font-family: var(--bl-font-code); font-size: 13px; }
-
-    .catalogue { display: grid; grid-template-columns: minmax(330px, 1.05fr) minmax(350px, .95fr); gap: var(--bl-gap-block); margin-top: var(--bl-gap-block); align-items: start; }
-    .results-head { font-size: 14px; color: var(--bl-dim); padding: 2px 2px 10px; }
-    .results-head strong { color: var(--bl-text); }
-
-    /* Each kind of entry has one colour, used for its left rule and its label. */
-    .card, .detail { --kind: var(--bl-dim); --kind-soft: var(--bl-panel-soft); }
-    .kind-lesson, .kind-notebook { --kind: var(--bl-accent); --kind-soft: var(--bl-accent-soft); }
-    .kind-dataset { --kind: var(--bl-green); --kind-soft: var(--bl-green-soft); }
-    .kind-workflow { --kind: var(--bl-blue); --kind-soft: var(--bl-blue-soft); }
-    .kind-package { --kind: var(--bl-amber); --kind-soft: var(--bl-amber-soft); }
-    .kind-provider { --kind: var(--bl-red); --kind-soft: var(--bl-red-soft); }
-
-    .card { display: block; width: 100%; text-align: left; background: var(--bl-panel); border: 1px solid var(--bl-border); border-left: 3px solid var(--kind); border-radius: 0 var(--bl-radius) var(--bl-radius) 0; margin-bottom: var(--bl-gap-row); padding: 13px 15px; color: var(--bl-text); }
-    .card:hover { border-color: var(--bl-border-strong); border-left-color: var(--kind); }
-    .card.selected { background: var(--kind-soft); border-color: var(--kind); }
-    .card-top, .badges, .card-foot { display: flex; gap: 8px; align-items: center; }
-    .card-top { justify-content: space-between; }
-    .kind { color: var(--kind); font-size: 13px; font-weight: 600; text-transform: capitalize; }
-    .badge { font-size: 12px; color: var(--bl-dim); }
-    .badge.verified { color: var(--bl-green); font-weight: 600; }
-    .badge.preview { color: var(--bl-amber); font-weight: 600; }
-    .badge + .badge { border-left: 1px solid var(--bl-border-strong); padding-left: 8px; }
-    .card h2 { font-size: 18px; line-height: 1.3; margin: 6px 0 3px; }
-    .card p { font-size: 15px; color: var(--bl-dim); margin: 0; }
-    .card.selected p { color: var(--bl-text); }
-    .series-line { display: block; margin: 6px 0 -2px; color: var(--kind); font-size: 13px; font-weight: 600; }
-    .chips { display: flex; gap: 5px; flex-wrap: wrap; margin: 10px 0; }
-    .chips span { font-size: 13px; padding: 1px 7px; border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); color: var(--bl-dim); background: var(--bl-panel); }
-    .card-foot { border-top: 1px solid var(--bl-border); padding-top: 8px; color: var(--bl-muted); font-size: 13px; flex-wrap: wrap; gap: 4px 14px; }
-    .card.selected .card-foot { color: var(--bl-text); border-top-color: var(--kind); }
-
-    .detail { position: sticky; top: 15px; background: var(--bl-panel); border: 1px solid var(--bl-border); border-top: 3px solid var(--kind); border-radius: 0 0 var(--bl-radius-panel) var(--bl-radius-panel); padding: 20px; max-height: calc(100vh - 30px); overflow: auto; }
-    .detail h2 { font-size: 26px; line-height: 1.2; letter-spacing: -0.01em; margin: 8px 0 4px; }
-    .detail > code { font-size: 13px; color: var(--bl-dim); overflow-wrap: anywhere; }
-    .detail > p { font-size: 16px; color: var(--bl-dim); }
-    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin: 16px 0; }
-    .fact span, .fact strong { display: block; }
-    .fact span { font-size: 13px; color: var(--bl-muted); }
-    .fact strong { font-size: 15px; font-weight: 600; overflow-wrap: anywhere; }
-    .group { margin-top: 14px; }
-    .group h3 { font-size: 14px; font-weight: 600; color: var(--bl-dim); margin: 0 0 6px; }
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 6px; }
-    .actions a { border: 1px solid var(--bl-border-strong); border-radius: var(--bl-radius); padding: 7px 14px; text-decoration: none; font-size: 15px; }
-    .actions .primary { background: var(--bl-accent-solid); border-color: var(--bl-accent-solid); color: var(--bl-on-accent); font-weight: 600; }
-    .studio-note { font-size: 13px !important; margin: 0 0 15px !important; color: var(--bl-muted) !important; }
-    .hash { border-top: 1px solid var(--bl-border); padding-top: 13px; margin-top: 15px; }
-    .hash summary { font-size: 14px; color: var(--bl-dim); cursor: pointer; }
-    .hash code { display: block; margin-top: 7px; background: var(--bl-panel-soft); padding: 8px; border-radius: var(--bl-radius); font-size: 12px; overflow-wrap: anywhere; }
-    .features { margin: 4px 0 0; padding-left: 20px; font-size: 15px; }
-    .features li { margin: 3px 0; }
-    .use { margin: 0; background: var(--bl-panel-soft); border: 1px solid var(--bl-border); border-radius: var(--bl-radius); padding: 10px 12px; font: 13px/1.6 var(--bl-font-code); overflow-x: auto; white-space: pre; }
-    .use-note { font-size: 13px; color: var(--bl-muted); margin: 6px 0 0; }
-    .deps a { margin-right: 10px; }
-    .functions summary { cursor: pointer; font-size: 14px; font-weight: 600; color: var(--bl-dim); }
-    .functions dl { margin: 8px 0 0; }
-    .functions dt { font: 13px var(--bl-font-code); overflow-wrap: anywhere; margin-top: 8px; }
-    .functions dd { margin: 1px 0 0 14px; font-size: 14px; color: var(--bl-dim); }
-    .empty { min-height: 170px; display: grid; place-content: center; text-align: center; color: var(--bl-dim); }
-    .empty strong, .empty span { display: block; }
-    .empty span { font-size: 15px; margin-top: 4px; }
-    .error { border-left: 3px solid var(--bl-red); background: var(--bl-red-soft); color: var(--bl-text); padding: 12px 14px; margin-top: 15px; }
-
-    footer { border-top: 1px solid var(--bl-border); color: var(--bl-dim); font-size: 14px; }
-    .footer-inner { max-width: 1200px; margin: auto; padding: 18px 22px; display: flex; gap: 18px; flex-wrap: wrap; }
-    .footer-inner span { margin-right: auto; }
-
-    @media (max-width: 850px) {
-      .catalogue { grid-template-columns: 1fr; }
-      .detail { position: static; max-height: none; order: 1; margin-bottom: 12px; }
-      .results { order: 2; }
-    }
-    @media (max-width: 520px) {
-      main { padding: 26px 13px 50px; }
-      .top { padding: 12px 13px; }
-      .top nav a:not(:last-child) { display: none; }
-      .hero h1 { font-size: 31px; }
-      .facts { grid-template-columns: 1fr; }
-    }
-  </style>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/design/theme.js"></script>
+  <link rel="stylesheet" href="/design/tokens.css">
+  <link rel="stylesheet" href="/design/base.css">
+  <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-  <header><div class="top"><div class="brand">BioLang Registry</div><nav><a href="v1/api.json">API</a><a href="v1/index.json">JSON index</a><a href="https://github.com/oriclabs/biolang-registry">GitHub</a></nav><button class="mode" id="mode" type="button">Dark mode</button></div><div class="bl-read" aria-hidden="true"></div></header>
-  <main>
-    <section class="hero"><div><h1>Find trusted analysis content</h1><p>Browse BioLang packages, lessons, notebooks, datasets, providers, workflows and tools. The registry stores what each one is and where its files are; BioLang checks every download against the checksum recorded here.</p></div></section>
-    <section class="controls"><input id="search" class="search" type="search" aria-label="Search registry" placeholder="Search single-cell, statistics, Homo sapiens, CSV…"><div id="tabs" class="tabs" role="tablist" aria-label="Content type"></div></section>
-    <div id="error" class="error" hidden></div>
-    <div class="catalogue"><section class="results"><div id="count" class="results-head">Loading registry…</div><div id="cards"></div></section><aside id="detail" class="detail" aria-label="Registry entry details"><div class="empty"><strong>Select an entry</strong><span>Compatibility, provenance and links will appear here.</span></div></aside></div>
-  </main>
-  <footer><div class="footer-inner"><span>BioLang Registry schema 1</span><a href="v1/categories.json">Categories</a><a href="v1/datasets.json">Datasets</a><a href="v1/providers.json">Providers</a></div></footer>
-  <script src="design/read.js"></script>
-  <script>
-    (function () {
-      var button = document.getElementById("mode");
-      function label() { button.textContent = BioLangTheme.get() === "dark" ? "Light mode" : "Dark mode"; }
-      button.addEventListener("click", function () { BioLangTheme.toggle(); });
-      document.addEventListener("biolang:theme", label);
-      label();
-    })();
-  </script>
-  <script type="module">
-    const kinds=[['all','All'],['lesson','Lessons'],['notebook','Notebooks'],['dataset','Datasets'],['workflow','Workflows'],['package','Packages'],['tool','Tools'],['provider','Providers']];
-    const state={entries:[],kind:'all',query:'',selected:''};
-    const $=id=>document.getElementById(id);
-    const escape=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-    const bytes=value=>value<1024?`${value} B`:value<1048576?`${(value/1024).toFixed(1)} KB`:value<1073741824?`${(value/1048576).toFixed(1)} MB`:`${(value/1073741824).toFixed(1)} GB`;
-    const key=entry=>`${entry.id}@${entry.version}`;
-    function readUrl(){const params=new URL(location.href).searchParams;state.kind=kinds.some(([kind])=>kind===params.get('kind'))?params.get('kind'):'all';state.query=params.get('q')??'';state.selected=params.get('entry')??'';$('search').value=state.query}
-    function writeUrl(){const url=new URL(location.href);['kind','q','entry'].forEach(name=>url.searchParams.delete(name));if(state.kind!=='all')url.searchParams.set('kind',state.kind);if(state.query)url.searchParams.set('q',state.query);if(state.selected)url.searchParams.set('entry',state.selected);history.replaceState(null,'',url)}
-    function searchText(entry){return [entry.id,entry.title,entry.summary,entry.publisher,...entry.categories,...entry.tags,...Object.values(entry.discoverability??{}).flat(),entry.dataset?.provider??'',...(entry.dataset?.formats??[]),...(entry.dataset?.modalities??[]),...(entry.dataset?.organisms??[]),entry.provider?.adapter??'',entry.provider?.authentication??'',...(entry.provider?.capabilities??[]),entry.series?.id??'',entry.series?.title??'',entry.series?.chapter??'',entry.notebook?.format??'',...(entry.notebook?.languages??[]),...(entry.notebook?.inputs??[]).map(input=>input.title??input.name),...(entry.package?.features??[]),...(entry.package?.functions??[]),...Object.keys(entry.package?.dependencies??{})].join(' ').toLowerCase()}
-    function visible(){const terms=state.query.toLowerCase().trim().split(/\s+/).filter(Boolean);return state.entries.filter(entry=>entry.status!=='withdrawn'&&(state.kind==='all'||entry.kind===state.kind)&&terms.every(term=>searchText(entry).includes(term))).sort((a,b)=>Number(b.verified)-Number(a.verified)||b.publishedAt.localeCompare(a.publishedAt)||a.title.localeCompare(b.title))}
-    function badges(entry){return `<div class="badges"><span class="badge integrity">Checksum pinned</span><span class="badge trust ${entry.verified?'verified':'preview'}">${entry.verified?'Publisher verified':'Publisher unverified'}</span><span class="badge">${escape(entry.status)}</span>${entry.compatibility.runtimes.includes('browser')?'<span class="badge browser">Browser</span>':''}</div>`}
-    function group(title,values){return values?.length?`<section class="group"><h3>${title}</h3><div class="chips">${values.map(value=>`<span>${escape(value)}</span>`).join('')}</div></section>`:''}
-    function fact(label,value){return value?`<div class="fact"><span>${label}</span><strong>${escape(value)}</strong></div>`:''}
-    const sdkNames={python:'Python',r:'R',javascript:'JavaScript',dotnet:'.NET',go:'Go',dart:'Dart','react-native':'React Native'};
-    const sdkUse={python:name=>`bl.use("${name}")`,r:name=>`bl_use("${name}")`,javascript:name=>`session.use("${name}")`,dotnet:name=>`session.Use("${name}")`,go:name=>`session.Use("${name}")`,dart:name=>`session.use("${name}")`,'react-native':name=>`session.use("${name}")`};
-    function newest(name){return state.entries.filter(item=>item.kind==='package'&&item.name===name&&item.status!=='withdrawn')[0]}
-    function packageSection(entry){
-      const info=entry.package;if(!info)return '';
-      const name=entry.name;
-      const cli=info.bundled?`# Part of BioLang ${escape(entry.compatibility.biolang.replace(/^>=\s*/,'').split(',')[0])} and later: nothing to install.\n# A newer copy, with fixes before the next release:\nbl install ${escape(name)}${info.sdk.plainNames?'':`\nimport "${escape(name)}" as ${escape(name)}`}`:`bl install ${escape(name)}\nimport "${escape(name)}" as ${escape(name)}`;
-      const sdks=info.sdk.dynamicUse.map(sdk=>`${(sdkNames[sdk]+':').padEnd(14)}${escape(sdkUse[sdk](name))}`).join('\n');
-      const register=info.sdk.registerPackage.length?`<p class="use-note">${info.sdk.registerPackage.map(sdk=>sdkNames[sdk]).join(' and ')} have no packages folder: pass the package to <code>registerPackage</code>, then <code>use("${escape(name)}")</code>.</p>`:'';
-      const typed=info.sdk.typedMethods.length?`<p class="use-note">Every SDK also has these functions as typed methods${info.sdk.plainNames?', by their plain names':''}.</p>`:'';
-      const deps=Object.entries(info.dependencies);
-      const depLinks=deps.map(([dep,range])=>{const target=newest(dep);return target?`<a href="?kind=package&entry=${encodeURIComponent(key(target))}">${escape(dep)} <span class="badge">${escape(range)}</span></a>`:`<span>${escape(dep)} ${escape(range)}</span>`}).join('');
-      const tests=info.tests.files?`${info.tests.functions?`${info.tests.functions} tests in `:''}${info.tests.files} file${info.tests.files===1?'':'s'}${info.tests.passedOn.length?`, passing on BioLang ${info.tests.passedOn.join(', ')}`:''}`:'';
-      return `${info.features.length?`<section class="group"><h3>What it does</h3><ul class="features">${info.features.map(text=>`<li>${escape(text)}</li>`).join('')}</ul></section>`:''}`+
-        `<section class="group"><h3>Use it</h3><pre class="use">${cli}${sdks?'\n\n'+sdks:''}</pre>${info.bundled?'':`<p class="use-note">Install once; scripts and the ${info.sdk.dynamicUse.map(sdk=>sdkNames[sdk]).join(', ')} SDKs on that computer then find it.</p>`}${register}${typed}</section>`+
-        `<div class="facts">${fact('BioLang',entry.compatibility.biolang)}${fact('Tests',tests)}${info.capabilities?fact('Needs',info.capabilities.join(', ')):''}${fact('Functions',`${info.functions.length}, ${info.documented} documented`)}</div>`+
-        (deps.length?`<section class="group deps"><h3>Needs these packages</h3>${depLinks}</section>`:'')+
-        `<details class="group functions" data-manifest="${escape(entry.manifest)}"><summary>All ${info.functions.length} functions</summary><dl>${info.functions.map(fn=>`<dt>${escape(fn)}</dt>`).join('')}</dl></details>`;
-    }
-    const languageNames={biolang:'BioLang',python:'Python',r:'R',javascript:'JavaScript',typescript:'TypeScript',dotnet:'.NET',go:'Go',dart:'Dart',c:'C',sh:'Shell'};
-    function notebookSection(entry){
-      const info=entry.notebook;if(!info)return '';
-      const file=`${entry.name}.${info.format}`;
-      const data=info.inputs.reduce((sum,input)=>sum+input.bytes,0);
-      const use=`bl notebook get ${escape(key(entry))}\n${info.inputs.length?`bl notebook prepare ${escape(file)}\n`:''}bl notebook serve ${escape(file)}`;
-      const run=info.run?`every cell ran on BioLang ${info.run.biolang}, ${info.run.on}, in ${info.run.seconds} s${info.run.data==='sample'?', on sample data':''}`:'not run yet';
-      const inputs=info.inputs.length?`<section class="group"><h3>Data it fetches when you prepare it</h3><ul class="features">${info.inputs.map(input=>`<li>${escape(input.title??input.name)}: ${bytes(input.bytes)}, checked by sha256</li>`).join('')}</ul></section>`:'';
-      const params=info.params.length?group('Parameters you can change',info.params.map(param=>param.value===undefined||param.value===null?param.name:`${param.name} = ${param.value}`)):'';
-      return `<section class="group"><h3>Open it</h3><pre class="use">${use}</pre><p class="use-note">Getting it fetches the notebook only. Its data comes when you prepare it, and nothing runs until you run it.</p></section>`+
-        `<div class="facts">${fact('Format',info.format)}${fact('Languages',info.languages.map(name=>languageNames[name]??name).join(', '))}${fact('BioLang',entry.compatibility.biolang)}${fact('Data',info.inputs.length?`${info.inputs.length} file${info.inputs.length===1?'':'s'}, ${bytes(data)}`:'none')}${fact('Checked',run)}</div>`+inputs+params;
-    }
-    const manifests=new Map();
-    function loadFunctions(details){
-      const url=details.dataset.manifest;if(!url||details.dataset.loaded)return;details.dataset.loaded='1';
-      const same=url.startsWith('https://registry.biolang.dev/')?url.slice('https://registry.biolang.dev/'.length):url;
-      (manifests.get(same)??manifests.set(same,fetch(same).then(response=>response.ok?response.json():null).catch(()=>null)).get(same)).then(manifest=>{
-        const list=manifest?.package?.exports;if(!list)return;
-        details.querySelector('dl').innerHTML=list.map(fn=>`<dt>${escape(fn.signature)}</dt>${fn.summary?`<dd>${escape(fn.summary)}</dd>`:''}`).join('');
-      });
-    }
-    function renderDetail(entry){if(!entry){$('detail').className='detail';$('detail').innerHTML='<div class="empty"><strong>No matching entry</strong><span>Change the search or content type.</span></div>';return}$('detail').className=`detail kind-${entry.kind}`;const studio=new URL('https://studio.biolang.dev/');if(entry.kind==='lesson')studio.searchParams.set('lesson',key(entry));else{studio.searchParams.set('view','registry');studio.searchParams.set('entry',key(entry))}const studioAction=entry.kind==='lesson'?'Review in Studio':'Open in Studio';const bookLink=entry.series?`<a href="${escape(entry.series.url)}" target="_blank" rel="noreferrer">Book</a>`:'';$('detail').innerHTML=`<span class="kind">${escape(entry.kind)}</span>${badges(entry)}${entry.series?`<span class="series-line">${escape(entry.series.title)} · ${escape(entry.series.chapter)}</span>`:''}<h2>${escape(entry.title)}</h2><code>${escape(key(entry))}</code><p>${escape(entry.summary)}</p>${packageSection(entry)}${notebookSection(entry)}<div class="actions"><a class="primary" href="${escape(studio)}" target="biolang-studio" title="Reuse the BioLang Studio browser tab">${studioAction}</a>${bookLink}<a href="${escape(entry.manifest)}">Manifest</a><a href="${escape(entry.sourceRepository)}">Source</a></div><p class="studio-note">Studio links reuse one browser tab; different lessons open as notebook tabs inside that workspace.</p><div class="facts">${fact('Publisher',entry.publisher)}${fact('Published',entry.publishedAt)}${fact('Licence',entry.licence)}${fact('Validation',entry.validation)}${entry.series?fact('Book',entry.series.title)+fact('Chapter',entry.series.chapter):''}${entry.dataset?fact('Access',entry.dataset.access)+fact('Size',`${bytes(entry.dataset.totalBytes)} · ${entry.dataset.fileCount} file${entry.dataset.fileCount===1?'':'s'}`):''}${entry.provider?fact('Authentication',entry.provider.authentication)+fact('Adapter',entry.provider.adapter):''}</div>${group('Runs with',entry.compatibility.runtimes)}${group('Categories',entry.categories)}${group('Tags',entry.tags)}${entry.discoverability?group('Problems this helps solve',entry.discoverability.problems)+group('Methods',entry.discoverability.methods)+group('Plots',entry.discoverability.plots):''}${entry.dataset?group('Formats',entry.dataset.formats)+group('Modalities',entry.dataset.modalities)+group('Organisms',entry.dataset.organisms):''}${entry.provider?group('Capabilities',entry.provider.capabilities):''}<details class="hash"><summary>Manifest SHA-256</summary><code>${escape(entry.manifestSha256)}</code><p>Clients verify these exact manifest bytes before installation or download.</p></details>`;$('detail').querySelectorAll('.functions').forEach(details=>details.addEventListener('toggle',()=>{if(details.open)loadFunctions(details)}))}
-    function render(){const entries=visible();if(state.selected&&!entries.some(entry=>key(entry)===state.selected))state.selected='';const selected=entries.find(entry=>key(entry)===state.selected)??null;$('tabs').innerHTML=kinds.map(([kind,label])=>`<button role="tab" aria-selected="${state.kind===kind}" data-kind="${kind}" class="${state.kind===kind?'active':''}">${label}<span>${state.entries.filter(entry=>entry.status!=='withdrawn'&&(!state.query||state.query.toLowerCase().trim().split(/\s+/).filter(Boolean).every(term=>searchText(entry).includes(term)))&&(kind==='all'||entry.kind===kind)).length}</span></button>`).join('');$('count').innerHTML=`<strong>${entries.length} result${entries.length===1?'':'s'}</strong>${state.query?` for “${escape(state.query)}”`:' in the public registry'}`;$('cards').innerHTML=entries.map(entry=>`<button class="card kind-${entry.kind} ${key(entry)===state.selected?'selected':''}" data-entry="${escape(key(entry))}"><div class="card-top"><span class="kind">${escape(entry.kind)}</span>${badges(entry)}</div>${entry.series?`<span class="series-line">${escape(entry.series.title)} · ${escape(entry.series.chapter)}</span>`:''}<h2>${escape(entry.title)}</h2><p>${escape(entry.summary)}</p><div class="chips">${entry.categories.map(value=>`<span>${escape(value)}</span>`).join('')}</div><div class="card-foot"><span>${escape(entry.id)}</span><span>v${escape(entry.version)}</span>${entry.package?`<span>${entry.package.functions.length} functions</span>`:''}${entry.dataset?`<span>${bytes(entry.dataset.totalBytes)}</span>`:''}</div></button>`).join('')||'<div class="empty"><strong>No matching entries</strong><span>Try fewer words or another content type.</span></div>';renderDetail(selected);writeUrl()}
-    $('search').addEventListener('input',event=>{state.query=event.target.value;render()});$('tabs').addEventListener('click',event=>{const button=event.target.closest('[data-kind]');if(button){state.kind=button.dataset.kind;render()}});$('cards').addEventListener('click',event=>{const button=event.target.closest('[data-entry]');if(button){state.selected=button.dataset.entry;render()}});addEventListener('popstate',()=>{readUrl();render()});
-    readUrl();fetch('v1/index.json',{cache:'no-cache'}).then(response=>{if(!response.ok)throw new Error(`Registry returned HTTP ${response.status}`);return response.json()}).then(index=>{if(index.schema!==1||!Array.isArray(index.entries))throw new Error('Unsupported registry index');state.entries=index.entries;render()}).catch(error=>{$('error').hidden=false;$('error').textContent=`Registry unavailable: ${error.message}`;$('count').textContent='Unable to load entries'});
-  </script>
+<a class="skip" href="#view">Skip to the content</a>
+<header class="top">
+  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="26" height="26">BioLang Registry</a>
+  <nav aria-label="BioLang sites"><a href="https://biolang.dev/docs/">Docs</a><a href="https://learn.biolang.dev/">Learn</a><a href="https://samples.biolang.dev/">Samples</a><a href="https://github.com/oriclabs/biolang-registry">GitHub</a></nav>
+  <button id="theme" type="button">Dark</button>
+</header>
+<main id="view" tabindex="-1">
+  <p class="wait">Loading the registry…</p>
+  <noscript><p>This page needs JavaScript. Everything it shows is in <a href="/v1/index.json">the index</a>, a JSON file.</p></noscript>
+</main>
+<footer><nav aria-label="More"><a href="https://biolang.dev/">biolang.dev</a><a href="https://biolang.dev/docs/">Docs</a><a href="https://learn.biolang.dev/">Learn</a><a href="https://samples.biolang.dev/">Samples</a><a href="https://github.com/oriclabs/biolang-registry/blob/main/CONTRIBUTING.md">Add a package</a><a href="/v1/api.json">JSON API</a></nav></footer>
+<div class="sr" id="said" aria-live="polite"></div>
+<script type="module" src="/site.js"></script>
 </body>
 </html>
