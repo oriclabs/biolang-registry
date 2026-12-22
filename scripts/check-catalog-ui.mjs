@@ -39,7 +39,7 @@ const now = usePackage(bulk, "1.9.2"), later = usePackage(bulk, "1.10.0");
 assert.match(now, /import &quot;rnaseq&quot; as rnaseq/); assert(!/bl install|\buse\(|\bUse\(|bl_use|registerPackage/.test(now), "1.9.2 cannot do this");
 assert.match(later, /bl install rnaseq/); assert.match(later, /bl_use\(/); assert.match(later, /registerPackage/);
 assert.match(usePackage(clients, "1.9.2"), /1\.10, which is not released yet/); assert(!/not released yet/.test(usePackage(clients, "1.10.0")));
-if (RELEASED.localeCompare(SINCE.install, "en", { numeric: true }) < 0) assert(entries.every((e) => !page(all, `?entry=${key(e)}`).html.includes("bl install")));
+if (RELEASED.localeCompare(SINCE.install, "en", { numeric: true }) < 0) assert(entries.every((e) => !page(all, `?entry=${key(e)}`).html.includes("bl install") && !/Used from<\/dt><dd>[^<]*SDKs/.test(page(all, `?entry=${key(e)}`).html)));
 
 // A link to a version shows that version, or says it is not there.
 assert.equal(range(">=1.9.1, <2.0.0"), "≥ 1.9.1 and < 2.0.0");

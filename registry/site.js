@@ -119,7 +119,7 @@ function useOther(e) {
 export function entryPage(e, entries) {
   const p = e.package; const facts = []; const fact = (label, value) => { if (value) facts.push(`<div><dt>${label}</dt><dd>${value}</dd></div>`); };
   fact("Version", esc(e.version) + (e.status === "preview" ? " (preview)" : "")); fact("Works with", e.compatibility.biolang && `BioLang ${esc(range(e.compatibility.biolang))}`);
-  fact("Used from", esc(e.compatibility.runtimes.map((r) => RUNTIMES[r]).filter(Boolean).join(", ")));
+  fact("Used from", esc(e.compatibility.runtimes.filter((r) => r !== "sdk" || !p || SDKS.some(([id]) => out(SINCE[id], RELEASED))).map((r) => RUNTIMES[r]).filter(Boolean).join(", ")));
   if (e.dataset) { fact("Size", `${bytes(e.dataset.totalBytes)}, ${count(e.dataset.fileCount, "file")}`); fact("Formats", esc(e.dataset.formats.join(", "))); fact("Organisms", esc(e.dataset.organisms.join(", "))); fact("Access", esc(e.dataset.access)); }
   if (e.provider) fact("Sign-in", esc(e.provider.authentication)); if (e.notebook) fact("Languages", esc(e.notebook.languages.join(", ")));
   if (p) { fact("Tests", p.tests.files ? `${p.tests.functions ? count(p.tests.functions, "test") : count(p.tests.files, "test file")}${p.tests.passedOn.length ? `, passing on BioLang ${esc(p.tests.passedOn.join(", "))}` : ""}` : ""); fact("Access it asks for", p.capabilities ? esc(p.capabilities.map((c) => NEEDS[c] ?? c).join(", ")) : "");
